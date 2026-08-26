@@ -1,0 +1,121 @@
+{
+ "title": "سفارشات",
+ "closeOrderSuccessMessage": "سفارشات با موفقیت ثبت شد و بسته شد",
+ "newCashAddSuccessMessage": "دریافت و پرداخت جدید با موفقیت ذخیره شد",
+ "newCashEditSuccessMessage": "دریافت و پرداخت جدید با موفقیت ویرایش شد",
+ "newCashReturnCofirmMessage": "آیا از برگشت این پرداخت اطمینان دارید؟",
+ "newCashReturnSuccessMessage": "پرداخت با موفقیت برگشت داده شد",
+ "invoicesFilters": {
+  "invalidDateErrMessage": " امکان ثبت سفارش برای این تاریخ به علت ارسال سند به حسابداری وجود ندارد ",
+  "invoiceNo": "شماره صورتحساب",
+  "date": "تاریخ",
+  "saleTime": "وعده",
+  "contractNo": "قرارداد",
+  "customerCodeName": "کد و نام مشتری",
+  "actions": "عملیات",
+  "discount": "تخفیف",
+  "print": "چاپ",
+  "confirm": "تایید",
+  "saleTimeErrMessage": "وعده را انتخاب کنید",
+  "new": "جدید",
+  "orderNo": "شماره سفارش"
+ },
+ "invoicesGrid": {
+  "row": "ردیف",
+  "code": "کد",
+  "title": "عنوان",
+  "price": "قیمت",
+  "number": "تعداد",
+  "amount": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "deleteSuccessMsg": "با موفقیت حذف شد",
+  "deleteMsg": "آیا از حذف صورتحساب اطمینان دارید؟",
+  "createsuccessMsg": "با موفقیت اضافه شد",
+  "editsuccessMsg": "با موفقیت ویرایش شد"
+ },
+ "invoicesFooter": {
+  "total": "جمع کل",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "other": "سایر",
+  "payment": "پرداخت",
+  "remained": "مانده"
+ },
+ "orderDiscountModalSchema": {
+  "discountRateAll": "نرخ تخفیف ردیف ها را وراد کنید",
+  "discountRate": "نرخ تخفیف را وارد کنید",
+  "discount": "مبلغ تخفیف را وارد کنید"
+ },
+ "orderDiscountModal": {
+  "all": "همه ردیف ها",
+  "currentRate": "نرخ تخفیف برای ردیف جاری",
+  "currentValue": "مبلغ تخفیف برای ردیف جاری",
+  "discountRateAll": "نرخ تخفیف ",
+  "discountRate": "نرخ تخفیف",
+  "discount": "مبلغ تخفیف",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "addTitle": "تخفیف قرارداد"
+ },
+ "registerOrderModal": {
+  "title": "ثبت سفارش",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "search": "جستجو",
+  "program": "برنامه"
+ },
+ "registerOrderModalGrid": {
+  "id": "شناسه",
+  "row": "ردیف",
+  "title": "عنوان",
+  "number": "تعداد"
+ },
+ "editOrderModal": {
+  "editeTitle": "اصلاح سفارش",
+  "code": "کد",
+  "title": "عنوان",
+  "price": "قیمت",
+  "amount": "تعداد",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع",
+  "tag": "برچسب",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findTagModal": {
+  "title": "لیست برچسب ها",
+  "comment": "توضیحات",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findTagGrid": { "comment": "توضیحات" },
+ "customerModal": {
+  "title": "جستجوی نام مشتری",
+  "row": "ردیف",
+  "code": "کد ",
+  "customerName": "نام مشتری",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "search": "جستجو"
+ },
+ "findContractModal": {
+  "title": "لیست قرارداد ها",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findContractGrid": {
+  "contract": "قرارداد"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "title": "شخص حقوقی جدید",
+ "createCompanyTitle": "ایجاد شخص حقوقی",
+ "saveCompanySuccessMessage": "شخص حقوقی با موفقیت اضافه شد",
+ "updateCompanySuccessMessage": "شخص حقوقی با موفقیت ویرایش شد",
+ "newCompanyModal": {
+  "newModeTitle": "ایجاد شرکت ها و اشخاص حقوقی",
+  "editModeTitle": "اصلاح شرکت ها و اشخاص حقوقی",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newCompanyForm": {
+  "name": "نام شخص حقوقی",
+  "individual": "حقیقی مشارکتی",
+  "nationalCode": "شناسه ملی",
+  "economicCode": "کد اقتصادی",
+  "registrationNo": "شماره ثبت",
+  "postalCode": "کد پستی",
+  "country": "کشور",
+  "state": "استان",
+  "county": "شهرستان",
+  "city": "شهر",
+  "phone": "تلفن",
+  "fax": "فکس",
+  "address": "آدرس",
+  "branchNo": "کد شعبه"
+ },
+ "newCompanyFormValidation": {
+  "requiredName": "نام حقوقی را وارد کنید"
+ }
+}

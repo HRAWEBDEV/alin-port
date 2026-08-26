@@ -1,0 +1,28 @@
+{
+ "title": "اطلاعات اشخاص حقیقی",
+ "personInfoDeleteConfirmMessage": "آیا از حذف این شخص اطمینان دارید؟",
+ "personInfoDeleteSuccessMessage": "شخص با موفقیت حذف شد",
+ "personInformationFilters": {
+  "fullname": "نام و نام خانوادگی",
+  "nationalCode": "کدملی",
+  "mobileNumber": "تلفن همراه",
+  "email": "ایمیل"
+ },
+ "personInformationGrid": {
+  "row": "ردیف",
+  "name": "نام",
+  "middleName": "نام میانی",
+  "lastName": "نام خانوادگی",
+  "fatherName": "نام پدر",
+  "nationalCode": "کدملی",
+  "gender": "جنسیت",
+  "birthDate": "تاریخ تولد",
+  "nationality": "ملیت",
+  "mobileNo": "تلفن همراه",
+  "email": "ایمیل",
+  "uniqueCode": "شناسه انحصاری",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "remove": "حذف"
+ }
+}

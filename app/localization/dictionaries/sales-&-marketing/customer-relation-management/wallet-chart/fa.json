@@ -1,0 +1,15 @@
+{
+ "title": "نمودار عملکرد",
+ "currentYear": "امسال",
+ "prevYear": "پارسال",
+ "Used": "مصرف شده",
+ "Expired": "منقضی شده",
+ "Decrease": "تعدیل شده",
+ "noItemFound": "اطلاعاتی یافت نشد",
+ "reload": "بروزرسانی مجدد",
+ "dashboardFilters": {
+  "walletType": "نوع کیف پول",
+  "year": "سال",
+  "month": "ماه"
+ }
+}

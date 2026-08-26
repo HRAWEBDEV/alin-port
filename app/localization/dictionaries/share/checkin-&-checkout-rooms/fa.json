@@ -1,0 +1,34 @@
+{
+ "title": "اتاق های ورودی و خروجی",
+ "roomsFilters": {
+  "date": "تاریخ",
+  "type": "نوع",
+  "checkin": "ورودی",
+  "checkout": "خروجی",
+  "floor": "طبقه",
+  "roomType": "نوع اتاق",
+  "all": "کل",
+  "registered": "پذیرش شده",
+  "notRegistered": "پذیرش نشده"
+ },
+ "grid": {
+  "roomNo": "شماره اتاق",
+  "floor": "طبقه",
+  "roomType": "نوع اتاق",
+  "roomOccupied": "اشغال",
+  "roomService": "سرویس",
+  "roomState": "وضعیت",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "noshow": "نوشو",
+  "earlyCheckin": "نیم شارژ ورود",
+  "earlyCheckout": "نیم شارژ خروج",
+  "guestCount": "تعداد مهمانان",
+  "extra": "تخت اضافه",
+  "customerName": "نام مشتری",
+  "registerNo": "شماره پذیرش",
+  "checkin": "چک این شده",
+  "checkout": "چک اوت شده",
+  "changeState": "تغییر وضعیت"
+ }
+}

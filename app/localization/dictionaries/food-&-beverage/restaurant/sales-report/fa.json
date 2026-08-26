@@ -1,0 +1,73 @@
+{
+ "title": "گزارش فروش رستوران",
+ "reportFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "detailed": "مشروح",
+  "summary": "خلاصه",
+  "saleType": "نوع فروش",
+  "saleTime": "وعده فروش",
+  "customer": "مشتری",
+  "subscriber": "کد اشتراک",
+  "employee": "کد کارمندی",
+  "contract": "شماره قرارداد",
+  "excelReport": "اکسل",
+  "print": "چاپ",
+  "title": "فیلتر های گزارش فروش",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "search": "جستجو",
+  "orderType": "نوع سفارش",
+  "eventDate": "تاریخ رویداد مالی",
+  "invoiceDate": "تاریخ صورتحساب",
+  "salesStatistics": "آمار فروش"
+ },
+ "reportGrid": {
+  "date": "تاریخ",
+  "orderNo": "شماره",
+  "room": "اتاق",
+  "saleType": "نوع فروش",
+  "saleTime": "نوبت",
+  "customer": "مشتری",
+  "title": "عنوان",
+  "unitPrice": "قیمت واحد",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "totalValue": "جمع کل",
+  "detail": "جزيیات",
+  "comment": "توضیحات",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "reportDetail": {
+  "sValue": "جمع فروش",
+  "discount": "تخفیف",
+  "netValue": "خالص فروش",
+  "service": "سرویس",
+  "edition": "اصلاحات",
+  "tax": "مالیات",
+  "totalValue": "جمع کل"
+ },
+ "findSubscriberModal": {
+  "title": "لیست مشترکین",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findSubscriberGrid": {
+  "row": "ردیف",
+  "name": "نام و نام خانوادگی"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام تجاری"
+ }
+}

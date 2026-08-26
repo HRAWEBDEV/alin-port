@@ -1,0 +1,58 @@
+{
+ "title": "لیست مهمانان مقیم",
+ "filters": {
+  "folio": "فولیو",
+  "reservationNumber": "شماره رزرو",
+  "group": "مشتری",
+  "nationality": "ملیت",
+  "room": "اتاق",
+  "vipGuest": "نوع مهمان ویژه",
+  "currentGuest": "مقیم جاری",
+  "guestsCount": "تعداد مهمان",
+  "title": "فیلتر های مهمانان مقیم",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "excel": "اکسل",
+  "print": "چاپ",
+  "companions": "همراهان",
+  "foreign": "فقط اتباع خارجی",
+  "checkinDate": "تاریخ ورود",
+  "showOrder": "ترتیب نمایش",
+  "roomNo": "شماره اتاق",
+  "folioNo": "شماره پذیرش",
+  "guestFirstName": "نام مهمان",
+  "guestLastName": "نام خانوادگی مهمان",
+  "checkoutDate": "تاریخ خروج",
+  "firstNameOrLastName": "نام / نام خانوادگی",
+  "mobileNo": "تلفن همراه"
+ },
+ "grid": {
+  "roomNumber": "اتاق",
+  "registrationNumber": "شماره پذیرش",
+  "firstName": "نام",
+  "middleName": "نام میانی",
+  "lastName": "نام خانوادگی",
+  "gender": "جنسیت",
+  "nationality": "ملیت",
+  "nationalCode": "شناسه ملی",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "reservationNumber": "شماره رزرو",
+  "roomType": "نوع اتاق",
+  "customer": "مشتری",
+  "count": "تعداد",
+  "extra": "اضافه",
+  "halfPrice": "نیم بها",
+  "show": "نمایش"
+ },
+ "findGuestModal": {
+  "title": "انتخاب مهمان",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findGuestGrid": {
+  "row": "ردیف",
+  "fullName": "نام کامل",
+  "search": "جستجو"
+ }
+}

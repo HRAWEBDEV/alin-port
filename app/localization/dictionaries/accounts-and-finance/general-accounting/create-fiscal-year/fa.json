@@ -1,0 +1,26 @@
+{
+ "title": "ایجاد سال مالی",
+ "fiscalYear": "سال مالی ",
+ "saveSnackbarMessage": "با موفقیت ذخیره شد",
+ "updateSnackbarMessage": "با موفقیت اصلاح شد",
+ "fiscalYearModal": {
+  "insertTitle": "سال مالی جدید",
+  "editTitle": "اصلاح سال مالی",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "fiscalYearForm": {
+  "caption": "عنوان",
+  "accCoding": "الگوی سرفصل های مالی",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ"
+ },
+ "fiscalYearGrid": {
+  "row": "ردیف",
+  "fiscalYearName": "عنوان سال مالی",
+  "coding": "الگوی سرفصل های مالی",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "edit": "اصلاح"
+ }
+}

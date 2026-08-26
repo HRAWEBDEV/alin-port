@@ -1,0 +1,43 @@
+{
+ "title": "گردش کالاها",
+ "wrapperFilters": {
+  "fiscalYear": "سال مالی",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "wareHouse": "انبار",
+  "groupLead": "سرگروه",
+  "group": "گروه",
+  "subgroup": "زیرگروه",
+  "print": "چاپ",
+  "excel": "اکسل",
+  "title": "فیلتر های گردش کالاها",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "goods": "کالا"
+ },
+ "wrapperGrid": {
+  "row": "ردیف",
+  "goodsCode": "کد کالا",
+  "goodsName": "نام کالا",
+  "amount": "مقدار",
+  "sValue": "مبلغ",
+  "wareHouseCard": "کارت انبار",
+  "firstAmount": "موجودی اول دوره",
+  "imported": "وارده",
+  "exported": "صادره",
+  "inventory": "موجودی"
+ },
+ "findGoodsModal": {
+  "title": "لیست کالاها",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findGoodsGrid": {
+  "row": "ردیف",
+  "code": "کد",
+  "name": "عنوان",
+  "activeInventory": "میزان موجودی",
+  "itemScaleName": "واحد"
+ }
+}

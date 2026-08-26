@@ -1,0 +1,50 @@
+{
+ "title": "ارز ها",
+ "editSnackbarMessage": "با موفقیت ویرایش شد",
+ "newSnackbarMessage": "با موفقیت اضافه شد",
+ "gridInfo": {
+  "row": "ردیف",
+  "name": "نام",
+  "symbol": "نماد",
+  "official": "رسمی",
+  "purchase": "خرید",
+  "sale": "فروش",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "show": "نمایش",
+  "lastRate": "آخرین نرخ"
+ },
+ "editModal": {
+  "editTitle": "اصلاح نرخ ارز",
+  "newTitle": "ایجاد نرخ ارز",
+  "schema": {
+   "arzMessage": "ارز را انتخاب کنید",
+   "rateMessage": "نرخ را وارد کنید"
+  },
+  "form": {
+   "currencyName": "نام ارز",
+   "lastChangeDate": "تاریخ آخرین تغییر",
+   "officialRate": "نرخ رسمی",
+   "purchaseRate": "نرخ خرید",
+   "saleRate": "نرخ فروش"
+  },
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "changesModal": {
+  "title": "تغییرات نرخ ارز",
+  "filters": {
+   "currencyName": "نام ارز",
+   "fromDate": "از تاریخ",
+   "untilDate": "تا تاریخ"
+  },
+  "grid": {
+   "date": "تاریخ",
+   "time": "ساعت",
+   "officialRate": "نرخ رسمی",
+   "purchaseRate": "نرخ خرید",
+   "saleRate": "نرخ فروش",
+   "user": "کاربر"
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "title": "مدیریت سانس ها",
+ "toPreviewShiftsSelectLocation": "برای مشاهده اظلاعات سانس ها٬ فیلتر مکان را انتخاب کنید",
+ "noVenueLockersFound": "هیچ کمدی برای این مکان ورزشی تعریف نشده است",
+ "removeSansConfirmMessage": "آیا از حذف سانس اطمینان دارید؟",
+ "lockerRack": "رک کمدها",
+ "timesFilters": {
+  "location": "مکان"
+ },
+ "timesGrid": {
+  "shift": "سانس"
+ },
+ "timesHelp": {
+  "forMen": "فقط آقایان",
+  "forWomen": "فقط بانوان",
+  "normal": "عادی"
+ },
+ "newTimeModal": {
+  "addShift": "ایجاد سانس",
+  "editShift": "ویرایش سانس",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newTimeForm": {
+  "startTime": "ساعت شروع",
+  "endTime": "ساعت پایان",
+  "shiftType": "نوع سانس",
+  "customerPricing": "قیمت برای مشتری آزاد",
+  "guestRoomPricing": "قیمت برای مهمان اتاق",
+  "employeePricing": "قیمت کارمندی",
+  "memberPricing": "قیمت برای عضو",
+  "soloPrice": "انفرادی",
+  "dedicatedPrice": "اختصاصی"
+ },
+ "newTimeFormValidation": {
+  "requiredTime": "زمان را وارد کنید",
+  "requiredShiftType": "نوع سانس را انتخاب کنید",
+  "invalidTimeRange": "بازه زمانی انتخابی٬ با سانس های دیگر تداخل دارد",
+  "invalidTime": "زمان انتخابی اشتباه است",
+  "requiredPrice": "قیمت را وارد کنید"
+ }
+}

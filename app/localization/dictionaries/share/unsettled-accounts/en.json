@@ -1,0 +1,134 @@
+{
+ "title": "صورت وضعیت",
+ "closeModal": {
+  "serialNo": "شماره سریال",
+  "customerName": "نام مشتری",
+  "dateTime": "تاریخ و ساعت",
+  "actioner": "اقدام کننده",
+  "cancel": "انصراف",
+  "close": "بسته گردد",
+  "accept": "تایید",
+  "closeUnsettledAccount": "بستن صورت حساب"
+ },
+ "unsettledAccountsGrid": {
+  "row": "سطر",
+  "serial": "سریال",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "customerName": "نام مشتری",
+  "numberInvoices": "تعداد صورتحساب",
+  "describtions": "توضیحات",
+  "actioner": "اقدام کننده",
+  "closed": "بسته شده",
+  "show": "نمایش",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "close": "بستن",
+  "actions": "عملیات",
+  "deleteConfirm": "آیا از حذف اطمینان دارید؟",
+  "deleteAccountSuccessMessage": "با موفیت حذف شد"
+ },
+ "unsettledAccountsFilters": {
+  "customer": "مشتری",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "closed": "بسته شده",
+  "current": "جاری",
+  "expired": "منقضی شده"
+ },
+ "showingModal": {
+  "title": "صورت وضعیت",
+  "cancel": "انصراف",
+  "accept": "تایید",
+  "showingAccountModalGrid": {
+   "serialNo": "شماره سریال",
+   "date": "تاریخ",
+   "fulioNo": "شماره فولیو",
+   "name": "نام ونام خانوادگی",
+   "totalBill": "جمع صورتحساب",
+   "debtor": "طلبکار",
+   "creditor": "بدهکار",
+   "actions": "عملیات",
+   "delete": "حذف",
+
+   "show": "مشاهده",
+   "deleteConfirm": "آیا از حذف اطمینان دارید؟",
+   "deleteAccountSuccessMessage": "با موفقیت حذف شد"
+  },
+
+  "showingAccountModalTop": {
+   "serialNo": "شماره",
+   "date": "تاریخ",
+   "customerName": "نام مشتری",
+   "debtor": "بدهکار",
+   "creditor": "طلبکار",
+   "delete": "حذف",
+   "clearing": "تسویه"
+  },
+  "AddAccountModal": {
+   "title": "افزودن صورتحساب به صورت وضعیت",
+   "number": "شماره",
+   "date": "تاریخ",
+   "amount": "مبلغ",
+   "debtor": "بدهکار",
+   "creditor": "طلبکار",
+   "select": "انتخاب",
+   "confirm": "تایید",
+   "cancel": "انصراف"
+  }
+ },
+
+ "unsettledAccountsEditOrCreateModal": {
+  "findModal": {
+   "id": "شناسه",
+   "legalName": "نام حقوقی",
+   "nationalId": "شناسه ملی",
+   "show": "نمایش",
+   "select": "انتخاب",
+   "confirm": "تایید",
+   "cancel": "انصراف"
+  },
+  "edit": "ویرایش",
+  "new": "ایجاد",
+  "contradictionErr": "عدم مغایرت",
+  "customerNameErr": "لطفا نام مشتری را وارد نمایید",
+  "serialNo": "شماره سریال",
+  "customerName": "نام مشتری",
+  "creationDateTime": "تاریخ و ساعت ایجاد",
+  "actioner": "اقدام کننده",
+  "describtions": "توضیحات",
+  "closeDateTime": "تاریخ و ساعت بستن",
+  "closedBy": "بسته شده توسط",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "accountsEditSuccessMessage": "با موفقیت ویرایش شد",
+  "accountsAddSuccessMessage": "با موفقیت افزوده شد"
+ },
+ "findCustomerModal": {
+  "ListOfLegalEntities": "لیست اشخاص حقوقی",
+  "id": "شناسه",
+  "legalName": "نام حقوقی",
+  "nationalId": "شناسه ی ملی",
+  "show": "نمایش",
+  "select": "انتخاب",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "newCustomerLegalPersonForm": {
+   "title": "مشاهده",
+   "nameLegalEntity": "نام شخص حقوقی",
+   "nameLegalIntityErr": "لطفا نام شخص حقوقی را وارد کنید",
+   "nationalId": "شناسه ی ملی",
+   "regNum": "شماره ثبت",
+   "postalCode": "کد پستی",
+   "country": "کشور",
+   "state": "استان",
+   "parish": "شهرستان",
+   "city": "شهر",
+   "tel": "تلفن",
+   "fax": "فکس",
+   "address": "آدرس",
+   "confirm": "تایید",
+   "cancel": "انصراف"
+  }
+ }
+}

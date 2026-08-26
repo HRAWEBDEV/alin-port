@@ -1,0 +1,55 @@
+{
+ "title": "تخفیفات",
+ "reportFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "folio": "فولیو",
+  "customer": "مشتری",
+  "roomType": "نوع اتاق",
+  "print": "چاپ",
+  "search": "جستجو",
+  "invoice": "صورتحساب",
+  "roomLabel": "شماره اتاق",
+  "guestName": "نام مهمان"
+ },
+ "reportGrid": {
+  "date": "تاریخ",
+  "folioNo": "شماره پذیرش",
+  "roomLabel": "اتاق",
+  "guestName": "نام مهمان",
+  "customerName": "نام مشتری",
+  "revenueName": "نام درآمد",
+  "salePrice": "قیمت فروش",
+  "boardPrice": "قیمت برد",
+  "discount": "تخفیف",
+  "deductionFromPrice": "کسر از قیمت",
+  "noItemFound": "آیتمی یافت نشد",
+  "actions": "عملیات",
+  "folio": "فولیو",
+  "invoice": "صورتحساب",
+  "percentageDecrease": "% کاهش"
+ },
+ "reportDetails": {
+  "totalDiscount": "جمع تخفیف",
+  "totalBoard": "جمع برد",
+  "totalSValue": "جمع فروش",
+  "totalDeductionFromPrice": "جمع کسر از قیمت"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام مشتری"
+ },
+ "findFolioModal": {
+  "title": "لیست فولیو",
+  "search": "جستجو"
+ },
+ "findFolioGrid": {
+  "row": "ردیف",
+  "folioNo": "شماره پذیرش",
+  "folioName": "نام"
+ }
+}

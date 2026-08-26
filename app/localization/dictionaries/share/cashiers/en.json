@@ -1,0 +1,40 @@
+{
+ "title": "صندوقدارها",
+ "deleteSnackbarMessage": "با موفقیت حذف شد",
+ "deleteConfirmBoxMessage": "آیا از حذف صندوقدار اطمینان دارید؟",
+ "gridInfo": {
+  "row": "ردیف",
+  "name": "نام صندوقدار",
+  "actions": "عملیات",
+  "delete": "حذف",
+  "showCashBoxes": "مشاهده صندوق ها"
+ },
+ "newCashierModal": {
+  "title": "صندوقدار جدید",
+  "newSnackbarMessage": "با موفقیت اضافه شد",
+  "selectedCashierError": "انتخاب حداقل یک صندوقدار الزامی است",
+  "grid": {
+   "gridInfo": {
+    "row": "ردیف",
+    "firstName": "نام",
+    "lastName": "نام خانوادگی"
+   }
+  },
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "cashierCashBoxesModal": {
+  "title": "انتخاب صندوق",
+  "newSnackbarMessage": "با موفقیت اضافه شد",
+  "cashBoxErrorMessage": "انتخاب حداقل یک صندوق الزامی است",
+  "grid": {
+   "gridInfo": {
+    "row": "ردیف",
+    "cashName": "نام صندوق",
+    "programName": "نام برنامه"
+   }
+  },
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

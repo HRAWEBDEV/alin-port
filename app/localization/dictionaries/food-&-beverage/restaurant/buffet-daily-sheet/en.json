@@ -1,0 +1,55 @@
+{
+ "title": "Breakfast Buffet",
+ "validation": {
+  "requiredDate": "Please select a date"
+ },
+ "actions": {
+  "date": "Date",
+  "search": "Search",
+  "add": "Create",
+  "delete": "Delete",
+  "close": "Close",
+  "print": "Print",
+  "items": "Buffet Items",
+  "closeConfirm": "Closing the buffet will make this day no longer editable. Are you sure?",
+  "deleteConfirm": "Are you sure you want to delete this day's buffet?"
+ },
+ "items": {
+  "title": "Buffet Items",
+  "search": "Search",
+  "row": "Row",
+  "itemName": "Title",
+  "unit": "Unit",
+  "delete": "Delete",
+  "close": "Close",
+  "deleteConfirm": "Are you sure you want to remove this item from the buffet item list?",
+  "add": {
+   "title": "Add Item To Buffet",
+   "search": "Search",
+   "code": "Code",
+   "itemName": "Title",
+   "system": "System",
+   "status": "Status",
+   "added": "Added",
+   "selected": "Selected Item",
+   "duplicate": "This item has already been added to the buffet item list",
+   "saved": "Item added to the buffet successfully",
+   "cancel": "Cancel",
+   "confirm": "Confirm"
+  }
+ },
+ "grid": {
+  "row": "Row",
+  "itemName": "Title",
+  "unit": "Unit",
+  "firstAmount": "Initial Amount",
+  "nextAmount": "Recharge",
+  "outAmount": "Return",
+  "consumed": "Consumed",
+  "validation": {
+   "negative": "Amount cannot be negative",
+   "outExceeds": "Return cannot exceed initial amount plus recharge",
+   "firstAmountZero": "Initial amount cannot be zero"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "title": "عملکرد اتاق ها",
+ "fromDate": "از تاریخ",
+ "toDate": "تا تاریخ",
+ "roomType": "نوع اتاق",
+ "all": "همه",
+ "BToB": "مشتریان تجاری (B to B)",
+ "BToC": "مصرف کننده نهایی (B to C)",
+ "customer": "مشتری",
+ "pdf": "PDF",
+ "excel": "Excel",
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام مشتری"
+ }
+}

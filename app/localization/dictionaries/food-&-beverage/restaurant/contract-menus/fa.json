@@ -1,0 +1,97 @@
+{
+ "title": "لیست منوهای قراردادی",
+ "addSuccessMessage": "منوی قراردادی با موفقیت ثبت شد",
+ "editSuccessMessage": "منوی قراردادی با موفقیت ویرایش شد",
+ "deleteSuccessMessage": "منوی قراردادی با موفقیت حذف شد",
+ "cancelConfirmBoxMessage": "آیا از حذف منوی قراردادی اطمینان دارید؟",
+ "disableConfirmBoxMessage": "آیا از تغییر وضعیت منوی قراردادی اطمینان دارید؟",
+ "disableSuccessMessage": " وضعیت منوی قراردادی با موفقیت تغییر پیدا کرد ",
+ "contractMenuFilters": {
+  "deactivate": "غیرفعال",
+  "active": "فعال"
+ },
+ "contractMenuGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "actions": "عملیات",
+  "showContractMenuItems": "جزییات",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "active": "فعال",
+  "deactivate": "غیرفعال"
+ },
+ "findContractModal": {
+  "title": "لیست  قرارداد",
+  "row": "ردیف",
+  "name": "عنوان",
+  "cancel": "برگشت",
+  "confirm": "تایید"
+ },
+ "newContractModal": {
+  "editTitle": "ویرایش منوی قراردادی",
+  "addTitle": "افزودن منوی قراردادی",
+  "confirm": "تایید",
+  "cancel": "برگشت"
+ },
+ "newContractForm": {
+  "contract": "عنوان قرارداد",
+  "name": "عنوان",
+  "untilDate": "تا تاریخ",
+  "fromDate": "از تاریخ",
+  "search": "جستجو",
+  "select": "انتخاب"
+ },
+ "newContractFormValidation": {
+  "requiredName": "عنوان را وارد کنید",
+  "invalidFromDate": "بازه تاریخی معتبر نیست",
+  "requiredUntilDate": "تاریخ را انتخاب کنید",
+  "requiredFromDate": "تاریخ را انتخاب کنید"
+ },
+ "contractMenuItemFilter": {
+  "itemGroup": "گروه",
+  "name": "عنوان منوی قراردادی"
+ },
+ "contractMenuItemGrid": {
+  "itemCode": "کد",
+  "name": "عنوان",
+  "itemGroupName": "گروه (نام منوی)",
+  "arzName": "واحد پول",
+  "price": "قیمت",
+  "serviceRate": "سرویس %",
+  "taxRate": "مالیات %",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "title": "لیست آیتم های منوی قراردادی"
+ },
+ "findItemProgramModal": {
+  "row": "ردیف",
+  "itemName": "نام آیتم فروش",
+  "title": "لیست آیتم های فروش",
+  "cancel": "برگشت",
+  "confirm": "تایید",
+  "search": "جستجو"
+ },
+ "newContractMenuItemModal": {
+  "editTitle": "ویرایش آیتم منوی قراردادی",
+  "addTitle": "افزودن آیتم منوی قراردادی",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newContractMenuItemForm": {
+  "itemMenu": "آیتم فروش",
+  "price": "قیمت",
+  "arzType": "نوع ارز",
+  "serviceRate": "درصد سرویس",
+  "taxRate": "درصد مالیات"
+ },
+ "newContractMenuItemFormValidation": {
+  "requiredItemMenuName": "آیتم فروش را انتخاب کنید",
+  "requiredPrice": "قیمت را وارد کنید",
+  "requireArzType": "نوع ارز را وارد کنید",
+  "requiredTaxRate": "درصد مالیات را وارد کنید",
+  "requiredServiceRate": "درصد سرویس را وارد کنید"
+ }
+}

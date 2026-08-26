@@ -1,0 +1,205 @@
+{
+ "title": "قرارداد های جاری",
+ "archiveTitle": "آرشیو قرارداد ها",
+ "customer": "مشتری",
+ "contractNo": "شماره قرارداد",
+ "refContractNo": "شماره قرارداد مرجع",
+ "search": "جستجو",
+ "fromDate": "از تاریخ",
+ "untilDate": "تا تاریخ",
+ "print": "چاپ",
+ "venueSanses": "سانس های مکان ورزشی یا تفریحی",
+ "requiredSelectVenueMessage": "انتخاب مکان ورزشی الزامی است",
+ "requiredVenueMessage": "برای مکان ورزشی",
+ "requriredVenueSansMessage": "سانس انتخاب نشده است",
+ "requiredVenuePriceMessage": "قیمت هر جلسه وارد نشده است",
+ "requiredVenueCountMessage": "تعداد جلسات وارد نشده است",
+ "invalidVenueErrorMessage": "مکان ورزشی یا تفریحی انتخابی ، تکراری است",
+ "deleteContractVenueConfirmBoxMessage": "آیا از حذف این مکان اطمینان دارید؟",
+ "deleteLastDataErrorMessage": "باید حداقل یک مکان ورزشی یا تفریحی وجود داشته باشد",
+ "requiredSelectSansMessage": "انتخاب سانس الزامی است",
+ "duplicateSansErrorMessage": "سانس انتخاب شده تکراری میباشد",
+ "closeContractConfirmBoxMessage": "آیا از بستن این قرارداد اطمینان دارید؟",
+ "removeContractConfirmBoxMessage": "آیا از حذف این قرارداد اطمینان دارید؟",
+ "removeSansConfirmBoxMessage": "آیا از حذف این سانس اطمینان دارید؟",
+ "usedSansErrorMessage": "سانس استفاده شده را نمیتوان حذف کرد",
+ "changeDateCauseLoseItems": "در صورت تغییر تاریخ تمامی سانس هایی که استفاده نشده حذف میگردد",
+ "contractVenue": {
+  "title": "قرارداد مجموعه ورزشی",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام تجاری"
+ },
+ "findContractModal": {
+  "title": "لیست قرارداد های مرجع"
+ },
+ "findContractGrid": {
+  "contractNo": "شماره قرارداد مرجع",
+  "customer": "طرف قرارداد"
+ },
+ "contractsGrid": {
+  "contractNo": "شماره قرارداد",
+  "customerName": "نام مشتری",
+  "createdDate": "تاریخ ایجاد",
+  "fromDate": "تاریخ شروع",
+  "untilDate": "تاریخ پایان",
+  "sumValue": "مبلغ قرارداد",
+  "sumPayment": "جمع پرداخت",
+  "remain": "مانده",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "payment": "پرداخت",
+  "close": "بستن",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "sessionCount": "تعداد جلسه",
+  "remainingSessions": "جلسات باقیمانده"
+ },
+ "newOrEditContractForm": {
+  "contractNo": "شماره قرارداد",
+  "refContractNo": "شماره قرارداد مرجع",
+  "customer": "مشتری",
+  "search": "جستجو",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "comment": "توضیحات"
+ },
+ "newOrEditContractGrid": {
+  "row": "ردیف",
+  "venue": "مکان های ورزشی و تفریحی",
+  "sessionsCount": "تعداد جلسات",
+  "sessionPrice": "قیمت هر جلسه",
+  "actions": "عملیات",
+  "sanses": "سانس ها",
+  "delete": "حذف"
+ },
+ "findVenueModal": {
+  "title": "لیست مکان های ورزشی و تفریحی",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findVenueGrid": {
+  "row": "ردیف",
+  "title": "عنوان"
+ },
+ "sansesFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ"
+ },
+ "sansesGrid": {
+  "date": "تاریخ",
+  "day": "روز هفته",
+  "sansNo": "شماره سانس",
+  "fromTime": "از ساعت",
+  "untilTime": "تا ساعت",
+  "people": "نفرات",
+  "exclusive": "اختصاصی",
+  "price": "قیمت",
+  "used": "استفاده شده",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "newOrEditSansModal": {
+  "newTitle": "افزودن سانس",
+  "editTitle": "اصلاح سانس",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditSansForm": {
+  "solo": "انفرادی",
+  "exclusive": "اختصاصی",
+  "selectSans": "انتخاب سانس",
+  "day": "روز هفته",
+  "sans": "نوبت",
+  "fromTime": "از ساعت",
+  "untilTime": "تا ساعت",
+  "amount": "تعداد",
+  "price": "قیمت",
+  "dates": "تاریخ سانس"
+ },
+ "newOrEditSansFormValidation": {
+  "amountErrorMessage": "تعداد را وارد کنید",
+  "priceErrorMessage": "قیمت را وارد کنید",
+  "datesErrorMessage": "تاریخ سانس را انتخاب کنید"
+ },
+ "findSansModal": {
+  "title": "لیست سانس های قابل انتخاب",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findSansGrid": {
+  "day": "روز هفته",
+  "sansNo": "شماره سانس",
+  "fromTime": "از ساعت",
+  "untilTime": "تا ساعت"
+ },
+ "paymentsModal": {
+  "title": "لیست دریافت و پرداخت",
+  "totalValue": "جمع کل"
+ },
+ "paymentsFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "payType": "نوع پرداخت",
+  "currencyType": "نوع ارز",
+  "program": "زیرسیستم",
+  "cashType": "بابت",
+  "print": "چاپ"
+ },
+ "paymentsGrid": {
+  "date": "تاریخ",
+  "cashType": "بابت",
+  "payType": "نوع پرداخت",
+  "serialNo": "شماره سند",
+  "currencyName": "نام ارز",
+  "sValue": "مبلغ",
+  "cashierName": "صندوقدار",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "return": "برگشت",
+  "description": "شرح",
+  "comment": "توضیحات",
+  "receipt": "رسید"
+ },
+ "newPaymentModal": {
+  "title": "دریافت و پرداخت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newPaymentModalForm": {
+  "dateTime": "تاریخ و ساعت",
+  "serial": "سریال",
+  "currency": "نوع ارز",
+  "docType": "نوع سند",
+  "for": "بابت",
+  "amount": "مبلغ",
+  "paymentType": "نوع پرداخت",
+  "paymentNumber": "شماره رسید پرداخت",
+  "paymentDate": "تاریخ پرداخت",
+  "bankAccount": "حساب بانکی",
+  "customerName": "به حساب",
+  "pcPos": "کارتخوان",
+  "sentToPcPos": "ارسال به کارتخوان",
+  "comment": "توضیحات"
+ },
+ "newPaymentModalFormValidation": {
+  "sValueMessage": "مبلغ را وارد کنید",
+  "bankAccountMessage": "حساب بانکی را انتخاب کنید",
+  "currencyMessage": "نوع ارز را انتخاب کنید",
+  "docTypeMessage": "نوع سند را انتخاب کنید",
+  "cashTypesMessage": "بابت را انتخاب کنید",
+  "payTypesMessage": "نوع پرداخت را انتخاب کنید",
+  "requiredPaymentNo": "شماره رسید را وارد کنید"
+ }
+}

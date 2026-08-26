@@ -1,0 +1,95 @@
+{
+ "title": "مانده حساب مشتریان",
+ "balanceFilters": {
+  "customer": "مشتری",
+  "search": "جستجو",
+  "print": "چاپ",
+  "residentGuest": "مهمان مقیم",
+  "prePayment": "پیش پرداخت",
+  "reserves": "رزروها",
+  "excel": "اکسل",
+  "update": "به روزآوری"
+ },
+ "balanceGrid": {
+  "customerCode": "کد مشتری",
+  "customerName": "نام مشتری",
+  "invoiceNo": "صورتحساب",
+  "prePayment": "پیش پرداخت",
+  "reserve": "رزرو ها",
+  "occupied": "مهمان مقیم",
+  "sValue": "جمع"
+ },
+ "balanceDetails": {
+  "sValue": "جمع کل",
+  "invoiceSum": "جمع صورتحساب",
+  "occupiedSum": "جمع مهمان مقیم",
+  "depositSum": "جمع پیش پرداخت",
+  "bookingSum": "جمع رزروها"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "code": "کد",
+  "customerName": "نام تجاری"
+ },
+ "prePaymentModal": {
+  "title": "پیش دریافت از مشتری",
+  "totalRemain": "جمع مانده",
+  "allRemain": "مانده کل"
+ },
+ "prePaymentFilters": {
+  "customer": "مشتری",
+  "print": "چاپ"
+ },
+ "prePaymentGrid": {
+  "date": "تاریخ",
+  "payType": "نوع پرداخت",
+  "comment": "شرح",
+  "sValue": "مبلغ",
+  "besValue": "تسویه شده",
+  "remainValue": "مانده",
+  "detail": "جزئیات"
+ },
+ "prePaymentDepositTurnoverModal": {
+  "title": "گردش یک پیش دریافت",
+  "total": "جمع کل"
+ },
+ "prePaymentDepositTurnoverGrid": {
+  "date": "تاریخ",
+  "folioNo": "شماره پذیرش",
+  "invoiceNo": "شماره صورتحساب",
+  "comment": "شرح",
+  "sValue": "مبلغ",
+  "invoice": "صورتحساب"
+ },
+ "reserveListModal": {
+  "title": "لیست رزرو های جاری"
+ },
+ "reserveListFilters": {
+  "customer": "مشتری",
+  "reserveNo": "شماره رزرو",
+  "credit": "اعتباری",
+  "cash": "نقدی",
+  "all": "همه",
+  "print": "چاپ"
+ },
+ "reserveListGrid": {
+  "reserveDate": "تاریخ رزرو",
+  "checkInDate": "تاریخ ورود",
+  "reservator": "رزرو کننده",
+  "customerName": "نام مشتری",
+  "sValue": "مبلغ",
+  "payment": "پرداخت",
+  "remain": "مانده",
+  "show": "نمایش"
+ },
+ "reserveListDetails": {
+  "totalSValue": "جمع مبلغ",
+  "totalPayments": "جمع پرداخت",
+  "remain": "مانده"
+ }
+}

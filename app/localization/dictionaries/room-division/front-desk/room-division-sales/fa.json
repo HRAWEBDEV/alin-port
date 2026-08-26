@@ -1,0 +1,49 @@
+{
+ "title": "فروش بخش اقامتي",
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "row": "ردیف",
+  "name": "نام مشتری"
+ },
+ "gridInfo": {
+  "folioNo": "شماره پذیرش",
+  "roomLabel": "شماره اتاق",
+  "guestName": "نام مهمان",
+  "customerName": "نام مشتری",
+  "itemName": "عنوان",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "tax": "مالیات",
+  "totalValue": "جمع",
+  "payedValue": "پرداختی",
+  "service": "سرویس",
+  "noItemFound": "آیتمی یافت نشد",
+  "actions": "صورتحساب"
+ },
+ "roomSalesReportFilter": {
+  "revenue": "درآمد",
+  "expectedRevenue": "درآمد قابل انتظار",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "revenueType": "نوع درآمد",
+  "costCenter": "مرکز درآمد",
+  "summary": "خلاصه",
+  "detailed": "مشروح",
+  "customer": "مشتری",
+  "generateExcellReport": "اکسل",
+  "print": "چاپ",
+  "title": "فیلتر های گزارش فروش بخش اقامتی",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها"
+ },
+ "roomSalesReportDetail": {
+  "totalSaleValue": "جمع فروش",
+  "totalDiscountValue": "تخفیفات",
+  "totalNetValue": "خالص فروش",
+  "totalServiceValue": "سرویس",
+  "totalTaxValue": "مالیات",
+  "totalValue": "جمع کل"
+ }
+}

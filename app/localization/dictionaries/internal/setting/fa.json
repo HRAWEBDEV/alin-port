@@ -1,0 +1,40 @@
+{
+ "title": "تنظیمات برنامه",
+ "settings": {
+  "general": "عمومی"
+ },
+ "countries": {
+  "iran": "ایران"
+ },
+ "printerSettings": {
+  "title": "تنظیمات پرینتر",
+  "defaultPrinter": "پرینتر پیش فرض"
+ },
+ "hotkeysSettings": {
+  "title": "کلید‌های میانبر",
+  "general": "عمومی",
+  "foodAndBeverage": {
+   "title": "غذا و نوشیدنی",
+   "restaurant": {
+    "title": "رستوران",
+    "newOrder": {
+     "title": "فروش",
+     "closeInvoice": "بستن سفارش",
+     "saveOrder": "ثبت سفارش",
+     "printBill": "چاپ صورتحساب",
+     "printEnglishBill": "چاپ صورتحساب انگلیسی",
+     "printBox": "رسید صندوق"
+    }
+   }
+  }
+ },
+ "uiSettings": {
+  "title": "تنظیمات رابط کاربری",
+  "fontSizeSettings": {
+   "title": "اندازه نوشته ها",
+   "normal": "معمولی",
+   "bigger": "بزرگتر",
+   "smaller": "کوچکتر"
+  }
+ }
+}

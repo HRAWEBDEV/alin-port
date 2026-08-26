@@ -1,0 +1,15 @@
+{
+ "title": "فیلد های الزامی",
+ "editEssentialFieldsSuccessMessage": "فیلد های الزامی با موفقیت ذخیره شد",
+ "notEditableCellErrorMessage": "این سلول قابلیت تغییر ندارد",
+ "internal": "داخلی",
+ "external": "خارجی",
+ "identifer": "شناسه",
+ "reservation": "رزرواسیون",
+ "guest": "مهمان",
+ "participant": "همراه",
+ "register": "پذیرش",
+ "fastRegister": "پذیرش سریع",
+ "fieldname": "نام فیلد",
+ "save": "ذخیره"
+}

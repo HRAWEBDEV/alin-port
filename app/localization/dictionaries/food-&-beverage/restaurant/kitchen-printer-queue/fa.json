@@ -1,0 +1,29 @@
+{
+ "title": "صف ارسال به چاپگر آشپزخانه",
+ "printSnackbarMessage": "با موفقیت چاپ شد",
+ "wrapperGrid": {
+  "code": "کد",
+  "name": "عنوان",
+  "amount": "تعداد",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "dailyNo": "سریال روزانه",
+  "orderType": "نوع سفارش",
+  "saleType": "نوع فروش",
+  "saleTime": "نوبت",
+  "tableNo": "شماره میز",
+  "tagName": "برچسب",
+  "orderCenterName": "سفارش گیرنده",
+  "print": "چاپ",
+  "reprint": "چاپ مجدد"
+ },
+ "confirmPrintModal": {
+  "title": "تایید آماده سازی در آشپزخانه",
+  "dailyNo": "سریال روزانه",
+  "code": "کد",
+  "name": "عنوان",
+  "confirmMessage": "آماده تحویل به مشتری میباشد",
+  "cancel": "انصراف",
+  "confirm": "چاپ"
+ }
+}

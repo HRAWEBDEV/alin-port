@@ -1,0 +1,57 @@
+{
+ "title": "تخصیص اتاق",
+ "cancel": "بازگشت",
+ "saveRoomAllocationSuccessMessage": "تخصیص اتاق با موفقیت انجام شد",
+ "saveRoomAllocationSmartSuccessMessage": "تخصیص هوشمند با موفقیت انجام شد",
+ "completeRoomAllocationWarning": "به همه ی روزها اتاق تخصیص داده نشده است",
+ "roomAllocationFilters": {
+  "allocationType": "نوع",
+  "entryDate": "تاریخ ورود",
+  "reservationNumber": "شماره رزرو",
+  "reservationType": "نوع رزرو",
+  "roomType": "نوع اتاق",
+  "groupName": "نام گروه",
+  "SmartRoomAllocation": "تخصیص هوشمند اتاق",
+  "allRooms": "همه",
+  "noAllocation": "تخصیص داده نشده",
+  "allocated": "تخصیص داده شده"
+ },
+ "roomAllocationTable": {
+  "reservationNumber": "شماره رزرو",
+  "reservatore": "رزرو کننده",
+  "roomType": "نوع اتاق",
+  "entryDate": "تاریخ ورود",
+  "DateDeparture": "تاریخ خروج",
+  "stayingTime": "مدت اقامت",
+  "numberGuests": "تعداد مهمان",
+  "groupName": "نام گروه",
+  "vipType": "نوع وی آی پی",
+  "allocation": "تخصیص اتاق",
+  "reservation": "مشاهده رزرو",
+  "actions": "عملیات",
+  "roomLabel": "شماره اتاق"
+ },
+ "newRoomAllocationModal": {
+  "title": "تخصیص اتاق",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "removeAllRooms": "حذف تمام اتاق‌ها"
+ },
+ "newRoomAllocationForm": {
+  "roomType": "نوع اتاق",
+  "room": "اتاق"
+ },
+ "newRoomAllocationGrid": {
+  "date": "تاریخ",
+  "roomNo": "شماره اتاق"
+ },
+ "findRoomModal": {
+  "title": "انتخاب اتاق",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "roomAllocationSummaryModal": {
+  "title": "گزارش تخصیص هوشمند",
+  "smartAllocationSuccessMessage": "تخصیص هوشمند با موفقیت انجام شد"
+ }
+}

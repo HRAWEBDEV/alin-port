@@ -1,0 +1,69 @@
+{
+ "title": "مرور حساب",
+ "accFilters": {
+  "startDate": "از تاریخ",
+  "endDate": "تا تاریخ",
+  "startDoc": "از سند",
+  "endDoc": "تا سند",
+  "center": "مرکز",
+  "print": "چاپ",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "definitive": "اسناد قطعی",
+  "normal": "اسناد عادی",
+  "draft": "اسناد پیش نویس",
+  "opening": "افتتاحیه",
+  "closing": "اختتامیه",
+  "adjustment": "تعدیل طبقه بندی",
+  "nonPermanentAccounts": "بستن حساب های غیر دائمی",
+  "accName": "نام حساب",
+  "generateExcellReport": "گزارش اکسل"
+ },
+ "accGrid": {
+  "accCode": "کد حساب",
+  "accName": "نام حساب",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "nextLevel": "سطح بعد",
+  "turnover": "گردش",
+  "remaining": "مانده",
+  "floatingOne": "شناور 1",
+  "floatingTwo": "شناور 2",
+  "actions": "عملیات"
+ },
+ "accDetials": {
+  "totalDebtor": "جمع بدهکار",
+  "totalCreditor": "جمع بستانکار",
+  "remaining": "مانده"
+ },
+ "nextLevelModal": {
+  "mLevelTitle": "سطح معین",
+  "tLevelTitle": "سطح تفصیلی",
+  "floatOneLevelTitle": "سطح شناور 1",
+  "floatTwoLevelTitle": "سطح شناور 2"
+ },
+ "nextLevelFilters": {
+  "accName": "نام حساب",
+  "startDate": "از تاریخ",
+  "endDate": "تا تاریخ",
+  "startDoc": "از سند",
+  "endDoc": "تا سند",
+  "center": "مرکز",
+  "floatAcc": "حساب شناور",
+  "print": "چاپ",
+  "definitive": "قطعی",
+  "normal": "عادی",
+  "draft": "پیش نویس",
+  "opening": "افتتاحیه",
+  "closing": "اختتامیه",
+  "adjustment": "طبقه بندی",
+  "nonPermanentAccounts": "بستن",
+  "generateExcellReport": "گزارش اکسل"
+ },
+ "floatAccountModal": {
+  "title": "انتخاب حساب شناور",
+  "row": "ردیف",
+  "floatAccount": "حساب شناور",
+  "search": "جستجو"
+ }
+}

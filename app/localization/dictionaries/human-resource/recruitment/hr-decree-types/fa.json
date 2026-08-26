@@ -1,0 +1,19 @@
+{
+ "title": "انواع حکم",
+ "toggleStateDecreeTypeConfirmBoxMessage": "آیا از تغییر وضعیت این نوع حکم مطمئن هستید؟",
+ "decreeTypeFilters": {
+  "active": "فعال",
+  "deactivate": "غیرفعال",
+  "legalRate": "نرخ جایگزین",
+  "normalRate": "نرخ عادی"
+ },
+ "decreeTypeGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "legalRate": "نرخ جایگزین",
+  "normalRate": "نرخ عادی",
+  "active": "فعال",
+  "deactivate": "غیرفعال",
+  "actions": "عملیات"
+ }
+}

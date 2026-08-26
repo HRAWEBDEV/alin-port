@@ -1,0 +1,39 @@
+{
+ "title": "لیست مهمانان",
+ "guestsFilters": {
+  "dateFrom": "از تاریخ",
+  "dateUntil": "تا تاریخ",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "reserveNo": "شماره رزرو",
+  "nationality": "ملیت",
+  "customer": "مشتری",
+  "all": "همه",
+  "current": "جاری",
+  "canceled": "لغو شده"
+ },
+ "guestsGrid": {
+  "reservationNumber": "شماره رزرو",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "customer": "مشتری",
+  "roomType": "نوع اتاق",
+  "entryDate": "تاریخ ورود",
+  "dateOfDeparture": "تاریخ خروج",
+  "stayingTime": "مدت اقامت",
+  "nationality": "ملیت",
+  "reservationDate": "تاریخ رزرو",
+  "cancellationDate": "تاریخ لغو",
+  "show": "نمایش"
+ },
+ "findCustomerModal": {
+  "title": "انتخاب مشتری",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "name": "نام مشتری"
+ }
+}

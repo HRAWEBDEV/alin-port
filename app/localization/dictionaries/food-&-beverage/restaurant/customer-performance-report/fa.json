@@ -1,0 +1,32 @@
+{
+ "title": "گزارش آماری کارکرد مشتریان",
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "row": "ردیف",
+  "name": "نام مشتری"
+ },
+ "customerReportFilter": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "customer": "مشتری",
+  "summary": "خلاصه",
+  "detailed": "مشروح",
+  "requiredCustomer": "مشتری را وارد کنید",
+  "generateExcellReport": "گزارش اکسل"
+ },
+ "gridInfo": {
+  "orderDate": "تاریخ",
+  "customerCode": "کد مشتری",
+  "customerName": "نام مشتری",
+  "appetizerCount": "پیش غذا",
+  "mainCourseCount": "غذا اصلی",
+  "dessertCount": "دسر",
+  "beverageCount": "نوشیدنی",
+  "itemCode": "کد",
+  "itemName": "عنوان",
+  "itemKindName": "نوع",
+  "totalCount": "تعداد"
+ }
+}

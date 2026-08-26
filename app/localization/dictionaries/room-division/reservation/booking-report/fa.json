@@ -1,0 +1,58 @@
+{
+ "title": "گزارش رزرو",
+ "bookingReportFilters": {
+  "title": "فیلتر های گزارش",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "checkinDate": "تاریخ ورود",
+  "registerDate": "تاریخ ثبت",
+  "customer": "مشتری",
+  "boardType": "نوع برد",
+  "ratePlan": "طرح فروش",
+  "search": "جستجو",
+  "arzType": "نوع ارز",
+  "current": "جاری",
+  "charged": "شارژ شده",
+  "approved": "تایید شده",
+  "awaitingConfirmation": "در انتظار تایید",
+  "waitingList": "لیست انتظار",
+  "justCanceled": "فقط لغو شده",
+  "print": "چاپ",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها"
+ },
+ "bookingReportGrid": {
+  "reserveNo": "شماره رزرو",
+  "userPersonName": "رزرو کننده",
+  "customer": "مشتری",
+  "roomCount": "تعداد اتاق",
+  "checkinDate": "تاریخ ورود",
+  "nights": "شب اقامت",
+  "sValue": "مبلغ",
+  "comment": "توضیحات",
+  "show": "نمایش",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "bookingReportDetails": {
+  "roomCount": "تعداد اتاق",
+  "totalNight": "جمع اتاق شب",
+  "totalValue": "جمع مبلغ",
+  "roomRateAvg": "میانگین نرخ اتاق",
+  "nightAvg": "میانگین مدت اقامت"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام مشتری"
+ },
+ "findRatePlanModal": {
+  "title": "انتخاب طرح فروش",
+  "search": "جستجو"
+ },
+ "findRatePlanGrid": {
+  "title": "عنوان"
+ }
+}

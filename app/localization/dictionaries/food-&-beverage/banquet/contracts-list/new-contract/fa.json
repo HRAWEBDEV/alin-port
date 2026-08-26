@@ -1,0 +1,191 @@
+{
+ "newContractModalForm": {
+  "salonsNotFound": "برای تاریخ و نوبت انتخاب شده ، سالن قابل رزرو وجود ندارد",
+  "contractNo": "شماره قرارداد",
+  "customer": "مشتری",
+  "preBooking": "پیش رزرو",
+  "saleTime": "نوبت",
+  "fristName": "نام",
+  "lastName": "نام خانوادگی",
+  "banquetType": "نوع مراسم",
+  "banquetFromDate": "از تاریخ",
+  "banquetToDate": "تا تاریخ",
+  "refContractNo": "شماره قرارداد مرجع",
+  "settlementDate": "مهلت تسویه",
+  "fromTime": "از ساعت",
+  "toTime": "تا ساعت",
+  "male": "مرد",
+  "female": "زن",
+  "persons": "تعداد مهمان",
+  "comment": "توضیحات",
+  "createDateTime": "تاریخ و ساعت",
+  "personName": "کاربر",
+  "customerAgent": "نماینده مشتری",
+  "mobile": "تلفن همراه",
+  "nationalCode": "کد ملی",
+  "companyNationalCode": "شناسه ملی",
+  "address": "آدرس",
+  "contractDetails": "شرایط قرارداد",
+  "confirm": "تایید",
+  "selectNote": "انتخاب متن"
+ },
+ "newContractModal": {
+  "editTitle": "ویرایش قرارداد",
+  "addTitle": "قرارداد جدید",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newContractNote": {
+  "title": "شرایط قرارداد",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "contractSalon": {
+  "deleteSalonConfirmMessage": "آیا از حذف سالن اطمینان دارید؟",
+  "invalidDateMessage": "تاریخ باید در بازه زمانی قرارداد باشد",
+  "salon": "سالن",
+  "date": "تاریخ",
+  "fromTime": "از ساعت",
+  "toTime": "تا ساعت",
+  "count": "تعداد",
+  "type": "نوع",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "orderItems": "سفارشات",
+  "newTitle": "ایجاد سالن",
+  "editTitle": "اصلاح سالن",
+  "guestCount": "تعداد مهمان",
+  "male": "مرد",
+  "female": "زن",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerModal": {
+  "title": "انتخاب مشتری",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "customerCode": "کد مشتری",
+  "brand": "نام تجاری",
+  "customerType": "نوع مشتری",
+  "market": "بازار",
+  "commissionRate": "درصد کمیسیون",
+  "nameOrLegalName": "نام حقیقی یا حقوقی"
+ },
+ "findContractModal": {
+  "title": "لیست قرارداد های مرجع",
+  "contract": "شماره قرارداد"
+ },
+ "findContractGrid": {
+  "contractNo": "شماره قرارداد مرجع"
+ },
+ "reserveLetterFindNotes": {
+  "title": "متن های پیشفرض",
+  "search": "جستجو",
+  "row": "ردیف",
+  "text": "متن",
+  "actions": "عملیات",
+  "new": "جدید",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "deleteNoteConfirmBoxMessage": "آیا از حذف این متن اطمینان دارید؟",
+  "result": "نتایج",
+  "prev": "قبلی",
+  "next": "بعدی",
+  "select": "انتخاب"
+ },
+ "newOrEditLetterNote": {
+  "title": "متن پیشفرض",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "orderModalGrid": {
+  "row": "ردیف",
+  "itemName": "عنوان",
+  "amount": "تعداد",
+  "date": "تاریخ ",
+  "itemCode": "کد",
+  "price": "قیمت",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "netValue": "جمع",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "details": "محتوا",
+  "salon": "سالن"
+ },
+ "ordersListFilters": {
+  "date": "تاریخ ",
+  "salon": "سالن",
+  "all": "کل",
+  "initial": "سفارشات اولیه",
+  "changed": "تغییرات",
+  "discount": "تخفیف"
+ },
+ "orderModal": { "title": "سفارشات قرارداد" },
+ "orderListDetails": {
+  "totalSValue": "جمع مبلغ",
+  "totalDiscount": "جمع تخفیف",
+  "totalService": "جمع سرویس",
+  "totalTax": "جمع مالیات",
+  "totalValue": "جمع کل"
+ },
+ "itemProgramGrids": {
+  "row": "ردیف",
+  "itemName": "عنوان",
+  "price": "قیمت",
+  "itemCount": "تعداد"
+ },
+ "itemProgramModal": {
+  "title": "ثبت سفارش ضیافت",
+  "banquetMenu": "منوی ضیافت",
+  "foodAndBeverageMenu": "منوی غذا و نوشیدنی",
+  "ancillaryMenu": "منوی خدمات جانبی",
+  "salon": "سالن",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "editOrderModal": {
+  "itemCode": "کد",
+  "itemName": "عنوان",
+  "price": "قیمت",
+  "amount": "تعداد",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "netValue": "جمع",
+  "tag": "برچسب",
+  "comment": "توضیحات",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "editeTitle": "ویرایش سفارش ضیافت",
+  "lockErrorMessage": "این یک سفارش ممتم است برای تغییرات به سفارش اصلی مراجعه کنید"
+ },
+ "findTagModal": {
+  "title": "لیست برچسب ها",
+  "comment": "توضیحات",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findTagGrid": { "comment": "توضیحات" },
+ "orderDiscountModalSchema": {
+  "discountRateAll": "نرخ تخفیف ردیف ها را وراد کنید",
+  "discountRate": "نرخ تخفیف را وارد کنید",
+  "discount": "مبلغ تخفیف را وارد کنید"
+ },
+ "orderDiscountModal": {
+  "all": "همه ردیف ها",
+  "currentRate": "نرخ تخفیف برای ردیف جاری",
+  "currentValue": "مبلغ تخفیف برای ردیف جاری",
+  "discountRateAll": "نرخ تخفیف ",
+  "discountRate": "نرخ تخفیف",
+  "discount": "مبلغ تخفیف",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "addTitle": "تخفیف قرارداد"
+ }
+}

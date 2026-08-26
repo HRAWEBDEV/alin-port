@@ -1,0 +1,34 @@
+{
+ "title": "انواع رک اتاق",
+ "deleteRackConfirmMessage": "آیا از حذف رک اطمینان دارید؟",
+ "roomRackGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "rooms": "اتاق ها"
+ },
+ "newOrEditRoomRack": {
+  "newTitle": "ایجاد رک اتاق",
+  "editTitle": "اصلاح رک اتاق",
+  "name": "عنوان",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "roomsModal": {
+  "title": "اتاق های رک",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "roomsFilters": {
+  "floor": "طبقه",
+  "roomType": "نوع اتاق",
+  "onlySelected": "فقط انتخاب شده"
+ },
+ "roomsGrid": {
+  "roomLabel": "شماره اتاق",
+  "roomType": "نوع اتاق",
+  "floor": "طبقه"
+ }
+}

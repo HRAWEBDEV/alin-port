@@ -1,0 +1,26 @@
+{
+ "title": "انبارها",
+ "cancelConfirmBoxMessage": "آیا از حذف این انبار مطمئن هستید؟",
+ "deleteSuccessMessage": "انبار مورد نظر با موفقیت حذف شد",
+ "editSuccessMessage": "انبار مورد نظر با موفقیت ویرایش شد",
+ "addSuccessMessage": "انبار مورد نظر با موفقیت اضافه شد",
+ "warehousesGrid": {
+  "code": "کد",
+  "name": "نام انبار",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "wareHouseSchema": {
+  "code": "کد را وارد کنید",
+  "requiredTitle": "نام انبار را وارد کنید"
+ },
+ "warehouseModal": {
+  "editTitle": "ویرایش انبار",
+  "addTitle": "افزودن انبار",
+  "name": "نام انبار",
+  "code": "کد",
+  "cancel": "برگشت",
+  "confirm": "تایید"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "title": "Order Tags",
+ "addOrderTagsSuccessMessage": "Order Tag Successfully added",
+ "editOrderTagsSuccessMessage": "Order Tag Edited successfully",
+ "deleteOrderTagsSuccessMessage": "Order Tag Successfully removed",
+ "deleteOrderTagsConfirm": "Are you sure you want to remove the Order Tags?",
+ "orderTagsGrid": {
+  "id": "ID",
+  "comment": "Comment",
+  "abbreviationCode": "Abbreviation Code",
+  "delete": "delete",
+  "edit": "Edit",
+  "actions": "Actions"
+ },
+ "orderTagsModal": {
+  "comment": "Comment",
+  "abbreviationCode": "Abbreviation Code",
+  "addTitle": "Add Order Tags",
+  "editTitle": "Edit Order Tags",
+  "confirm": "Confirm",
+  "cancel": "Cancel",
+  "orderTagsValidation": {
+   "abbreviationCodeErr": "Enter Abbreviation Code",
+   "commentErr": "Enter Comment"
+  }
+ }
+}

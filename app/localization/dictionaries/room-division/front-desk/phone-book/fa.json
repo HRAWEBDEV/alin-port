@@ -1,0 +1,33 @@
+{
+ "title": "دفترچه تلفن",
+ "updateContactSuccessMessage": "مخاطب با موفقیت ویرایش شد",
+ "addContactSuccessMessage": "مخاطب با موفقیت اضافه شد",
+ "deleteContactSuccessMessage": "مخاطب با موفقیت حذف شد",
+ "deleteContactConfirmMessage": "آیا از حذف این مخاطب اطمینان دارید؟",
+ "noItemFound": "موردی یافت نشد",
+ "enterContactInfo": "اطلاعات مخاطب را کامل کنید",
+ "new": "جدید",
+ "reload": "بروزرسانی مجدد",
+ "edit": "ویرایش",
+ "remove": "حذف",
+ "preview": "مشاهده",
+ "save": "ذخیره",
+ "close": "بستن",
+ "phoneBookSearch": "جستجو در مخاطبین",
+ "contactSearch": "جستجو در اطلاعات",
+ "phoneBookForm": {
+  "addTitle": "افزودن مخاطب",
+  "editTitle": "ویرایش و مشاهده مخاطب",
+  "name": "نام",
+  "lastname": "نام خانوادگی",
+  "companyName": "نام شرکت یا سازمان",
+  "jobTag": "عنوان شغلی",
+  "contactType": "نوع اطلاعات",
+  "address": "آدرس",
+  "number": "شماره",
+  "comment": "توضیحات"
+ },
+ "phoneBookFormValidation": {
+  "requiredCredential": "یکی از اطلاعات نام یا نام خانوادگی یا نام شرکت را وارد کنید"
+ }
+}

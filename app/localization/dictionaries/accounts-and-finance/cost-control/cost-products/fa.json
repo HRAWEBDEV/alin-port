@@ -1,0 +1,137 @@
+{
+ "title": "خدمات و محصولات",
+ "deleteItemMenuConfirmMessage": "آیا از حذف این آیتم مطمئن هستید؟",
+ "deleteItemRecipeMessage": "آیا از حذف این رکورد اطمینان دارید؟",
+ "itemGrid": {
+  "row": "ردیف",
+  "productCode": "کد محصول",
+  "name": "عنوان محصول",
+  "createDate": "زمان ایجاد",
+  "modules": "اتصالات",
+  "recipe": "رسپی",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "costItemsFilter": {
+  "title": "فیلتر ها",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "search": "جستجو",
+  "system": "نام سیستم",
+  "program": "نام برنامه",
+  "active": "جاری",
+  "deactivate": "حذف شده"
+ },
+ "newItemModal": {
+  "addTitle": "ایجاد محصول جدید",
+  "editTitle": "ویرایش محصول",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newItemForm": {
+  "name": "نام",
+  "linkedItem": "آیتم",
+  "unit": "واحد",
+  "scale": "واحد اندازه گیری",
+  "itemType": "نوع آیتم",
+  "revenueType": "نوع درآمد",
+  "system": "نام سیستم",
+  "createDate": "زمان ایجاد",
+  "creator": "ایجاد کننده"
+ },
+ "findPubItemModal": {
+  "title": "لیست آیتم ها",
+  "search": "جستجو"
+ },
+ "findPubItemGrid": {
+  "row": "ردیف",
+  "code": "کد",
+  "name": "عنوان"
+ },
+ "recipeCatalogModal": {
+  "title": "افزودن رسپی از کاتالوگ",
+  "search": "جستجو",
+  "system": "نام سیستم",
+  "row": "ردیف",
+  "itemName": "عنوان",
+  "recipeItemName": "کالای معادل در انبار",
+  "amount": "مقدار",
+  "scale": "واحد",
+  "cancel": "انصراف",
+  "add": "اضافه شود"
+ },
+ "newItemFormValidation": {
+  "systemError": "نام سیستم را مشخص کنید",
+  "titleError": "نام را وارد کنید",
+  "scaleError": "واحد اندازه گیری را مشخص کنید",
+  "itemTypeError": "نوع آیتم را مشخص کنید",
+  "revenueTypeError": "نوع درآمد را مشخص کنید"
+ },
+ "programGrids": {
+  "row": "ردیف",
+  "itemCode": "کد آیتم فروش",
+  "itemName": "عنوان آیتم فروش",
+  "programName": "نام برنامه",
+  "createDate": "زمان ایجاد",
+  "createUser": "نام کاربر",
+  "actions": "عملیات",
+  "delete": "حذف"
+ },
+ "programFilters": {
+  "name": "عنوان محصول",
+  "program": "نام برنامه"
+ },
+ "programModal": {
+  "title": "آیتم های فروش متصل به محصول"
+ },
+ "recipeModal": {
+  "title": "رسپی محصول"
+ },
+ "recipeFilters": {
+  "itemName": "نام محصول",
+  "date": "تاریخ"
+ },
+ "recipeGrid": {
+  "itemCode": "کد کالا",
+  "itemName": "نام کالا",
+  "amount": "مقدار",
+  "scale": "مقیاس",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "newOrEditRecipe": {
+  "title": "افزودن به رسپی محصول",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditRecipeForm": {
+  "item": "کالا",
+  "search": "جستجو",
+  "amount": "مقدار",
+  "scale": "مقیاس",
+  "comment": "توضیحات",
+  "createDate": "زمان ایجاد",
+  "creator": "ایجاد کننده"
+ },
+ "findItemModal": {
+  "title": "لیست کالا ها",
+  "search": "جستجو"
+ },
+ "findItemGrid": {
+  "row": "ردیف",
+  "code": "کد کالا",
+  "name": "نام کالا"
+ },
+ "connectItemModal": {
+  "modalTitle": "انتخاب آیتم فروش برای اتصال",
+  "search": "جستجو",
+  "program": "نام برنامه",
+  "code": "کد",
+  "title": "عنوان",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

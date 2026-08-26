@@ -1,0 +1,25 @@
+{
+ "title": "عبارات تکراری",
+ "editSuccessMessage": "ویرایش عبارت با موفقیت انجام شد",
+ "addSuccessMessage": "ذخیره عبارت با موفقیت انجام شد",
+ "deleteSuccessMessage": "حذف عبارت با موفقیت انجام شد",
+ "deleteWordConfirmBoxMessage": "آیا از حذف این عبارت مطمئن هستید؟",
+ "repeatedPhrasesGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "repeatedPhrasesFilter": {
+  "name": "عنوان"
+ },
+ "repeatedPhrasesModal": {
+  "editTitle": "ویرایش عبارت تکراری",
+  "addTitle": "ایجاد عبارت تکراری",
+  "word": "عبارت",
+  "cancel": "برگشت",
+  "confirm": "تایید"
+ },
+ "repeatedPhrasesModalSchema": { "word": "عبارت را وارد کنید" }
+}

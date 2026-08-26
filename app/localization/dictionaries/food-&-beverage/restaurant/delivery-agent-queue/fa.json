@@ -1,0 +1,78 @@
+{
+ "title": "صف نوبت پیک ها",
+ "selectDeliveryAgentErrorMessage": "انتخاب پیک الزامی است",
+ "saveDeliveryAgentQueueMessage": "نوبت جدید با موفقیت ثبت شد",
+ "updateDeliveryAgentQueueMessage": "اطلاعات تحویل با موفقیت ذخیره شد",
+ "deleteDeliverySnackbarMessage": "نوبت پیک با موفقیت حذف شد",
+ "deleteDeliveryConfirmBox": "آیا از حذف نوبت پیک اطمینان دارید؟",
+ "deliveryAgentQueueGrid": {
+  "dateTime": "تاریخ و ساعت",
+  "name": "نام پیک",
+  "attendanceDate": "اعلام حضور",
+  "orderName": "سفارش",
+  "invoiceName": "صورتحساب",
+  "subscription": "اشتراک",
+  "deliveryByAgent": "تحویل به پیک",
+  "actions": "عملیات",
+  "delivery": "تحویل",
+  "details": "جزئیات",
+  "delete": "حذف"
+ },
+ "deliveryFilters": {
+  "current": "جاری",
+  "archive": "آرشیو",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "deliveryAgent": "پیک",
+  "waiting": "در انتظار",
+  "agentDelivery": "تحویل پیک",
+  "customerDelivery": "تحویل مشتری",
+  "return": "برگشت",
+  "total": "کل"
+ },
+ "addressModal": {
+  "title": "اطلاعات ارسال",
+  "cancel": "انصراف",
+  "print": "چاپ"
+ },
+ "addressForm": {
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "mobileNo": "تلفن همراه",
+  "address": "آدرس"
+ },
+ "deliveryModal": {
+  "title": "ارسال و تحویل",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "deliveryForm": {
+  "deliveryDate": "تاریخ مراجعه",
+  "delivered": "تحویل شد",
+  "returned": "برگشت خورد",
+  "comment": "توضیحات",
+  "addToAgentQueue": "به صف نوبت پیک ها اضافه شود"
+ },
+ "deliveryFormValidation": {
+  "dateErrorMessage": "تاریخ مراجعه را وارد کنید",
+  "commentErrorMessage": "توضیحات را وارد کنید"
+ },
+ "findDeliveryAgentModal": {
+  "title": "لیست پیک ها",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findDeliveryAgentGrid": {
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی"
+ },
+ "findDeliveryAgentPersonModal": {
+  "title": "لیست پیک ها",
+  "search": "جستجو"
+ },
+ "findDeliveryAgentPersonGrid": {
+  "row": "ردیف",
+  "name": "نام و نام خانوادگی"
+ }
+}

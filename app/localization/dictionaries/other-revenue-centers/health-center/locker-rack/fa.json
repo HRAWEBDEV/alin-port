@@ -1,0 +1,328 @@
+{
+ "title": "رک کمدها",
+ "closeLockerConfirmMessage": "آیا از ابطال این کمد اطمینان دارید؟",
+ "closeAccountLockerConfirmMessage": "آیا از بستن حساب این کمد اطمینان دارید؟",
+ "closeAndExitLockerConfirmMessage": "آیا از ثبت اتمام و خروج این کمد اطمینان دارید؟",
+ "saveSnackbarMessage": "با موفقیت ذخیره شد",
+ "updateSnackbarMessage": "با موفقیت ویرایش شد",
+ "noRoomFound": "کمدی یافت نشد",
+ "rackFilters": {
+  "autoRefresh": "بروزرسانی خودکار",
+  "venueName": "رختکن"
+ },
+ "rackTools": {
+  "rackHelp": "راهنمای رک",
+  "reload": "بروزرسانی مجدد",
+  "disableFilterList": "حذف تمامی فیلترها",
+  "previewSaleTicket": "فروش بلیط",
+  "previewCashTurnover": "گردش صندوق",
+  "previewMembers": "اعضا",
+  "previewMembershipPlans": "طرح‌های عضویت",
+  "previewCustomers": "مشتریان",
+  "previewAccountBalance": "مانده حساب",
+  "previewTimeAndPrice": "زمان‌بندی و قیمت",
+  "previewSalesMenu": "منوی فروش",
+  "previewInventoryList": "لیست موجودی",
+  "previewGoodsCirculation": "گردش کالا",
+  "previewContracts": "قراردادهای جاری",
+  "previewArchivedContracts": "بایگانی قراردادها",
+  "previewClasses": "کلاس‌ها",
+  "previewTrainers": "مربیان",
+  "previewTrainees": "کارآموزان",
+  "previewLockerRack": "رک کمدها"
+ },
+ "rack": {
+  "lockerInfo": "اطلاعات لاکر",
+  "changeLockerState": "تغییر وضعیت لاکر",
+  "close": "ابطال",
+  "closeAndExit": "اتمام و خروج"
+ },
+ "rackHelp": {
+  "title": "راهنمای رک",
+  "occupied": "اشغال",
+  "notOccupied": "آماده سرویس",
+  "outOfService": "خارج از سرویس"
+ },
+ "rackInfoModal": {
+  "title": "اطلاعات لاکر",
+  "readFromRFID": "خواندن از کارتخوان",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "rackInfoForm": {
+  "lockerNo": "شماره کمد",
+  "freeGuest": "مهمان رایگان",
+  "new": "جدید",
+  "ticket": "بلیط",
+  "ticketNo": "شماره بلیط",
+  "isMember": "عضویت",
+  "isGuest": "مهمان اتاق",
+  "isContract": "قرارداد",
+  "isEmployee": "کارمندی",
+  "isCredit": "مشتری",
+  "isTrainee": "آموزشی",
+  "persons": "تعداد",
+  "checkingDateTime": "تاریخ و ساعت ورود",
+  "checkoutDateTime": "تارخ و ساعت خروج",
+  "fullName": "نام و نام خانوادگی",
+  "contractNo": "شماره قرارداد",
+  "employeeCode": "کد کارمندی",
+  "roomNo": "شماره اتاق",
+  "memberCode": "کد عضویت",
+  "customerCode": "کد مشتری",
+  "checkinDate": "تاریخ و ساعت ورود",
+  "checkoutDate": "تاریخ و ساعت خروج",
+  "priceType": "نوع قیمت",
+  "trainee": "کارآموز",
+  "trainer": "مربی",
+  "price": "قیمت",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "contractCustomer": "طرف قرارداد",
+  "contractExpireDate": "تاریخ انقضای قرارداد",
+  "remainingSessions": "جلسات باقیمانده"
+ },
+ "findEmployeeModal": {
+  "title": "کارمندان",
+  "code": "کد",
+  "name": "نام",
+  "search": "جستجو",
+  "lastname": "نام خانوادگی"
+ },
+ "findMemberModal": {
+  "title": "لیست اعضا",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findMemberGrid": {
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "code": "کد"
+ },
+ "findRegisterModal": {
+  "title": "لیست مهمانان",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findRegisterGrid": {
+  "roomLabel": "اتاق",
+  "guestFullName": "نام مهمان",
+  "customer": "مشتری",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج"
+ },
+ "findContractModal": {
+  "title": "لیست قراردادها",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findContractGrid": {
+  "contactNo": "شماره قرارداد",
+  "comment": "توضیحات",
+  "customerName": "نام مشتری",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findCustomerGrid": {
+  "name": "نام",
+  "type": "نوع",
+  "code": "کد"
+ },
+ "findTrainerModal": {
+  "title": "لیست مربیان",
+  "search": "جستجو"
+ },
+ "findTrainerGrid": {
+  "row": "ردیف",
+  "name": "نام مربی"
+ },
+ "findTraineeModal": {
+  "title": "لیست کارآموزان",
+  "search": "جستجو"
+ },
+ "findTraineeGrid": {
+  "row": "ردیف",
+  "name": "نام کارآموز"
+ },
+ "findTicketModal": {
+  "title": "لیست بلیط ها",
+  "search": "جستجو",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ"
+ },
+ "findTicketGrid": {
+  "ticketNo": "شماره بلیط",
+  "ticketDate": "تاریخ بلیط",
+  "venueName": "مکان ورزشی"
+ },
+ "invoiceGrid": {
+  "deleteConfirmBoxMessage": "آیا از حذف هزینه اطمینان دارید؟",
+  "itemCode": "کد",
+  "itemName": "عنوان",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "tax": "مالیات",
+  "service": "سرویس",
+  "discount": "تخفیف",
+  "totalValue": "جمع",
+  "actions": "عملیات",
+  "delete": "حذف",
+  "edit": "اصلاح"
+ },
+ "invoiceDetails": {
+  "actions": "عملیات",
+  "print": "چاپ",
+  "cancel": "ابطال",
+  "closeAccount": "بستن حساب",
+  "payable": "قابل پرداخت",
+  "receiveAndPayments": "دریافت و پرداخت",
+  "receiptPrint": "چاپ رسید"
+ },
+ "invoicePayment": {
+  "cash": "نقدی",
+  "noCash": "غیرنقدی",
+  "prePayment": "پیش دریافت",
+  "showPaymentsList": "دریافت و پرداخت"
+ },
+ "newInvoiceModal": {
+  "editTitle": "اصلاح هزینه",
+  "newTitle": "هزینه جدید",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newInvoiceForm": {
+  "dateTime": "تاریخ و ساعت",
+  "currency": "نوع ارز",
+  "unitPrice": "قیمت واحد",
+  "itemName": "عنوان",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "discountRate": "درصد تخفیف",
+  "discountPrice": "مبلغ تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "comment": "توضیحات"
+ },
+ "newInvoiceFormValidation": {
+  "itemMessage": "عنوان را انتخاب کنید",
+  "unitPriceMessage": "قیمت واحد را وارد کنید",
+  "amountMessage": "تعداد را وارد کنید"
+ },
+ "findItemModal": {
+  "title": "انتخاب آیتم",
+  "search": "جستجو"
+ },
+ "findItemGrid": {
+  "itemName": "نام آیتم",
+  "tax": "مالیات",
+  "service": "سرویس",
+  "price": "قیمت"
+ },
+ "depositModal": {
+  "title": "لیست دریافت و پرداخت"
+ },
+ "depositGrid": {
+  "print": "چاپ دریافت و پرداخت ها",
+  "returnDepositConfirmBoxMessage": "آیا از برگشت این رکورد اطمینان دارید؟",
+  "returnDepositSnackbarMessage": "با موفقیت برگشت خورد",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "amount": "مبلغ",
+  "currency": "نوع ارز",
+  "paymentType": "نوع پرداخت",
+  "payRefNo": "شماره عطف",
+  "payRefDate": "تاریخ عطف",
+  "description": "شرح",
+  "bank": "بانک",
+  "group": "گروه",
+  "guest": "مهمان",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "return": "برگشت",
+  "show": "نمایش",
+  "comment": "توضیحات",
+  "receipt": "رسید"
+ },
+ "newDepositModal": {
+  "title": "دریافت و پرداخت صندوق",
+  "saveDepositSnackbarMessage": "با موفقیت اضافه شد",
+  "updateDepositSnackbarMessage": "با موفقیت اصلاح شد",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newDepositModalForm": {
+  "cashName": "نام صندوق",
+  "dateTime": "تاریخ و ساعت",
+  "serial": "سریال",
+  "subsystemName": "نام برنامه",
+  "currency": "نوع ارز",
+  "docType": "نوع سند",
+  "for": "بابت",
+  "amount": "مبلغ",
+  "paymentType": "نوع پرداخت",
+  "paymentNumber": "شماره رسید پرداخت",
+  "paymentDate": "تاریخ پرداخت",
+  "bankAccount": "حساب بانکی",
+  "customerName": "به حساب",
+  "referenceType": "نوع مرجع",
+  "referenceNumber": "شماره مرجع",
+  "search": "جستجو",
+  "roomNumber": "شماره اتاق",
+  "docDescription": "شرح سند",
+  "pcPos": "کارتخوان",
+  "sentToPcPos": "ارسال به کارتخوان",
+  "comment": "توضیحات"
+ },
+ "newDepositModalFormValidation": {
+  "sValueMessage": "مبلغ را وارد کنید",
+  "bankAccountMessage": "حساب بانکی را انتخاب کنید",
+  "currencyMessage": "نوع ارز را انتخاب کنید",
+  "docTypeMessage": "نوع سند را انتخاب کنید",
+  "cashTypesMessage": "بابت را انتخاب کنید",
+  "payTypesMessage": "نوع پرداخت را انتخاب کنید",
+  "requiredPaymentNo": "شماره رسید را وارد کنید"
+ },
+ "closeInvoiceModal": {
+  "title": "بستن حساب",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "closeInvoiceForm": {
+  "tableNo": "شماره میز",
+  "remained": "مانده حساب",
+  "quickPayment": "پرداخت سریع",
+  "payType": "نوع پرداخت",
+  "bank": "بانک",
+  "payRef": "شماره مرجع",
+  "pcPos": "کارتخوان",
+  "sendToPcPos": "ارسال به کارتخوان",
+  "toGetPayRefNoClickSendToPcPos": "برای پرداخت کلید ارسال به کارتخوان را بزنید",
+  "sendToKitchen": "ارسال به آشپزخانه",
+  "pay": "پرداخت",
+  "sValue": "مبلغ"
+ },
+ "closeInvoiceFormValidation": {
+  "requiredPayType": "نوع پرداخت را انتخاب کنید",
+  "requiredBank": "نوع بانک را انتخاب کنید",
+  "requiredPcPos": "نوع کارتخوان را انتخاب کنید",
+  "requiredPayRef": "شماره مرجع را وارد کنید"
+ },
+ "changeStateModal": {
+  "title": "تغییر وضعیت کمد",
+  "state": "وضعیت",
+  "outOfService": "خارج از سرویس",
+  "ready": "آماده سرویس",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

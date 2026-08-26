@@ -1,0 +1,27 @@
+{
+ "title": "انواع صبحانه",
+ "addBreakfastTypeSuccessMessage": "نوع صبحانه با موفقیت اضافه شد",
+ "editBreakfastTypeSuccessMessage": "نوع صبحانه با موفقیت ویرایش شد",
+ "deleteBreakfastTypeSuccessMessage": "نوع صبحانه با موفقیت حذف شد",
+ "deleteBreakfastTypeConfirm": "آیا از حذف نوع صبحانه اطمینان دارید؟",
+ "breakfastGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "price": "قیمت"
+ },
+ "breakfastModal": {
+  "addTitle": "افزودن نوع صبحانه",
+  "editTitle": "ویرایش نوع صبحانه",
+  "breakfastType": "نوع صبحانه",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "price": "قیمت"
+ },
+ "breakfastFormValidation": {
+  "requiredName": "عنوان را وارد کنید",
+  "requiredPrice": "قیمت را وارد کنید"
+ }
+}

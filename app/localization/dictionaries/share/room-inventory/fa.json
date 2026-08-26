@@ -1,0 +1,92 @@
+{
+ "title": "ظرفیت قابل فروش",
+ "saveNewInventorySuccessMessage": "ظرفیت جدید با موفقیت اضافه شد",
+ "updateNewInventorySuccessMessage": "ظرفیت با موفقیت ویرایش شد",
+ "requiredRoomInventoryFilters": "برای مشاهده ظرفیت قابل فروش فیلترهای تاریخ و نوع اتاق را پر کنید",
+ "roomInventoryFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "roomTypes": "نوع اتاق",
+  "search": "جستجو"
+ },
+ "roomInventoryFiltersValidation": {
+  "requiredStartDateTime": "تاریخ شروع را وارد کنید",
+  "requiredUntilDateTime": "تاریخ پایان را وارد کنید",
+  "invalidUnitlDateTime": "تاریخ پایان قبل از تاریخ شروع است",
+  "requiredRoomType": "نوع اتاق را وارد کنید"
+ },
+ "roomInventoriesGrid": {
+  "date": "تاریخ",
+  "id": "شناسه",
+  "roomType": "نوع اتاق",
+  "roomTypeName": "عنوان",
+  "totalRoom": "ظرفیت کل",
+  "outOfServiceCapacity": "ظرفیت غیر قابل فروش",
+  "outOfService": "خارج از سرویس",
+  "houseUse": "houseUse",
+  "stopSale": "توقف فروش",
+  "onSaleInventory": "درحال فروش",
+  "totalRoomInventoryCapacity": "ظرفیت فروش",
+  "soldOutInventories": "فروخته شده",
+  "totalSaleCapacity": "ظرفیت قابل فروش",
+  "totalSale": "کل",
+  "limit": "محدودیت",
+  "onlineSale": "آنلاین",
+  "totalOnlineCapacity": "ظرفیت فروش آنلاین",
+  "waitForSell": "درحال فروش",
+  "site": "سایت",
+  "service": "سرویس",
+  "price": "قیمت",
+  "rate": "نرخ",
+  "api": "API",
+  "discount": "تخفیف",
+  "actions": "اصلاح",
+  "edit": "ویرایش",
+  "restrictions": "محدودیت فروش",
+  "remove": "حذف"
+ },
+ "newRoomInventoryModal": {
+  "addTitle": "افزودن ظرفیت فروش",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newRoomInventoryForm": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "roomType": "نوع اتاق",
+  "maxSaleInventoryCapacity": "حداکثر ظرفیت قابل فروش",
+  "partSaleInventoryCapacity": "بخشی از ظرفیت قابل فروش",
+  "onlineInventory": "ظرفیت فروش آنلاین",
+  "siteInventory": "وب سایت",
+  "apiInventory": "وب سرویس"
+ },
+ "newRoomInventoryFormValidation": {
+  "requireFromDate": "تاریخ شروع را وارد کنید",
+  "requiredUntilDate": "تاریخ پایان را وارد کنید",
+  "invalidUnitlDate": "تاریخ پایان قبل از تاریخ شروع است",
+  "requireRoomType": "نوع اتاق را وارد کنید",
+  "maxInventoryReached": "مجموع ظرفیت وب سایت و وب سرویس از ظرفیت فروش آنلاین بیشتر است",
+  "requiredInventory": "ظرفیت را وارد کنید",
+  "invalidInventory": "ظرفیت اشتباه است"
+ },
+ "updateRoomInventoryModal": {
+  "title": "ویرایش ظرفیت فروش",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "updateRoomInventoryForm": {
+  "date": "تاریخ",
+  "roomType": "نوع اتاق",
+  "totalRoom": "کل ظرفیت",
+  "totalInventory": "ظرفیت قابل فروش",
+  "onlineInventory": "ظرفیت فروش آنلاین",
+  "siteInventory": "وب سایت",
+  "apiInventory": "وب سرویس"
+ },
+ "updateRoomInventoryFormValidation": {
+  "maxInventoryReached": "مجموع ظرفیت وب سایت و وب سرویس از ظرفیت فروش آنلاین بیشتر است",
+  "maxOnlineInventoryReached": "ظرفیت آنلاین از ظرفیت قابل فروش بیشتر است",
+  "requiredInventory": "ظرفیت را وارد کنید",
+  "invalidInventory": "ظرفیت اشتباه است"
+ }
+}

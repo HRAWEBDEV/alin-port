@@ -1,0 +1,14 @@
+{
+ "title": "ظرفیت قابل فروش و فروش رفته",
+ "sellableAndSoldCapacityFilters": {
+  "fromDate": "از تاریخ",
+  "days": "تعداد روز",
+  "sellable": "قابل فروش",
+  "sold": "فروش رفته",
+  "saleRoomType": "نوع فروش رفته"
+ },
+ "sellableAndSoldCapacityGrid": {
+  "roomType": "نوع اتاق",
+  "total": "جمع"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "title": "لیست موجودی",
+ "search": "جستجو",
+ "print": "چاپ",
+ "inventoryListGrid": {
+  "goodsCode": "کد",
+  "name": "عنوان",
+  "itemScale": "واحد",
+  "amount": "تعداد",
+  "salePrice": "قیمت فروش",
+  "price": "قیمت",
+  "buyPrice": "قیمت خرید",
+  "serviceRate": "نرخ سرویس",
+  "taxRate": "نرخ مالیات"
+ },
+ "editPriceModal": {
+  "title": "قیمت فروش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

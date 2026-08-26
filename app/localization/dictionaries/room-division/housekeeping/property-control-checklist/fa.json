@@ -1,0 +1,56 @@
+{
+ "title": "چک لیست اموال",
+ "deleteChecklistMessage": "آیا از حذف این رکورد اطمینان دارید؟",
+ "closeChecklistMessage": "آیا از بستن این رکورد اطمینان دارید؟",
+ "checklistFilters": {
+  "date": "تاریخ",
+  "room": "اتاق",
+  "current": "جاری",
+  "closed": "بسته شده"
+ },
+ "checklistGrid": {
+  "date": "تاریخ",
+  "room": "اتاق",
+  "maid": "خانه دار",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "close": "بستن"
+ },
+ "newOrEditChecklistModal": {
+  "title": "چک لیست اموال اتاق",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditChecklistForm": {
+  "dateTime": "تاریخ و ساعت",
+  "roomLabel": "شماره اتاق",
+  "maid": "خانه دار",
+  "comment": "توضیحات"
+ },
+ "checklistDetailsModal": {
+  "title": "چک لیست کنترل اموال اتاق",
+  "roomLabel": "شماره اتاق",
+  "maid": "خانه دار"
+ },
+ "checklistDetailsGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "comment": "توضیحات",
+  "confirm": "تایید"
+ },
+ "checklistDetailsCommentModal": {
+  "title": "توضیحات",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findItemModal": {
+  "title": "لیست اموال"
+ },
+ "findItemGrid": {
+  "row": "ردیف",
+  "itemName": "عنوان"
+ }
+}

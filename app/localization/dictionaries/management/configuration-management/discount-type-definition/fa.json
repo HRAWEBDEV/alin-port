@@ -1,0 +1,26 @@
+{
+ "title": "انواع تخفیف",
+ "discountTypeDeleteConfirmMessage": "آیا از حذف این نوع تخفیف اطمینان دارید؟",
+ "active": "فعال",
+ "disabled": "غیرفعال",
+ "discountTypeDefinitionGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "remove": "حذف",
+  "defaultRate": "درصد پیشفرض"
+ },
+ "newDiscountTypeModal": {
+  "addTitle": "ایجاد نوع تخفیف",
+  "editTitle": "ویرایش نوع تخفیف",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newDiscountForm": {
+  "title": "عنوان",
+  "active": "فعال",
+  "disabled": "غیرفعال",
+  "defaultRate": "درصد پیشفرض"
+ }
+}

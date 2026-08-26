@@ -1,0 +1,40 @@
+{
+ "title": "مشترکین",
+ "savePersonSnackbar": "مشترک با موفقیت اضافه شد",
+ "updatePersonSnackbar": "مشترک با موفقیت اضافه شد",
+ "savePersonErrorSnackbar": "انتخاب شخص الزامی است",
+ "activeSubscriberSuccessMessage": "مشترک با موفقیت فعال شد",
+ "disableSubscriberSuccessMessage": "مشترک با موفقیت غیرفعال شد",
+ "subscribersGrid": {
+  "row": "ردیف",
+  "name": "نام و نام خانوادگی",
+  "fatherName": "نام پدر",
+  "gender": "جنسیت",
+  "male": "مرد",
+  "female": "زن",
+  "nationalCode": "کد ملی",
+  "mobileNo": "تلفن همراه",
+  "email": "ایمیل",
+  "address": "آدرس",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "active": "فعال",
+  "disabled": "غیرفعال"
+ },
+ "findPersonModal": {
+  "title": "لیست اشخاص حقیقی",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findPersonGrid": {
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "fatherName": "نام پدر",
+  "nationalCode": "شناسه ملی",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "select": "انتخاب"
+ }
+}

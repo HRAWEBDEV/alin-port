@@ -1,0 +1,37 @@
+{
+ "title": "نمای کلی",
+ "thisYear": "امسال",
+ "previousYear": "پارسال",
+ "occupiedRooms": {
+  "title": "اتاق های اشغال"
+ },
+ "occupancyRate": {
+  "title": "درصد اشغال",
+  "currentMonth": "ماه جاری",
+  "previousMonth": "ماه قبل"
+ },
+ "ADR": {
+  "title": "میانگین نرخ اتاق"
+ },
+ "roomState": {
+  "title": "وضعیت اتاق ها",
+  "occupied": "اشغال شده",
+  "serviceReady": "آماده سرویس",
+  "waitForService": "در انتظار سرویس",
+  "waitForConfirm": "در انتظار تایید",
+  "outOfService": "خروج از سرویس"
+ },
+ "roomRevenue": {
+  "title": "درآمد اتاق"
+ },
+ "bookingType": {
+  "title": "نوع رزرو"
+ },
+ "reserveTypes": {
+  "walkin": "واکین",
+  "phone": "تلفن",
+  "website": "وبسایت",
+  "api": "وب سرویس",
+  "other": "سایر"
+ }
+}

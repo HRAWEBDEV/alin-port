@@ -1,0 +1,75 @@
+{
+ "title": "مدیریت حسابهای بدون اقامت",
+ "newFolioNoConfirmMessage": "آیا از انتخاب شماره فولیو جدید اطمینان دارید؟",
+ "showNoRoomFilters": {
+  "roomNoVi": "شماره اتاق مجازی",
+  "archive": "آرشیو",
+  "current": "جاری",
+  "createDate": "تاریخ ایجاد",
+  "invoiceDate": "تاریخ صورتحساب",
+  "from": "از",
+  "to": "تا"
+ },
+ "showNoRoomGrid": {
+  "roomNo": "شماره اتاق",
+  "folioNo": "شماره پذیرش",
+  "createDate": "تاریخ ایجاد",
+  "invoiceDate": "تاریخ صورتحساب",
+  "customerName": "نام مشتری",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "checkout": "چک اوت",
+  "deposits": "دریافت و پرداخت",
+  "notes": "یادداشت ها",
+  "closeAccount": "بستن حساب",
+  "openAccount": "باز کردن حساب",
+  "nonCashLimit": "محدودیت مراکز",
+  "cancelReception": "ابطال",
+  "invoice": "صورتحساب",
+  "costs": "هزینه ها"
+ },
+ "newNoRoomModal": {
+  "title": "حساب بدون اقامت",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newNoRoomForm": {
+  "search": "جستجو",
+  "folioNo": "شماره پذیرش",
+  "noRoomNo": "شماره اتاق مجازی",
+  "createDateTime": "تاریخ و ساعت ایجاد",
+  "invoiceDateTime": "تاریخ و ساعت صورتحساب",
+  "customer": "مشتری",
+  "invalidFolio": "شماره پذیرش نامعتبر",
+  "validFolio": "شماره پذیرش معتبر",
+  "newFolio": "جدید",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "userName": "کاربر",
+  "comment": "توضیحات"
+ },
+ "newNoRoomFormValidation": {
+  "requiredFolio": "شماره پذیرش را انتخاب وارد کنید",
+  "requiredNoRoomNo": "شماره اتاق را انتخاب کنید",
+  "requiredCustomer": "مشتری را انتخاب کنید"
+ },
+ "findFolioModal": {
+  "title": "لیست فولیو"
+ },
+ "findFolioGrid": {
+  "folioNo": "شماره پذیرش",
+  "folioName": "نام"
+ },
+ "findCustomerModal": {
+  "title": "انتخاب مشتری",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "customerCode": "کد مشتری",
+  "brand": "نام تجاری",
+  "customerType": "نوع مشتری",
+  "market": "بازار",
+  "commissionRate": "درصد کمیسیون",
+  "nameOrLegalName": "نام حقیقی یا حقوقی"
+ }
+}

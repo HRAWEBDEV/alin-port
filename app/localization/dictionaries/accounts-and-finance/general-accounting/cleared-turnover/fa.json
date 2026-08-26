@@ -1,0 +1,63 @@
+{
+ "title": "گردش حساب تهاتری",
+ "accFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "accountCode": "کد حساب",
+  "accPersonCode1": "کد شناور 1",
+  "accPersonCode2": "کد شناور 2",
+  "refNumber": "شماره عطف",
+  "accName": "نام حساب",
+  "all": "همه",
+  "cleared": "تهاتر شده",
+  "openRecords": "اقلام باز",
+  "fromRemained": "نقل از مانده",
+  "folioNo": "شماره فولیو"
+ },
+ "accGrid": {
+  "docNo": "شماره سند",
+  "docDate": "تاریخ سند",
+  "accountCode": "کد حساب",
+  "accPersonCode1": "کد شناور 1",
+  "accPersonCode2": "کد شناور 2",
+  "article": "شرح آرتیکل",
+  "refNumber": "شماره عطف",
+  "refDate": "تارخ عطف",
+  "costCenterCode": "کدمرکز",
+  "bedValue": "بدهکار",
+  "besValue": "بستانکار",
+  "remainedValue": "مانده",
+  "previewDocument": "سند",
+  "showInvoice": "صورتحساب",
+  "actions": "عملیات"
+ },
+ "accDetail": {
+  "bedTotalValue": "جمع بدهکار",
+  "besTotalValue": "جمع بستانکار",
+  "totalRemained": "مانده",
+  "bed": "بدهکار",
+  "bes": "بستانکار"
+ },
+ "codesModal": {
+  "title": "جستجوی کد حساب",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "codesGrid": {
+  "code": "کد حساب",
+  "accName": "عنوان حساب"
+ },
+ "personModal": {
+  "title": "اشخاص",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "personGrid": {
+  "row": "ردیف",
+  "name": "نام",
+  "personType": "نوع",
+  "code": "کد"
+ }
+}

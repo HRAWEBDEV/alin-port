@@ -1,0 +1,106 @@
+{
+ "title": "گزارش فروش مجموعه ورزشی",
+ "reportFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "detailed": "مشروح",
+  "summary": "خلاصه",
+  "customer": "مشتری",
+  "contract": "شماره قرارداد",
+  "excelReport": "اکسل",
+  "print": "چاپ",
+  "title": "فیلتر های گزارش فروش",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "search": "جستجو",
+  "roomLabel": "شماره اتاق",
+  "folioNo": "شماره پذیرش",
+  "item": "نوع درآمد",
+  "saleType": "نوع فروش"
+ },
+ "reportGrid": {
+  "date": "تاریخ",
+  "invoiceNo": "شماره صورتحساب",
+  "customer": "مشتری",
+  "title": "عنوان",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "totalValue": "جمع کل",
+  "detail": "جزيیات",
+  "comment": "توضیحات",
+  "noItemFound": "آیتمی یافت نشد",
+  "room": "اتاق",
+  "folioNo": "شماره پذیرش"
+ },
+ "reportDetail": {
+  "sValue": "جمع فروش",
+  "discount": "تخفیف",
+  "netValue": "خالص فروش",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "totalValue": "جمع کل"
+ },
+ "findContractModal": {
+  "title": "لیست قرارداد ها",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findContractGrid": {
+  "row": "ردیف",
+  "contractNo": "شماره قرارداد"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام تجاری"
+ },
+ "findSaleItemsModal": {
+  "title": "انتخاب آیتم های فروش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findSaleItemsGrid": {
+  "code": "کد",
+  "name": "عنوان",
+  "price": "قیمت"
+ },
+ "newSaleItemFilters": {
+  "program": "برنامه",
+  "name": "جستجو"
+ },
+ "newSaleItemItemModal": {
+  "title": "آیتم فروش جدید",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newSaleItemItemForm": {
+  "code": "کد",
+  "count": "تعداد",
+  "title": "عنوان",
+  "add": "افزودن",
+  "invalidCode": "کد نامعتبر",
+  "validCode": "کدمعتبر",
+  "date": "تاریخ",
+  "price": "قیمت"
+ },
+ "newSaleItemItemFormValidation": {
+  "reqiredCustomer": "مشتری را انتخاب کنید"
+ },
+ "findItemModal": {
+  "title": "انتخاب آیتم",
+  "search": "جستجو"
+ },
+ "findItemGrid": {
+  "goodsCode": "کد",
+  "name": "عنوان"
+ }
+}

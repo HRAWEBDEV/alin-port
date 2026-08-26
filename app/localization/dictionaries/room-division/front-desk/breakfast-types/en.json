@@ -1,0 +1,24 @@
+{
+ "title": "Breakfast Type",
+ "addBreakfastTypeSuccessMessage": "Breakfast type successfully added",
+ "editBreakfastTypeSuccessMessage": "Breakfast type edited successfully",
+ "deleteBreakfastTypeSuccessMessage": "Breakfast type successfully removed",
+ "deleteBreakfastTypeConfirm": "Are you sure you want to remove the breakfast type?",
+ "breakfastGrid": {
+  "row": "Row",
+  "name": "Title",
+  "actions": "Operations",
+  "edit": "edit",
+  "delete": "Delete"
+ },
+ "breakfastModal": {
+  "addTitle": "Add breakfast type",
+  "editTitle": "Edit breakfast type",
+  "breakfastType": "breakfast type",
+  "confirm": "Confirm",
+  "cancel": "Cancel"
+ },
+ "breakfastFormValidation": {
+  "requiredName": "Enter Title"
+ }
+}

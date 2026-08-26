@@ -1,0 +1,84 @@
+{
+ "ancillaryServices": "منوی خدمات جانبی",
+ "banquetMenu": "منوی ضیافت",
+ "menusAndServices": "منوی فروش غذا و نوشیدنی",
+ "deleteMenuConfirmBoxMessage": "آیا از حذف این منو اطمینان دارید؟",
+ "deleteBanquetItemConfirmBoxMessage": "آیا از حذف این آیتم اطمینان دارید؟",
+ "menusGrid": {
+  "code": "کد",
+  "title": "عنوان",
+  "type": "نوع",
+  "saleValue": "قیمت فروش",
+  "service": "% سرویس",
+  "tax": "% مالیات",
+  "actions": "عملیات",
+  "details": "محتوا",
+  "editRate": "تغییر نرخ",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "noDiscount": "بدون تخفیف"
+ },
+ "newOrEditMenuModal": {
+  "newAncillaryServicesTitle": "آیتم جدید منوی فروش سایر خدمات تالار",
+  "editAncillaryServicesTitle": "اصلاح آیتم منوی فروش سایر خدمات تالار",
+  "newMenusAndServicesTitle": "ایجاد منوی غذا و نوشیدنی",
+  "editMenusAndServicesTitle": "اصلاح منوی غذا و نوشیدنی",
+  "newBanquetMenuTitle": "ایجاد منوی فروش ضیافت",
+  "editBanquetMenuTitle": "اصلاح منوی فروش ضیافت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditMenuForm": {
+  "code": "کد",
+  "type": "نوع",
+  "title": "عنوان",
+  "search": "جستجو",
+  "price": "قیمت",
+  "arzType": "نوع ارز",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "comment": "توضیحات",
+  "noDiscount": "بدون تخفیف"
+ },
+ "editRateModal": {
+  "title": "اصلاح قیمت منوی فروش تالار",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "editRateForm": {
+  "code": "کد",
+  "title": "عنوان",
+  "price": "قیمت",
+  "arzType": "نوع ارز"
+ },
+ "findItemModal": {
+  "title": "لیست آیتم ها",
+  "search": "جستجو"
+ },
+ "findItemGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "actions": "عملیات",
+  "edit": "ویرایش"
+ },
+ "newItemModal": {
+  "addTitle": "افزودن آیتم",
+  "editeTitle": "ویرایش آیتم",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newItemForm": {
+  "name": "عنوان",
+  "itemCode": "کد",
+  "itemGroup": "نام منوی",
+  "price": "قیمت",
+  "arz": "نوع ارز",
+  "taxRate": "مالیات",
+  "serviceRate": "سرویس",
+  "revenueType": "نوع درآمد",
+  "system": "سیستم",
+  "itemType": "نوع آیتم",
+  "scale": "واحد اندازه گیری",
+  "printCount": "تعداد نسخه چاپ"
+ }
+}

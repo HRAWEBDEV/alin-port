@@ -1,0 +1,57 @@
+{
+ "title": "نقش های سازمانی",
+ "editRoleAccessFieldsSuccessMessage": "نقش سازمانی با موفقیت ویرایش شد",
+ "requiredRoleAccessFilters": "برای مشاهده ی لیست نقش های سازمانی فیلتر نام سیستم را پر کنید",
+ "organizationRolesGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "department": "بخش سازمانی",
+  "permissions": "دسترسی ها",
+  "delete": "حذف",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "deleteConfirmation": "آیا از حذف اطمینان دارید؟",
+  "deleteMsg": "نقش سازمانی با موفقیت حذف شد"
+ },
+ "organizationRolesNewModal": {
+  "addingNewRoleTitle": "اضافه کردن نقش جدید",
+  "EditRoleTitle": "ویرایش نقش سازمانی",
+  "title": "اضافه کردن نقش جدید",
+  "organizationAddSuccessMessage": "نقش سازمانی با موفقیت اضافه شد",
+  "organizationEditSuccessMessage": "نقش سازمانی با موفقیت ویرایش شد",
+  "department": "بخش سازمانی",
+  "organizationalRole": "نقش سازمانی",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "organizationalRoleErr": "نقش سازمانی را وارد نمایید",
+  "departmentErr": "بخش سازمانی را وارد نمایید"
+ },
+ "permissionRoleModal": {
+  "requiredRoleAccessFilters": "برای مشاهده ی لیست نقش های سازمانی فیلتر نام سیستم را پر کنید",
+  "title": "دسترسی های یک نقش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "roleAccessModal": {
+  "title": "دسترسی‌های نقش‌ها"
+ },
+ "roleAccessAction": {
+  "roleName": "نقش",
+  "departmentName": "بخش سازمانی",
+  "actions": "عملیات",
+  "saveChanges": "ذخیره",
+  "search": "جستجو",
+  "reload": "بروزرسانی",
+  "collapseAll": "بستن همه",
+  "expandAll": "باز کردن همه",
+  "departmentSystems": "زیر سیستم ها"
+ },
+ "roleAccessGrid": {
+  "title": "عنوان",
+  "read": "مشاهده",
+  "new": "جدید",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "onlySelf": "محدود"
+ }
+}

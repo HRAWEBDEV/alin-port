@@ -1,0 +1,51 @@
+{
+ "title": "پیش دریافت های رزرو",
+ "reportFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "customer": "مشتری",
+  "reserveNo": "شماره رزرو",
+  "folioNo": "شماره پذیرش",
+  "displayOrder": "ترتیب نمایش",
+  "ascending": "صعودی",
+  "descending": "نزولی",
+  "current": "جاری",
+  "charged": "شارژ شده",
+  "canceled": "لغو شده",
+  "all": "همه",
+  "excelReport": "اکسل",
+  "print": "چاپ",
+  "title": "فیلتر های پیش دریافت رزرو",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "search": "جستجو"
+ },
+ "reportGrid": {
+  "reserveNo": "شماره رزرو",
+  "customer": "نام مشتری",
+  "folioNo": "شماره پذیرش",
+  "sValue": "مبلغ",
+  "arrivalDate": "تاریخ ورود",
+  "departureDate": "تاریخ خروج",
+  "date": "تاریخ",
+  "chargeDate": "تاریخ شارژ",
+  "reserve": "رزرو",
+  "reserveName": "رزرو کننده",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "reportDetail": {
+  "totalReservePrePayments": "جمع پیش دریافت رزرو",
+  "transferToFolio": "انتقال به حساب فولیو",
+  "remain": "مانده"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام مشتری"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "title": "انواع عضویت",
+ "deleteSuccessMsg": "با موفقیت حذف شد",
+ "deletMsg": "آیا از حذف اطمینان دارید؟",
+ "membershipTypesGrid": {
+  "id": "شناسه",
+  "title": "عنوان",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "actions": "عملیات",
+  "createSuccessMsg": "با موفقیت ایجاد شد",
+  "editSuccessMsg": "با موفقیت اصلاح شد"
+ },
+ "membershipTypesModal": {
+  "name": "نام",
+  "newMembershipType": "نوع عضویت جدید",
+  "editMembershipType": "اصلاح نوع عضویت",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "nameErrMsg": "نام را وارد نمایید"
+ }
+}

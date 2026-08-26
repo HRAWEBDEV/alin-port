@@ -1,0 +1,81 @@
+{
+ "title": " قرارداد ها ",
+ "terminateConfirmMessage": "آیا از حذف ترک کار این قرارداد مطمئن هستید؟",
+ "deleteConfirmMessage": "آیا از حذف این قرارداد مطمئن هستید؟",
+ "contractFilter": {
+  "title": "فیلترهای قراردادها",
+  "employee": "کارمند",
+  "contractNo": "شماره قرارداد",
+  "contractState": "وضعیت قرارداد",
+  "contractStartDate": "تاریخ شروع کار",
+  "contractEndDate": "تاریخ پابان کار",
+  "terminateDate": "تاریخ ترک کار",
+  "contractType": "نوع قرارداد",
+  "active": "جاری",
+  "end": "بسته شده",
+  "terminate": "ترک کار",
+  "setteled": "تسویه شده",
+
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها"
+ },
+ "contractGrid": {
+  "row": "ردیف",
+  "employeeCode": "شماره پرسنلی",
+  "fristName": "نام",
+  "lastName": "نام خانوادگی",
+  "contractNo": "شماره قرارداد",
+  "contractStartDateOffset": "شروع کار",
+  "contractEndDateOffset": "پایان کار",
+  "insuranceStartDate": "شروع بیمه",
+  "terminate": "ترک کار",
+  "clearPaylist": "تسویه",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "removeTerminate": "حذف ترک کار",
+  "amend": "تمدید",
+  "print": "چاپ"
+ },
+ "newOrEditContractForm": {
+  "contractNo": "شماره قرارداد",
+  "contractType": "نوع قرارداد",
+  "startDateTimeOffset": "تاریخ شروع کار",
+  "endDateTimeOffset": "تاریخ پابان کار",
+  "insuranceStartDateTimeOffset": "تاریخ شروع بیمه",
+  "editTitle": "ویرایش قرارداد",
+  "newTitle": "ایجاد قرارداد جدید",
+  "comment": "توضیحات",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "employee": "پرسنل"
+ },
+ "findEmployeeGrid": {
+  "title": "لیست کارمندان",
+  "active": "جاری",
+  "disabled": "غیرفعال",
+  "employeeName": "نام کارمند",
+  "employeeCode": "شماره پرسنلی",
+  "employeeNationalCode": "شماره ملی کارمند",
+  "row": "ردیف",
+  "name": "نام و نام خانوادگی"
+ },
+ "terminateModal": {
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "title": "ترک کار",
+  "row": "ردیف",
+  "employeeCode": "شماره پرسنلی",
+  "terminateDate": "تاریخ ترک کار",
+  "employeeName": "نام کارمند"
+ },
+ "amendModal": {
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "employeeName": "نام کارمند",
+  "startDate": "تاریخ شروع کار",
+  "endDate": "تاریخ پابان کار",
+  "title": "تمدید قرارداد",
+  "oldHokm": "تمدید حکم قبلی"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "title": "پیک ها",
+ "saveDeliverAgentSnackbarMessage": "پیک با موفقیت اضافه شد",
+ "updateDeliverAgentSnackbarMessage": "پیک با موفقیت اصلاح شد",
+ "deleteDeliverAgentSnackbarMessage": "پیک با موفقیت حذف شد",
+ "deleteDeliverAgentConfirmBoxMessage": "آیا از حذف پیک اطمینان دارید؟",
+ "saveSelectedPersonErrorMessage": "انتخاب شخص الزامی است",
+ "updateDeliveryAgentDetail": "اطلاعات تکمیلی پیک با موفقیت تغییر کرد",
+ "deliveryAgentsGrid": {
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "fatherName": "نام پدر",
+  "gender": "جنسیت",
+  "nationalCode": "کد ملی",
+  "mobileNo": "تلفن همراه",
+  "email": "ایمیل",
+  "address": "آدرس",
+  "actions": "عملیات",
+  "detail": "جزئیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "findPersonModal": {
+  "title": "لیست اشخاص حقیقی",
+  "search": "جستجو",
+  "personType": "نوع",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findPersonGrid": {
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "fatherName": "نام پدر",
+  "nationalCode": "شناسه ملی",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "select": "انتخاب"
+ },
+ "deliveryAgentDetailModal": {
+  "title": "اطلاعات تکمیلی پیک",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "deliveryAgentDetailForm": {
+  "carType": "نوع خودرو",
+  "plateNo": "شماره پلاک",
+  "startDate": "تاریخ شروع کار",
+  "endDate": "تاریخ پایان کار"
+ },
+ "deliveryAgentDetailFormValidation": {
+  "startDateErrorMessage": "تاریخ شروع را وارد کنید"
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "title": "ساعات اقامت",
+ "earlyRateSettings": {
+  "title": "تنظیمات نرخ تحویل اتاق قبل از موعد",
+  "saveSnackbarMessage": "با موفقیت ذخیره شد",
+  "fromTimeCombo": "شروع تحویل اتاق از ساعت",
+  "schema": {
+   "timeErrorMessage": "ساعت را انتخاب کنید"
+  },
+  "grid": {
+   "lengthErrorMessage": "وجود حداقل یک رکورد الزامی است",
+   "deleteSnackbarMessage": "با موفقیت حذف شد",
+   "deleteConfirmMessage": "آیا از حذف این رکورد اطمینان دارید؟",
+   "gridInfo": {
+    "row": "ردیف",
+    "fromTime": "از ساعت",
+    "untilTime": "تا ساعت",
+    "pricePercentage": "درصد قیمت",
+    "actions": "عملیات",
+    "edit": "اصلاح",
+    "delete": "حذف"
+   },
+   "modal": {
+    "earlyEditTitle": "اصلاح تنظیمات نرخ تحویل اتاق قبل از موعد",
+    "earlyNewTitle": "تنظیمات جدید نرخ تحویل اتاق قبل از موعد",
+    "lateEditTitle": "اصلاح تنظیمات نرخ تخلیه اتاق پس از موعد",
+    "lateNewTitle": "تنظیمات جدید نرخ تخلیه اتاق پس از موعد",
+    "editSnackbarMessage": "با موفقیت ویرایش شد",
+    "addSnackbarMessage": "با موفقیت اضافه شد",
+    "isBetweenTimeSnackbarMessage": "محدوده زمانی وارد شده با دیگر محدوده ها تداخل دارد",
+    "schema": {
+     "timeRequiredMessage": "ساعت را وارد کنید",
+     "percentageRequiredMessage": "درصد را وارد کنید",
+     "invalidNumberMessage": "عدد وارد شده نادرست است",
+     "invalidTimeMessage": "ساعت پایان باید بعد از ساعت شروع باشد"
+    },
+    "form": {
+     "fromTime": "از ساعت",
+     "untilTime": "تا ساعت",
+     "percentage": "درصد",
+     "untilTimeErrorMessage": "ساعت پایان باید قبل از ساعت شروع تحویل اتاق باشد",
+     "fromTimeErrorMessage": "ساعت شروع باید بعد از ساعت شروع تخلیه اتاق باشد"
+    },
+    "cancel": "انصراف",
+    "confirm": "تایید"
+   }
+  },
+  "save": "ذخیره"
+ },
+ "lateRateSettings": {
+  "title": "تنظیمات نرخ تخلیه اتاق پس از موعد",
+  "saveSnackbarMessage": "با موفقیت ذخیره شد",
+  "untilTimeCombo": "مهلت تخلیه اتاق تا ساعت",
+  "schema": {
+   "timeErrorMessage": "ساعت را انتخاب کنید"
+  },
+  "grid": {
+   "lengthErrorMessage": "وجود حداقل یک رکورد الزامی است",
+   "deleteSnackbarMessage": "با موفقیت حذف شد",
+   "deleteConfirmMessage": "آیا از حذف این رکورد اطمینان دارید؟",
+   "gridInfo": {
+    "row": "ردیف",
+    "fromTime": "از ساعت",
+    "untilTime": "تا ساعت",
+    "pricePercentage": "درصد قیمت",
+    "actions": "عملیات",
+    "edit": "اصلاح",
+    "delete": "حذف"
+   },
+   "modal": {
+    "earlyEditTitle": "اصلاح تنظیمات نرخ تحویل اتاق قبل از موعد",
+    "earlyNewTitle": "تنظیمات جدید نرخ تحویل اتاق قبل از موعد",
+    "lateEditTitle": "اصلاح تنظیمات نرخ تخلیه اتاق پس از موعد",
+    "lateNewTitle": "تنظیمات جدید نرخ تخلیه اتاق پس از موعد",
+    "editSnackbarMessage": "با موفقیت ویرایش شد",
+    "addSnackbarMessage": "با موفقیت اضافه شد",
+    "isBetweenTimeSnackbarMessage": "محدوده زمانی وارد شده با دیگر محدوده ها تداخل دارد",
+    "schema": {
+     "timeRequiredMessage": "ساعت را وارد کنید",
+     "percentageRequiredMessage": "درصد را وارد کنید",
+     "invalidNumberMessage": "عدد وارد شده نادرست است",
+     "invalidTimeMessage": "ساعت پایان باید بعد از ساعت شروع باشد"
+    },
+    "form": {
+     "fromTime": "از ساعت",
+     "untilTime": "تا ساعت",
+     "percentage": "درصد",
+     "untilTimeErrorMessage": "ساعت پایان باید قبل از ساعت شروع تحویل اتاق باشد",
+     "fromTimeErrorMessage": "ساعت شروع باید بعد از ساعت شروع تخلیه اتاق باشد"
+    },
+    "cancel": "انصراف",
+    "confirm": "تایید"
+   }
+  },
+  "save": "ذخیره"
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "title": "شارژ رزرو",
+ "cancel": "بازگشت",
+ "updateReserveChargeSuccessMessage": "شارژ رزرو با موفقیت ویرایش شد",
+ "completeRoomAllocationWarning": "به همه ی روزها اتاق تخصیص داده نشده است",
+ "notSameRoomsMessage": "تمام شب ها دارای یک شماره اتاق نمیباشند",
+ "changeRadioAlarmMessage": "با تغییر حالت شارژ رزرو گارانتی ، تمامی مقادیر وارد شده حذف خواهند شد",
+ "reserveChargeFilters": {
+  "checkinDate": "تاریخ ورود",
+  "reserveNo": "شماره رزرو",
+  "reserveType": "نوع رزرو",
+  "groupName": "نام گروه",
+  "roomType": "نوع اتاق",
+  "groupCharge": "شارژ گروهی",
+  "roomAllocation": "تخصیص اتاق"
+ },
+ "reserveChargeGrid": {
+  "reserveNo": "شماره رزرو",
+  "reservatore": "رزرو کننده",
+  "roomType": "نوع اتاق",
+  "arrivalDate": "تاریخ ورود",
+  "departureDate": "تاریخ خروج",
+  "stayingTime": "مدت",
+  "guestNo": "مهمان",
+  "groupName": "نام مشتری",
+  "roomLabel": "اتاق",
+  "vipType": "نوع مهمان ویژه",
+  "roomNo": "اتاق",
+  "actions": "عملیات",
+  "charge": "شارژ رزرو",
+  "reserve": "مشاهده رزرو",
+  "reserveType": "نوع رزرو"
+ },
+ "newReserveChargeModal": {
+  "title": "شارژ رزرو اتاق",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newReserveChargeForm": {
+  "guestCheckin": "ورود مهمان",
+  "noShowCharge": "شارژ بدون مهمان",
+  "roomNumber": "شماره اتاق",
+  "roomType": "نوع اتاق"
+ },
+ "newReserveChargeGrid": {
+  "date": "تاریخ",
+  "room": "اتاق"
+ },
+ "findRoomModal": {
+  "title": "انتخاب اتاق",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "groupChargeModal": {
+  "title": "شارژ گروهی رزرو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "groupChargeFilters": {
+  "checkinDate": "تاریخ ورود",
+  "reserveNo": "شماره رزرو",
+  "roomType": "نوع اتاق",
+  "customer": "مشتری",
+  "search": "جستجو"
+ },
+ "groupChargeGrid": {
+  "reserveNo": "شماره رزرو",
+  "reservatore": "رزرو کننده",
+  "customerName": "نام مشتری",
+  "roomType": "نوع اتاق",
+  "arrivalDate": "تاریخ ورود",
+  "departureDate": "تاریخ خروج",
+  "stayingTime": "مدت اقامت",
+  "roomLabel": "شماره اتاق"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام مشتری"
+ },
+ "guaranteeModal": {
+  "title": "شارژ رزرو گارانتی",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "guaranteeForm": {
+  "reserveNo": "شماره رزرو",
+  "customer": "مشتری",
+  "roomType": "نوع اتاق",
+  "resale": "فروش مجدد",
+  "roomNo": "شماره اتاق",
+  "reserveGuest": "مهمان رزرو",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "nationality": "ملیت",
+  "nationalCode": "کد ملی",
+  "gender": "جنسیت",
+  "mobileNo": "شماره همراه",
+  "stayTime": "مدت اقامت",
+  "saleType": "نوع فروش",
+  "boardType": "نوع برد",
+  "ratePlan": "طرح فروش",
+  "roomRate": "نرخ اتاق",
+  "bedRate": "نرخ تخت اضافه",
+  "max": "حداکثر"
+ },
+ "findGuaranteeRoomModal": {
+  "title": "اتاق ها"
+ },
+ "findGuaranteeRoomGrid": {
+  "row": "ردیف",
+  "roomLabel": "شماره اتاق",
+  "roomTypeName": "نوع اتاق"
+ },
+ "findBoardModal": {
+  "title": "انتخاب نوع نرخ"
+ },
+ "findBoardGrid": {
+  "title": "عنوان",
+  "arzType": "نوع ارز",
+  "roomRate": "نرخ اتاق",
+  "extraBedRate": "نرخ تخت اضافه"
+ },
+ "findRatePlanModal": {
+  "title": "انتخاب طرح فروش"
+ },
+ "findRatePlanGrid": {
+  "title": "عنوان"
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "title": "واریز و برداشت",
+ "deleteBankActionConfirmMessage": "آیا از حذف این عملیات بانکی اطمینان دارید؟",
+ "bankActionsFilters": {
+  "docNo": "شماره سند",
+  "date": "تاریخ",
+  "user": "کاربر"
+ },
+ "bankActionsGrid": {
+  "row": "ردیف",
+  "comment": "شرح",
+  "payType": "نوع پرداخت",
+  "payRefNo": "شماره عطف",
+  "payRefDate": "تاریخ عطف",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "actions": "عملیات",
+  "details": "جزئیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "bankActionsDetails": {
+  "totalDebtor": "جمع بدهکار",
+  "totalCreditor": "جمع بستانکار"
+ },
+ "newOrEditBankActionModal": {
+  "newTitle": "ایجاد عملیات بانکی",
+  "editTitle": "اصلاح عملیات بانکی",
+  "showTitle": "جزئیات رویداد مالی",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditBankActionForm": {
+  "eventType": "نوع رویداد",
+  "deposit": "واریز",
+  "harvest": "برداشت",
+  "payType": "نوع دریافت یا پرداخت",
+  "payRefNo": "شماره عطف",
+  "payRefDate": "تاریخ عطف",
+  "sValue": "مبلغ",
+  "comment": "شرح آرتیکل",
+  "search": "جستجو",
+  "bedAcc": "حساب بدهکار",
+  "besAcc": "حساب بستانکار",
+  "accPersonOne": "شناور 1",
+  "accPersonTwo": "شناور 2"
+ },
+ "newBankActionsListModal": {
+  "title": "لیست عملیات بانکی جدید",
+  "date": "تاریخ",
+  "user": "کاربر",
+  "cancel": "انصراف",
+  "saveAndIssueDoc": "ذحیره و صدور سند"
+ },
+ "codesModal": {
+  "title": "کد"
+ },
+ "codesGrid": {
+  "code": "کدحساب",
+  "search": "جستجو",
+  "accountTitle": "عنوان حساب",
+  "bankName": "نام بانک"
+ },
+ "personModal": {
+  "title": "اشخاص"
+ },
+ "personGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "search": "جستجو",
+  "personType": "نوع",
+  "code": "کد"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "calendarTypes": {
+  "jalali": "شمسی",
+  "gregorian": "میلادی"
+ },
+ "weekDays": {
+  "saturday": "شنبه",
+  "sunday": "یکشنبه",
+  "monday": "دوشنبه",
+  "tuesday": "سه شنبه",
+  "wednesday": "چهارشنبه",
+  "thursday": "پنجشنبه",
+  "friday": "جمعه"
+ },
+ "monthNames": {
+  "january": "فروردین",
+  "february": "اردیبهشت",
+  "march": "خرداد",
+  "april": "تیر",
+  "may": "مرداد",
+  "june": "شهریور",
+  "july": "مهر",
+  "august": "آبان",
+  "september": "آذر",
+  "october": "دی",
+  "november": "بهمن",
+  "december": "اسفند"
+ }
+}

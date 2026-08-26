@@ -1,0 +1,35 @@
+{
+ "title": "Revenue Items Definition Container",
+ "revenueItemsDefinitionTable": {
+  "id": "ID",
+  "title": "Title",
+  "modification": "Modification"
+ },
+ "revenueItemsDefinitionFilters": {
+  "typeOfIncome": "Type Of Income",
+  "current": "Current",
+  "deleted": "Deleted",
+  "new": "New"
+ },
+ "revenueItemsDefinitionModal": {
+  "ChoosingIncomeItemAccommodation": "Choosing an income item in accommodation",
+  "id": "ID",
+  "persian": "Farsi",
+  "english": "English",
+  "arabic": "Arabic",
+  "turkish": "Turkish",
+  "cancel": "Cancel",
+  "confirm": "Accept",
+  "deleted": "Deleted"
+ },
+ "searchModal": {
+  "items": "Items",
+  "id": "ID",
+  "ok": "Ok",
+  "new": "New",
+  "title": "Title",
+  "describtion": "Describtion",
+  "cancel": "Cancel",
+  "accept": "Accept"
+ }
+}

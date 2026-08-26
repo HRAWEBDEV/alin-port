@@ -1,0 +1,18 @@
+{
+ "title": "ظرفیت ماهانه",
+ "periodicFiltersForm": {
+  "date": "تاریخ",
+  "roomType": "نوع اتاق",
+  "waitingList": "لیست انتظار",
+  "search": "جستجو"
+ },
+ "periodicFiltersFormValidation": {
+  "requiredDate": "تاریخ را وارد کنید",
+  "requiredRoomType": "نوع اتاق را وارد کنید"
+ },
+ "periodicChart": {
+  "title": "نمودار ظرفیت ماهانه",
+  "freeRoom": "اتاق خالی",
+  "occupied": "اتاق پر"
+ }
+}

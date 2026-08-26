@@ -1,0 +1,21 @@
+{
+ "title": "تنظیمات انواع فروش",
+ "salesTypeGrids": {
+  "name": "نوع فروش",
+  "taxRate": "نرخ مالیات",
+  "serviceRate": "نرخ سرویس",
+  "discountRate": "درصد تخفیف",
+  "id": "شناسه",
+  "actions": "عملیات",
+  "edit": "ویرایش"
+ },
+ "editSaleTypeModal": {
+  "title": "ویرایش تنظیمات نوع فروش",
+  "name": "نوع فروش",
+  "discountRate": "درصد تخفیف",
+  "serviceRate": "نرخ سرویس",
+  "taxRate": "نرخ مالیات",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

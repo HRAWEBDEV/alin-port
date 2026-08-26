@@ -1,0 +1,155 @@
+{
+ "title": "لیست قرارداد ها",
+ "cancelConfirmBoxMessage": "آیا از ابطال قرارداد مطمئن هستید؟",
+ "revertConfirmBoxMessage": "آیا از بازیابی قرارداد مطمئن هستید؟",
+ "deleteOrderConfirmBoxMessage": "آیا از حذف سفارش مطمئن هستید؟",
+ "discountBiggerThanValueMessage": "مقدار تخفیف بیشتر از قیمت پرداختی میباشد",
+ "newCashReturnCofirmMessage": "آیا از برگشت این پرداخت اطمینان دارید؟",
+ "contractListGrid": {
+  "contractNo": "شماره",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "fristName": "نام",
+  "lastName": "نام خانوادگی",
+  "customerName": "مشتری",
+  "saleTime": "نوبت",
+  "banquetTypeName": "نوع مراسم",
+  "count": "تعداد",
+  "contractSValue": "مبلغ قرارداد",
+  "totalPayment": "جمع پرداخت",
+  "remained": "مانده",
+  "salons": "سالن ها",
+  "licence": "مجوز ها",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "order": "سفارشات",
+  "changes": "تغییرات",
+  "cancelContract": "ابطال قرارداد",
+  "print": "چاپ",
+  "bill": "صورتحساب",
+  "payment": "پرداخت",
+  "revertCancelContract": "بازیابی قرارداد",
+  "noticePrint": "ابلاغیه مراسم",
+  "word": "فایل ورد (Word)"
+ },
+ "contractsListFilters": {
+  "search": "جستجو",
+  "contractNo": "شماره قرارداد",
+  "banquetDate": "تاریخ مراسم",
+  "banquetType": "نوع مراسم",
+  "customer": "مشتری",
+  "refContractNo": "قرارداد مرجع",
+  "all": "کل",
+  "reserve": "رزرو",
+  "preReserve": "پیش رزرو",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "current": "جاری",
+  "archive": "بایگانی",
+  "cancelled": "ابطال شده"
+ },
+ "contractSalonListGrid": {
+  "name": "نام سالن",
+  "row": "ردیف"
+ },
+ "salonContractsModal": {
+  "title": "سالن های قرارداد",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "contractPermissionListGrid": {
+  "name": "مجوز",
+  "row": "ردیف"
+ },
+ "permissionContractsModal": {
+  "title": "مجوز های قرارداد",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "reservePaymentModal": {
+  "title": "دریافت و پرداخت",
+  "sumCashes": "جمع مبلغ"
+ },
+ "reservePaymentGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "amount": "مبلغ",
+  "currency": "نوع ارز",
+  "paymentType": "نوع پرداخت",
+  "payRefNo": "شماره عطف",
+  "payRefDate": "تاریخ عطف",
+  "description": "شرح",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "remove": "حذف",
+  "return": "برگشت",
+  "receipt": "رسید"
+ },
+ "reserveDepositModal": {
+  "addTitle": "دریافت و پرداخت جدید",
+  "editTitle": "ویرایش دریافت و پرداخت",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "reserveDeopositForm": {
+  "docType": "نوع سند",
+  "date": "تاریخ و ساعت",
+  "serialNo": "شماره سریال",
+  "price": "مبلغ",
+  "arz": "نوع ارز",
+  "payType": "نوع پرداخت",
+  "cashType": "بابت",
+  "payRefNo": "شماره رسید پرداخت",
+  "payDate": "تاریخ پرداخت",
+  "bankAccount": "حساب بانکی",
+  "customer": "مشتری",
+  "comment": "توضیحات"
+ },
+ "reserveDepositFormValidation": {
+  "requiredDocType": "نوع سند را انتخاب کنید",
+  "requiredPrice": "مبلغ را وارد کنید",
+  "requiredArz": "نوع ارز را انتخاب کنید",
+  "requiredPayType": "نوع پرداخت را انتخاب کنید",
+  "requiredCashType": "نوع بابت را انتخاب کنید",
+  "requiredPayRefNo": "شماره رسید پرداخت را وارد کنید",
+  "requiredBackAccount": "نوع حساب بانکی را انتخاب کنید",
+  "requiredCustomer": "مشتری را انتخاب کنید"
+ },
+ "newOrderFormValidation": {
+  "discountBiggerThanValueMessage": "مقدار تخفیف بیشتر از قیمت پرداختی میباشد"
+ },
+ "invoiceListFilters": {
+  "closeOrderConfirmMessage": "آیا از بستن حساب اطمینان دارید؟",
+  "invoiceNo": "شماره صورتحساب",
+  "dateTime": "تاریخ",
+  "contractNo": "شماره قرارداد",
+  "customerNo": "کد مشتری",
+  "customerName": "نام مشتری",
+  "perons": "تعداد مهمان",
+  "payment": "پرداخت",
+  "closeOrder": "بستن حساب",
+  "print": "چاپ"
+ },
+ "invoiceGridinfo": {
+  "row": "ردیف",
+  "price": "قیمت",
+  "name": "عنوان",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع"
+ },
+ "invoiceModal": { "invoiceModalTitle": "صورتحساب ضیافت" },
+ "invoiceFooter": {
+  "totalAmount": "جمع کل",
+  "totalDiscount": "تخفیف",
+  "totalService": "سرویس",
+  "totalTax": "مالیات",
+  "otherPayment": "سایر",
+  "totalPrice": "پرداخت",
+  "accountBalance": "باقی مانده"
+ }
+}

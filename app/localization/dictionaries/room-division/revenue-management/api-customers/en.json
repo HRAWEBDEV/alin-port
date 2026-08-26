@@ -1,0 +1,27 @@
+{
+ "title": "مشتریان آنلاین",
+ "editSuccessMsg": "با موفقیت ویرایش شد",
+ "apiCustomersGrid": {
+  "sellerCode": "کد فروشنده",
+  "sellerName": "نام فروشنده",
+  "customerCode": "کد مشتری",
+  "customerName": "نام مشتری",
+  "edit": "اصلاح"
+ },
+ "apiCustomersModal": {
+  "title": "مجوز خرید آنلاین",
+  "cancellationLicense": "لغو مجوز",
+  "cancel": "انصراف",
+  "customerName": "نام مشتری",
+  "customerNameErr": " مشتری راانتخاب نمایید",
+  "findCustomerModal": {
+   "title": "جستجوی مشتری",
+   "FindCustomerGrid": {
+    "row": "ردیف",
+    "customerName": "نام مشتری"
+   },
+   "confirm": "تایید",
+   "cancel": "انصراف"
+  }
+ }
+}

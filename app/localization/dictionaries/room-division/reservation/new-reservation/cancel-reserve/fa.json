@@ -1,0 +1,27 @@
+{
+ "reserveCancelationSuccessMessage": "کنسلی رزرو با موفقیت ثبت شد",
+ "cancelReserveModal": {
+  "title": "لغو رزرو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "cancelReserveForm": {
+  "cancelationPayment": "اطلاعات پرداخت",
+  "reason": "علت لغو",
+  "requestNo": "شماره درخواست لغو رزرو",
+  "requestDate": "تاریخ لغو رزرو",
+  "comment": "توضیحات",
+  "hasCancelationFee": "جریمه لغو رزرو دارد",
+  "cancelationFee": "جریمه",
+  "cash": "نقدی",
+  "credit": "اعتباری",
+  "calcCancelationFee": "محاسبه جریمه",
+  "prePayment": "پیش دریافت",
+  "backPrePayment": "برگشت پیش دریافت",
+  "accBalance": "مانده حساب"
+ },
+ "cancelReserveFormValidation": {
+  "requiredReason": "علت لغو را وارد کنید",
+  "requiredCancelationFee": "جریمه را وارد کنید"
+ }
+}

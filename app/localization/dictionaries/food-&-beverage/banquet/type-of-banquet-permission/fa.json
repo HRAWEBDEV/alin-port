@@ -1,0 +1,35 @@
+{
+ "title": "انواع مجوز برگزاری مراسم",
+ "saveSnackbarMessage": "مجوز با موفقیت ذخیره شد",
+ "updateSnackbarMessage": "مجوز با موفقیت ویرایش شد",
+ "deleteSnackbarMessage": "مجوز با موفقیت حذف شد",
+ "deleteConfirmBoxMessage": "آیا از حذف مجوز اطمینان دارید؟",
+ "banquetGrid": {
+  "row": "شناسه",
+  "name": "عنوان",
+  "banquetType": "نوع مراسم",
+  "theDayBefore": "روز قبل از مراسم",
+  "byCustomer": "در تعهد مشتری",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "newOrEditPermissionModal": {
+  "insertTitle": "ایجاد مجوز مورد نیاز برای برگزاری مراسم",
+  "editTitle": "اصلاح مجوز مورد نیاز برای برگزاری مراسم",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditPermissionForm": {
+  "byCustomer": "بر عهده مشتری",
+  "name": "نام",
+  "banquetType": "نوع مراسم",
+  "theDayBefore": "روز قبل از تاریخ مراسم",
+  "comment": "توضیحات"
+ },
+ "newOrEditPermissionValidation": {
+  "nameErrorMessage": "نام را وارد کنید",
+  "banquetTypeErrorMessage": "نوع مراسم را انتخاب کنید",
+  "theDayBeforErrorMessage": "تعداد روز را انتخاب کنید"
+ }
+}

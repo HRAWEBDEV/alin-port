@@ -1,0 +1,26 @@
+{
+ "title": "حواله فرآوری",
+ "remittanceBaseInfo": {
+  "docType": "نوع حواله",
+  "serialNo": "شماره حواله",
+  "date": "تاریخ",
+  "withUnits": "فقط مقداری",
+  "confirm": "تایید حواله"
+ },
+ "remittanceGird": {
+  "goodCode": "کد کالا",
+  "goodTitle": "نام کالا",
+  "unit": "واحد",
+  "expireDate": "تاریخ انقضا",
+  "amount": "تعداد/مقدار",
+  "unitPrice": "قیمت واحد",
+  "totalPrice": "قیمت کل"
+ },
+ "remittanceDetails": {
+  "description": "توضیحات",
+  "totalBill": "جمع کل"
+ },
+ "remittanceInfoValidation": {
+  "requiredDate": "تاریخ را وارد کنید"
+ }
+}

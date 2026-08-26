@@ -1,0 +1,125 @@
+{
+ "title": "گردش حساب اقامتی",
+ "requredRestaurantFilter": "برای مشاهده ی گزارش گردش حساب فیلتر نوع رستوران را انتخاب کنید",
+ "sendMoadianConfirmMessage": "آیا از ارسال این آیتم به سامانه مودیان اطمینان دارید؟",
+ "sendMoadianSuccessMessage": "آیتم با موفقیت به سامانه مودیان ارسال شد",
+ "sendDocSuccessMessage": "سند با موفقیت ارسال شد",
+ "invoiceFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "customer": "مشتری",
+  "folio": "فولیو",
+  "resident": "مقیم",
+  "nonResident": "غیرمقیم",
+  "guest": "مهمان",
+  "generateExcellReport": "گزارش اکسل"
+ },
+ "invoiceGrid": {
+  "room": "اتاق",
+  "folio": "فولیو",
+  "guest": "مهمان",
+  "checkin": "ورود",
+  "checkout": "خروج",
+  "status": "وضعیت",
+  "customer": "مشتری",
+  "nationalCode": "کدملی",
+  "customerNationalCode": "شناسه ملی",
+  "price": "قیمت",
+  "tax": "مالیات",
+  "service": "سرویس",
+  "discount": "تخفیف",
+  "totalValue": "مبلغ",
+  "totalPrice": "پرداختی",
+  "remainded": "مانده",
+  "actions": "عملیات",
+  "invoice": "صورتحساب",
+  "moadianService": "ارسال مودیان",
+  "transactions": "تراکنش ها",
+  "sendDoc": "ارسال سند",
+  "sendTaxStatus": "ارسال مودیان",
+  "sendDocStatus": "ارسال سند",
+  "stayCount": "مدت اقامت",
+  "previewRegister": "کارت پذیرش"
+ },
+ "invoiceDatails": {
+  "totalPrice": "جمع مبلغ",
+  "cashPayment": "جمع دریافتی صندوق",
+  "remainded": "مانده"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام تجاری",
+  "customerTypeName": "نوع",
+  "name": "نام حقیقی یا حقوقی",
+  "show": "نمایش"
+ },
+ "findFolioModal": {
+  "title": "لیست فولیو",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findFolioGrid": {
+  "folioNo": "شماره فولیو",
+  "folioName": "عنوان"
+ },
+ "sendDocModal": {
+  "title": "ارسال سند",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "sendDocForm": {
+  "privatePerson": "حقیقی",
+  "legalPerson": "حقوقی",
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "nationalCode": "کدملی",
+  "price": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "totalPrice": "جمع کل",
+  "payment": "پرداختی",
+  "remainded": "مانده",
+  "docNo": "شماره سند",
+  "comment": "توضیحات"
+ },
+ "sendDocFormValidation": {
+  "requiedAccNumber": "شماره سند را وارد کنید"
+ },
+ "transactoinsModal": {
+  "title": "تراکنش ها",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "transactionsFilters": {
+  "customer": "مشتری"
+ },
+ "transactionsGrid": {
+  "date": "تاریخ",
+  "price": "مبلغ",
+  "paymentType": "نوع پرداخت",
+  "bank": "بانک",
+  "payRef": "شماره مرجع",
+  "accNo": "شماره سند",
+  "sendDoc": "ارسال سند"
+ },
+ "transactionDetail": {
+  "totalPrice": "جمع مبلغ"
+ },
+ "findGuestModal": {
+  "title": "انتخاب مهمان",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findGuestGrid": {
+  "row": "ردیف",
+  "fullName": "نام کامل",
+  "search": "جستجو"
+ }
+}

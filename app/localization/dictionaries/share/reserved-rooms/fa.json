@@ -1,0 +1,25 @@
+{
+ "title": "اتاق های رزرو شده",
+ "filters": {
+  "date": "تاریخ",
+  "floor": "طبقه",
+  "roomType": "نوع اتاق",
+  "customer": "مشتری"
+ },
+ "grid": {
+  "roomNumber": "اتاق",
+  "floor": "طبقه",
+  "roomType": "نوع اتاق",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "todayCheckin": "چک این امروز",
+  "todayCheckout": "چک اوت امروز",
+  "noShow": "نوشو",
+  "earlyCheckin": "نیم شارژ ورود",
+  "lateCheckout": "نیم شارژ خروج",
+  "guestsNumber": "تعداد مهمان",
+  "extraBed": "تخت اضافه",
+  "customerName": "مشتری",
+  "stayDate": "تاریخ شب اقامت"
+ }
+}

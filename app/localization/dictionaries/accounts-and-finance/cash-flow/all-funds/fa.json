@@ -1,0 +1,107 @@
+{
+ "title": "صندوق کل",
+ "allFundsFilters": {
+  "cashBoxName": "نام صندوق",
+  "arz": "نوع ارز",
+  "totalCash": "جمع موجودی نقدی",
+  "receiveAndPayment": "دریافت و پرداخت"
+ },
+ "allFundsGrid": {
+  "cashBoxName": "نام صندوق",
+  "openCashesAmount": "تعداد صندوق باز",
+  "inventory": "موجودی",
+  "details": "جزئیات"
+ },
+ "openCashBoxesModal": {
+  "title": "صندوق های باز"
+ },
+ "openCashBoxesFilters": {
+  "programName": "نام برنامه",
+  "arzName": "نوع ارز",
+  "totalCashBoxesCashes": "جمع موجودی نقدی صندوق ها"
+ },
+ "openCashBoxesGrid": {
+  "cashier": "صندوقدار",
+  "startDate": "تاریخ شروع",
+  "startTime": "ساعت شروع",
+  "shift": "شیفت",
+  "remained": "مانده",
+  "details": "جزئیات"
+ },
+ "cashBoxTurnoverModal": {
+  "title": "گردش نقدی صندوق"
+ },
+ "cashBoxTurnoverFilters": {
+  "cashBoxName": "نام صندوق",
+  "cashierName": "نام صندوقدار",
+  "startDateTime": "تاریخ و ساعت شروع",
+  "shift": "شیفت",
+  "arzName": "نوع ارز",
+  "totalCashes": "جمع موجودی نقدی"
+ },
+ "cashBoxTurnoverGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "description": "شرح",
+  "cashType": "بابت",
+  "receive": "دریافت",
+  "payment": "پرداخت"
+ },
+ "receiptAndPaymentModal": {
+  "title": "دریافت و پرداخت صندوق",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "receiptAndPaymentForm": {
+  "valueErr": "مبلغ را وارد نمایید",
+  "bankAccountErr": "حساب بانکی را وارد نمایید",
+  "paymentDateErr": "تاریخ پرداخت را وارد نمایید",
+  "systemNameErr": "نام برنامه را وارد نمایید",
+  "docErr": "نوع سند را وارد نمایید",
+  "forErr": "بابت را وارد نمایید",
+  "arzErr": "نوع ارز را وارد نمایید",
+  "referenceNumberErr": "شماره مرجع را وارد نمایید",
+  "paymentTypeErr": "نوع پرداخت را وارد نمایید",
+  "referenceTypeErr": "نوع رفرنس را وارد نمایید",
+  "roomNumErr": "شماره اتاق را وارد نمایید",
+  "bankAccountMessageErr": "حساب بانکی را انتخاب کنید",
+  "paymentNumberErr": "شماره رسید را وارد کنید",
+  "cashName": "نام صندوق",
+  "dateTime": "تاریخ و ساعت",
+  "serial": "سریال",
+  "programName": "نام برنامه",
+  "currency": "نوع ارز",
+  "docType": "نوع ",
+  "for": "بابت",
+  "amount": "مبلغ",
+  "paymentType": "نوع پرداخت",
+  "paymentNumber": " شماره عطف",
+  "paymentDate": "تاریخ عطف",
+  "bankAccount": "حساب بانکی",
+  "customerName": "نام مشتری",
+  "referenceType": "نوع سند",
+  "referenceNumber": "شماره سند",
+  "search": "جستجو",
+  "roomNumber": "شماره اتاق",
+  "docDescription": "شرح سند",
+  "referenceNumberSelected": "شماره"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "name": "نام مشتری"
+ },
+ "findRefrenceModal": {
+  "title": "لیست شماره سند",
+  "titleSelected": "لیست شماره ",
+  "search": "جستجو"
+ },
+ "findRefrenceGrid": {
+  "value": "عنوان",
+  "refrenceNumSelected": "شماره ",
+  "refrenceNum": "شماره مرجع"
+ }
+}

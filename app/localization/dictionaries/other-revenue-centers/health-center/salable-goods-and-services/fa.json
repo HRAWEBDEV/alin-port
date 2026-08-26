@@ -1,0 +1,35 @@
+{
+ "title": "کالا ها و خدمات قابل فروش",
+ "search": "جستجو",
+ "print": "چاپ",
+ "removeItemProgramConfirmBoxMessage": "آیا از حذف این آیتم اطمینان دارید؟",
+ "salableGoodsGrid": {
+  "goodsCode": "کد",
+  "name": "عنوان",
+  "itemScale": "واحد",
+  "itemType": "نوع",
+  "salePrice": "قیمت فروش",
+  "serviceRate": "نرخ سرویس",
+  "taxRate": "نرخ مالیات",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "newOrEditGoodsModal": {
+  "title": "کالا یا خدمت قابل فروش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditGoodsFormValidation": {
+  "itemTypeErrorMessage": "نوع را انتخاب کنید",
+  "scaleErrorMessage": "واحد را انتخاب کنید",
+  "priceErrorMessage": "قیمت را وارد کنید",
+  "nameErrorMessage": "عنوان را وارد کنید"
+ },
+ "findItemModal": {
+  "title": "انتخاب آیتم"
+ },
+ "findItemGrid": {
+  "name": "عنوان"
+ }
+}

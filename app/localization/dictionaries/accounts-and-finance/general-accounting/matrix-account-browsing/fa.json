@@ -1,0 +1,38 @@
+{
+ "title": "مرور حساب پیشرفته",
+ "accFilters": {
+  "title": "فیلترهای حساب",
+  "previewFilters": "مشاهده فیلترها",
+  "removeFilters": "حذف فیلترها",
+  "mainLevel": "سطح اصلی",
+  "devided": "به تفکیک",
+  "group": "گروه",
+  "all": "کل",
+  "moein": "معین",
+  "tafzili": "تفضیلی",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "fromDoc": "از سند",
+  "toDoc": "تا سند",
+  "costCenter": "مرکز",
+  "definite": "قطعی",
+  "normal": "عادی",
+  "draft": "پیش نویس",
+  "opening": "افتتاحیه",
+  "closing": "اختتامیه",
+  "close": "بستن",
+  "fOne": "شناور 1",
+  "fTwo": "شناور 2",
+  "Classification": "طبقه بندی",
+  "confirm": "تایید",
+  "search": "جستجو"
+ },
+ "accGrid": {
+  "accCode": "کدحساب",
+  "accName": "نام حساب",
+  "turnover": "گردش",
+  "bed": "بدهکار",
+  "bes": "بستانکار",
+  "remained": "مانده"
+ }
+}

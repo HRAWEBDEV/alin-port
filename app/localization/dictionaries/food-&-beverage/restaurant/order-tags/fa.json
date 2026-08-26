@@ -1,0 +1,31 @@
+{
+ "title": "برچسب های سفارشات",
+ "addOrderTagsSuccessMessage": "برچسب سفارش با موفقیت اضافه شد",
+ "editOrderTagsSuccessMessage": "برچسب سفارش با موفقیت ویرایش شد",
+ "deleteOrderTagsSuccessMessage": "برچسب سفارش با موفقیت حذف شد",
+ "deleteOrderTagsConfirm": "آیا اطمینان دارید از حذف؟",
+ "orderTagsGrid": {
+  "id": "شناسه",
+  "abbreviationCode": "کد اختصاری",
+  "comment": "توضیحات",
+  "delete": "حذف",
+  "edit": "ویرایش",
+  "actions": "عملیات"
+ },
+ "orderTagsModal": {
+  "comment": "توضیحات",
+  "abbreviationCode": "کد اختصاری",
+  "addTitle": "اضافه کردن برچسب سفارش",
+  "editTitle": "ویرایش برچسب سفارش",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "orderTagsValidation": {
+   "abbreviationCodeErr": "کد اختصاری را وارد نمایید",
+   "commentErr": "توضیحات را وارد نمایید"
+  }
+ },
+ "orderTagsValidation": {
+  "abbreviationCodeErr": "کد اختصاری را وارد نمایید",
+  "commentErr": "توضیحات را وارد نمایید"
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "title": "سوابق مهمانان",
+ "filters": {
+  "title": "فیلتر های سوابق مهمانان",
+  "folioState": "وضعیت فولیو",
+  "canceled": "فقط ابطال شده",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "dateType": "نوع تاریخ",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "folio": "فولیو",
+  "reserveNumber": "شماره رزرو",
+  "nationality": "ملیت",
+  "room": "اتاق",
+  "search": "جستجو",
+  "customer": "مشتری",
+  "name": "نام / نام خانوادگی",
+  "nationalCode": "کد ملی",
+  "residentGuest": " ققط مهمانان مقیم ",
+  "print": "چاپ",
+  "excelReport": "گزارش اکسل",
+  "foreignGuest": "فقط اتباع خارجی",
+  "mobileNo": "تلفن همراه"
+ },
+ "grid": {
+  "roomNumber": "اتاق",
+  "registrationNumber": "شماره پذیرش",
+  "firstName": "نام",
+  "middleName": "نام میانی",
+  "lastName": "نام خانوادگی",
+  "gender": "جنسیت",
+  "nationality": "ملیت",
+  "nationalCode": "شناسه ملی",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "reservationNumber": "شماره رزرو",
+  "roomType": "نوع اتاق",
+  "customer": "مشتری",
+  "male": "مرد",
+  "female": "زن",
+  "previewRegister": "کارت پذیرش",
+  "actions": "عملیات",
+  "invoice": "صورتحساب",
+  "costsList": "لیست هزینه ها",
+  "guestsList": "لیست مهمانان",
+  "mobileNo": "تلفن همراه"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام تجاری"
+ },
+ "roomGuestCostsModal": {
+  "title": "هزینه های مهمان اتاق",
+  "room": "اتاق",
+  "stay": "اقامت",
+  "revenueCenter": "مراکز درآمد"
+ },
+ "roomGuestCostsFilters": {
+  "date": "تاریخ",
+  "revenueType": "نوع هزینه",
+  "revenueCenter": "مرکز درآمد",
+  "newInvoice": "صورتحساب جدید",
+  "deleted": "فقط حذف شده",
+  "requiredProgramMessage": "انتخاب مرکز درآمد الزامی است"
+ },
+ "roomGuestCostsGrid": {
+  "deleteConfirmBoxMessage": "آیا از حذف هزینه اطمینان دارید؟",
+  "revertConfirmBoxMessage": "آیا از برگشت هزینه اطمینان دارید؟",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "roomNumber": "اتاق",
+  "itemName": "عنوان",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع کل",
+  "currency": "نوع ارز",
+  "programName": "نام مرکز",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "transfer": "انتقال",
+  "return": "برگشت",
+  "show": "نمایش",
+  "delete": "حذف",
+  "payBy": "به حساب",
+  "guest": "مهمان",
+  "group": "گروه",
+  "accSide": "طرف حساب",
+  "orderNo": "شماره سفارش"
+ },
+ "accSideModal": {
+  "title": "طرف حساب",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newRoomGuestCostsModal": {
+  "title": "هزینه های مهمان",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newRoomGuestCostsForm": {
+  "dateTime": "تاریخ و ساعت",
+  "currency": "نوع ارز",
+  "unitPrice": "قیمت واحد",
+  "itemName": "عنوان",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "rate": "ثابت",
+  "ratio": "درصد",
+  "discountRate": "درصد تخفیف",
+  "discountPrice": "مبلغ تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "comment": "توضیحات"
+ },
+ "roomGuestCostsInvoiceModal": {
+  "title": "صورتحساب مراکز",
+  "guest": "به حساب مهمان",
+  "group": "به حساب گروه",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "roomGuestCostsInvoiceFilters": {
+  "systemName": "نام زیر سیستم",
+  "dateTime": "تاریخ و ساعت"
+ },
+ "roomGuestCostsInvoiceDetail": {
+  "totalAmount": "جمع مبلغ",
+  "totalDiscount": "جمع تخفیف",
+  "totalService": "جمع سرویس",
+  "totalTax": "جمع مالیات",
+  "total": "جمع کل"
+ },
+ "roomGuestCostsInvoiceGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "number": "تعداد",
+  "amount": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع کل",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "roomGuestCostsNewInvoiceModal": {
+  "editTitle": "اصلاح آیتم های فروش",
+  "newTitle": "انتخاب آیتم های فروش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "roomGuestCostsNewInvoiceFilter": {
+  "group": "گروه"
+ },
+ "roomGuestCostsNewInvoiceGrid": {
+  "code": "کد",
+  "title": "عنوان",
+  "price": "قیمت"
+ },
+ "roomGuestCostsNewInvoiceNewRecordModal": {
+  "title": "اضافه کردن مورد جدید",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "roomGuestCostsNewInvoiceNewRecordForm": {
+  "code": "کد",
+  "number": "تعداد",
+  "title": "عنوان"
+ },
+ "transferRoom": {
+  "title": "انتقال هزینه مهمان",
+  "transferToAcc": "انتقال به حساب",
+  "transferToRoom": "انتقال به اتاق",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "transferRoomValidation": {
+  "roomNoMessage": "شماره اتاق را انتخاب کنید"
+ },
+ "findVacantModal": {
+  "title": "انتخاب اتاق",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findVacantGrid": {
+  "roomLabel": "شماره اتاق",
+  "roomName": "اتاق"
+ }
+}

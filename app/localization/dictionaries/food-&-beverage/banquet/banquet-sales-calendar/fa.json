@@ -1,0 +1,22 @@
+{
+ "title": "تقویم فروش",
+ "date": "تاریخ",
+ "noItemFound": "آیتمی یافت نشد",
+ "salesCalendarFilters": {
+  "fromDate": "از تاریخ",
+  "days": "به مدت",
+  "breakfast": "صبحانه",
+  "lunch": "ناهار",
+  "dinner": "شام",
+  "salons": "سالن ها",
+  "banquetType": "نوع مراسم",
+  "preReserve": "پیش رزرو",
+  "reserved": "رزرو شده",
+  "settlementReserve": "رزرو تسویه شده",
+  "newContract": "قرارداد جدید",
+  "oneMonth": "30 روز",
+  "twoMonth": "60 روز",
+  "threeMonth": "90 روز",
+  "sixMonth": "180 روز"
+ }
+}

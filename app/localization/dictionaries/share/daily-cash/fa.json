@@ -1,0 +1,35 @@
+{
+ "title": "صندوق روزانه",
+ "dailyCashFilters": {
+  "title": "فیلترهای صندوق",
+  "program": "زیرسیستم",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "cashier": "صندوقدار",
+  "paymentType": "نوع پرداخت",
+  "actionType": "نوع اقدام",
+  "currency": "نوع ارز",
+  "bankName": "بانک",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "excelReport": "گزارش اکسل",
+  "print": "چاپ"
+ },
+ "dailyCashGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "description": "شرح",
+  "payType": "نوع پرداخت",
+  "payNo": "شماره عطف",
+  "payDate": "تاریخ عطف",
+  "bankName": "نام بانک",
+  "receive": "دریافت",
+  "pay": "پرداخت",
+  "cashier": "صندوقدار"
+ },
+ "dailyCashDetails": {
+  "totalReceive": "جمع دریافت",
+  "totalPay": "جمع پرداخت",
+  "remained": "مانده"
+ }
+}

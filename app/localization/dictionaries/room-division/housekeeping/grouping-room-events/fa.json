@@ -1,0 +1,28 @@
+{
+ "title": "گروه بندی رویداد های اتاق",
+ "removeRoomEventMessage": "آیا از حذف این رکورد اطمینان دارید؟",
+ "addSubGroup": "افزودن زیرگروه",
+ "edit": "ویرایش",
+ "remove": "حذف",
+ "actions": "عملیات",
+ "reload": "بروزرسانی",
+ "collapseAll": "بستن همه",
+ "expandAll": "بازکردن همه",
+ "search": "جستجو",
+ "newGroupModal": {
+  "title": "گروه بندی رویداد های اتاق",
+  "name": "عنوان",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditRoomEventModal": {
+  "title": "انواع رویداد های اتاق",
+  "name": "عنوان",
+  "rotation": "چرخش",
+  "day": "روز",
+  "startDate": "تاریخ شروع",
+  "description": "شرح",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

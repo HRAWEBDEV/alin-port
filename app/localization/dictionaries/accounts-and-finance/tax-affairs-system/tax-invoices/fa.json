@@ -1,0 +1,278 @@
+{
+ "title": "صورتحساب ها",
+ "approvedConfirmBoxMessage": "آیا از تغییر وضعیت به تایید شده اطمینان دارید؟",
+ "confirmedConfirmBoxMessage": "آیا از تغییر وضعیت به قطعی شده اطمینان دارید؟",
+ "resendConfirmBoxMessage": "آیا از تغییر وضعیت به آماده ارسال مجدد اطمینان دارید؟",
+ "notSendingConfirmBoxMessage": "آیا از تغییر وضعیت صورتحساب های انتخابی به وضعیت عدم ارسال اطمینان دارید؟",
+ "cancelSendConfirmBoxMessage": "آیا از لغو ارسال اطمینان دارید؟",
+ "taxInvoicesFilters": {
+  "title": "فیلترهای صورتحساب ها",
+  "year": "سال",
+  "season": "فصل",
+  "spring": "بهار",
+  "summer": "تابستان",
+  "autumn": "پاییز",
+  "winter": "زمستان",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "sendState": "وضعیت ارسال",
+  "docState": "وضعیت سند",
+  "program": "زیرسیستم",
+  "customer": "مشتری",
+  "search": "جستجو",
+  "folioNo": "شماره پذیرش",
+  "serialNo": "شماره سریال",
+  "sendDate": "تاریخ ارسال",
+  "report": "وضعیت صورتحساب ها",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "actions": "عملیات",
+  "send": "ارسال",
+  "update": "به روزآوری",
+  "notSending": "عدم ارسال",
+  "editInvoice": "اصلاح صورتحساب",
+  "excelReport": "گزارش اکسل",
+  "owner": "سازمان",
+  "customerType": "نوع مشتری",
+  "privatePerson": "حقیقی",
+  "legalPerson": "حقوقی",
+  "settlementType": "نوع تسویه",
+  "cash": "نقدی",
+  "noCash": "نسیه"
+ },
+ "taxInvoicesGrid": {
+  "invoiceNo": "شماره",
+  "date": "تاریخ",
+  "editDate": "تاریخ اصلاحی",
+  "customer": "مشتری",
+  "sValue": "مبلغ",
+  "tax": "مالیات",
+  "totalValue": "جمع کل",
+  "settlementType": "نوع تسویه",
+  "cash": "نقدی",
+  "noCash": "نسیه",
+  "customerType": "نوع",
+  "privatePerson": "حقیقی",
+  "legalPerson": "حقوقی",
+  "docState": "وضعیت سند",
+  "sendState": "وضعیت ارسال",
+  "actions": "عملیات",
+  "original": "اصلی",
+  "sent": "ارسالی",
+  "status": "وضعیت",
+  "errors": "خطاها",
+  "times": "زمان ها",
+  "sendTaxId": "شناسه ارسال",
+  "cancelSend": "لغو ارسال"
+ },
+ "sendInvoicesIds": {
+  "title": "شناسه ارسال",
+  "invoiceTaxID": "شناسه مالیاتی صورتحساب",
+  "cancelInvoiceTaxID": "شناسه مالیاتی ابطال صورتحساب"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام مشتری"
+ },
+ "sendOrUpdateModal": {
+  "sendTitle": "ارسال به سامانه امور مالیاتی",
+  "updateTitle": "به روزآوری از سامانه امور مالیاتی",
+  "selected": "انتخاب شده",
+  "all": "همه",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "changeStateModal": {
+  "title": "تغییر وضعیت ارسال",
+  "readyToSend": "آماده ارسال",
+  "readyToReSend": "آماده ارسال مجدد",
+  "stopSending": "توقف ارسال",
+  "notSending": "عدم ارسال",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "timesModal": {
+  "title": "زمان های صورتحساب",
+  "issueDateTime": "تاریخ و ساعت صدور",
+  "sendDate": "تاریخ ارسال",
+  "sendEventDateTime": "تاریخ و ساعت رویداد ارسال",
+  "approveDate": "تاریخ تایید",
+  "cancelDate": "تاریخ لغو"
+ },
+ "invoiceErrorsModal": {
+  "title": "خطاهای ارسال به سامانه امور مالیاتی",
+  "invoiceNo": "شماره صورتحساب"
+ },
+ "invoiceErrorsGrid": {
+  "invoiceNo": "شماره صورتحساب",
+  "errorDescription": "عنوان خطا",
+  "show": "نمایش"
+ },
+ "invoiceErrorsTextModal": {
+  "title": "نمایش متن پیام خطا",
+  "errorText": "متن پیام خطا"
+ },
+ "updateTaxSendDate": {
+  "title": "اصلاح صورتحساب",
+  "cash": "نقدی",
+  "invoiceDate": "تاریخ صورتحساب",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "invoiceDetailsModal": {
+  "originalTitle": "صورتحساب اصلی",
+  "sendTitle": "صورتحساب ارسالی",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "type": "نوع",
+  "summary": "خلاصه",
+  "detailed": "مشروح",
+  "veryDetailed": "خیلی مشروح",
+  "print": "چاپ",
+  "enPrint": "چاپ انگلیسی",
+  "offPrint": "چاپ رسمی",
+  "printType": "نوع چاپ",
+  "printLang": "زبان چاپ",
+  "printExport": "خروجی"
+ },
+ "invoiceDetailsFilters": {
+  "invoiceNo": "شماره صورتحساب",
+  "date": "تاریخ",
+  "customer": "مشتری"
+ },
+ "invoiceDetailsGrid": {
+  "row": "ردیف",
+  "date": "تاریخ",
+  "name": "عنوان",
+  "price": "قیمت",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "invoiceDetailsResult": {
+  "totalSValue": "جمع مبلغ",
+  "totalDiscount": "جمع تخفیف",
+  "totalService": "جمع سرویس",
+  "totalTax": "جمع مالیات",
+  "totalValue": "جمع کل"
+ },
+ "findSaleItemsModal": {
+  "title": "انتخاب آیتم های فروش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findSaleItemsGrid": {
+  "code": "کد",
+  "name": "عنوان",
+  "price": "قیمت"
+ },
+ "newSaleItemFilters": {
+  "program": "برنامه",
+  "name": "جستجو"
+ },
+ "newSaleItemItemModal": {
+  "title": "آیتم فروش جدید",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newSaleItemItemForm": {
+  "code": "کد",
+  "count": "تعداد",
+  "title": "عنوان",
+  "add": "افزودن",
+  "invalidCode": "کد نامعتبر",
+  "validCode": "کدمعتبر",
+  "date": "تاریخ",
+  "price": "قیمت",
+  "room": "اتاق",
+  "comment": "توضیحات"
+ },
+ "editInvoiceModal": {
+  "title": "اصلاح صورتحساب",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "editInvoiceForm": {
+  "title": "عنوان",
+  "price": "قیمت",
+  "count": "تعداد",
+  "discount": "تخفیف",
+  "discountRate": "درصد تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "rate": "ثابت",
+  "ratio": "درصد",
+  "totalValue": "جمع کل",
+  "comment": "توضیحات",
+  "date": "تاریخ"
+ },
+ "editInvoiceFormValidation": {
+  "requiredPrice": "قیمت را وارد کنید",
+  "requiredAmount": "تعداد را وارد کنید",
+  "requiredDiscount": "تخفیف را وارد کنید",
+  "requiredService": "سرویس را وارد کنید",
+  "requiredTax": "مالیات را وارد کنید",
+  "discountLimitReached": "تخفیف بیشتر از حد مجاز است"
+ },
+ "showOrderModal": {
+  "title": "جزئیات سفارش",
+  "print": "چاپ",
+  "word": "فایل ورد (Word)"
+ },
+ "showOrderInfo": {
+  "invoiceNo": "شماره صورتحساب",
+  "dateTime": "تاریخ و ساعت",
+  "orderNo": "شماره سفارش",
+  "bonNo": "شماره بن",
+  "saleType": "نوع فروش",
+  "orderType": "نوع سفارش",
+  "tableNo": "شماره میز",
+  "roomLabel": "شماره اتاق",
+  "subscriberCode": "کد اشتراک",
+  "employeeCode": "کد کارمند",
+  "customerCode": "کد مشتری",
+  "contractNo": "شماره قرارداد",
+  "customer": "نام مشتری",
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "phoneNo": "تلفن همراه",
+  "discountRate": "درصد تخفیف",
+  "rounding": "روندینگ",
+  "deliveryPrice": "هزینه ارسال",
+  "employeeTips": "انعام کارکنان",
+  "comment": "توضیحات"
+ },
+ "showOrderDetails": {
+  "total": "جمع",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "payable": "قابل پرداخت",
+  "payment": "پرداخت",
+  "remain": "مانده"
+ },
+ "showOrderGrid": {
+  "code": "کد",
+  "name": "عنوان",
+  "price": "قیمت",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع"
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "title": "کلاس ها",
+ "expireClassMessage": "آیا از پایان کلاس اطمینان دارید؟",
+ "deleteClassMessage": "آیا از حذف کلاس اطمینان دارید؟",
+ "deleteTraineeClassMessage": "آیا از حذف کارآموز اطمینان دارید؟",
+ "deleteTraineePayMessage": "آیا از حذف این رکورد اطمینان دارید؟",
+ "classesFilters": {
+  "active": "فعال",
+  "ended": "پایان یافته",
+  "deleted": "حذف شده",
+  "trainee": "کارآموز",
+  "trainer": "استاد یا مربی",
+  "search": "جستجو"
+ },
+ "classesGrid": {
+  "classCode": "کد کلاس",
+  "title": "عنوان",
+  "field": "رشته",
+  "classType": "نوع کلاس",
+  "creditType": "نوع اعتبار",
+  "limit": "محدودیت",
+  "inventory": "ظرفیت",
+  "sessionsCount": "تعداد جلسه",
+  "trainer": "استاد یا مربی",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "trainee": "کارآموز",
+  "note": "یادداشت",
+  "sessions": "جلسات",
+  "end": "پایان"
+ },
+ "newOrEditClassModal": {
+  "newTitle": "کلاس جدید",
+  "editTitle": "اصلاح کلاس",
+  "showTitle": "کلاس",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditClassForm": {
+  "courseField": "رشته آموزشی",
+  "classCode": "کد کلاس",
+  "createDateTime": "زمان ایجاد",
+  "user": "کاربر",
+  "classTitle": "عنوان کلاس",
+  "classType": "نوع کلاس",
+  "creditType": "نوع اعتبار",
+  "limit": "محدودیت",
+  "capacity": "ظرفیت",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "trainer": "استاد / مربی",
+  "sessions": "تعداد جلسه",
+  "classPrice": "قیمت کلاس",
+  "course": "دوره",
+  "session": "جلسه",
+  "trainerValue": "سهم استاد / مربی",
+  "rate": "مبلغ",
+  "ratio": "درصد",
+  "start": "شروع",
+  "end": "پایان",
+  "search": "جستجو"
+ },
+ "sessionsModal": {
+  "title": "جلسات کلاس ها"
+ },
+ "sessionsFilters": {
+  "classCode": "کد کلاس",
+  "className": "عنوان کلاس",
+  "trainer": "استاد یا مربی",
+  "state": "وضعیت"
+ },
+ "sessionsGrid": {
+  "date": "تاریخ",
+  "start": "شروع",
+  "end": "پایان",
+  "trainer": "استاد یا مربی",
+  "state": "وضعیت",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "changeState": "تغییر وضعیت",
+  "attendance": "حضور و غیاب"
+ },
+ "newOrEditSessionModal": {
+  "changeStateTitle": "وضعیت جلسه کلاس",
+  "newTitle": "ایجاد جلسه کلاس",
+  "editTitle": "اصلاح جلسه کلاس",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newOrEditSessionForm": {
+  "classCode": "کد کلاس",
+  "className": "عنوان کلاس",
+  "trainer": "استاد یا مربی",
+  "search": "جستجو",
+  "state": "وضعیت",
+  "comment": "توضیحات",
+  "date": "تاریخ",
+  "startTime": "ساعت شروع",
+  "endTime": "ساعت پایان"
+ },
+ "attendanceModal": {
+  "title": "حضور و غیاب"
+ },
+ "attendanceFilters": {
+  "classCode": "کد کلاس",
+  "className": "عنوان کلاس",
+  "trainer": "استاد یا مربی"
+ },
+ "attendanceGrid": {
+  "traineeCode": "کد کارآموز",
+  "name": "نام",
+  "lastName": "نام خانوادگی"
+ },
+ "traineesModal": {
+  "title": "لیست کارآموزان کلاس"
+ },
+ "traineesGrid": {
+  "traineeCode": "کد کارآموز",
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "nationalCode": "کد ملی",
+  "gender": "جنسیت",
+  "actions": "عملیات",
+  "payable": "قابل پرداخت",
+  "delete": "حذف"
+ },
+ "findTraineeModal": {
+  "title": "کارآموزان",
+  "search": "جستجو"
+ },
+ "findTraineeGrid": {
+  "traineeCode": "کد کارآموز",
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "nationalCode": "کد ملی"
+ },
+ "findTrainerModal": {
+  "title": "لیست استادان یا مربیان",
+  "search": "جستجو"
+ },
+ "findTrainerGrid": {
+  "row": "ردیف",
+  "trainer": "استاد یا مربی"
+ },
+ "traineePaymentModal": {
+  "title": "قابل پرداخت"
+ },
+ "traineePaymentFilters": {
+  "classCode": "کد کلاس",
+  "className": "عنوان کلاس",
+  "paid": "پرداخت شده",
+  "payment": "پرداخت"
+ },
+ "traineePaymentGrid": {
+  "row": "ردیف",
+  "date": "تاریخ",
+  "sValue": "مبلغ",
+  "className": "عنوان کلاس",
+  "comment": "توضیحات",
+  "paid": "پرداخت شده",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "newOrEditTraineePayModal": {
+  "newTitle": "ایجاد مبلغ پرداخت",
+  "editTitle": "اصلاح مبلغ پرداخت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditTraineePayForm": {
+  "classCode": "کد کلاس",
+  "className": "عنوان کلاس",
+  "date": "تاریخ",
+  "sValue": "مبلغ",
+  "comment": "توضیحات"
+ },
+ "newPaymentModal": {
+  "title": "دریافت و پرداخت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newPaymentModalForm": {
+  "dateTime": "تاریخ و ساعت",
+  "serial": "سریال",
+  "currency": "نوع ارز",
+  "docType": "نوع سند",
+  "for": "بابت",
+  "amount": "مبلغ",
+  "paymentType": "نوع پرداخت",
+  "paymentNumber": "شماره رسید پرداخت",
+  "paymentDate": "تاریخ پرداخت",
+  "bankAccount": "حساب بانکی",
+  "customerName": "به حساب",
+  "pcPos": "کارتخوان",
+  "sentToPcPos": "ارسال به کارتخوان",
+  "comment": "توضیحات",
+  "classCode": "کد کلاس"
+ }
+}

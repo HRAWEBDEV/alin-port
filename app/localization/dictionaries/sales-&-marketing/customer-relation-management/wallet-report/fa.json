@@ -1,0 +1,61 @@
+{
+ "title": "گزارش عملکرد",
+ "walletReportFilters": {
+  "title": "فیلتر های گزارش",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "walletType": "نوع کیف پول",
+  "chargeType": "نوع شارژ",
+  "walletLimitType": "محدودیت",
+  "print": "چاپ",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها"
+ },
+ "walletReportGrid": {
+  "date": "تاریخ",
+  "charge": "شارژ",
+  "used": "خرید",
+  "adjustment": "تعدیل",
+  "expired": "منقضی شده",
+  "actions": "عملیات",
+  "daily": "روزانه",
+  "programs": "مراکز خرید",
+  "details": "مشروح",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "walletReportDetails": {
+  "totalCharge": "جمع شارژ",
+  "totalUsed": "جمع خرید",
+  "totalAdjustment": "جمع تعدیل",
+  "totalExpired": "جمع منقضی شده"
+ },
+ "dailyReportModal": {
+  "dailyTitle": "گزارش روزانه خرید از کیف پول",
+  "detailTitle": "گزارش مشروح خرید از کیف پول"
+ },
+ "programsModal": {
+  "title": "گزارش خرید از کیف پول به تفکیک مراکز خرید",
+  "print": "چاپ",
+  "totalUsed": "جمع خرید"
+ },
+ "programsGrid": {
+  "row": "ردیف",
+  "programName": "مرکز",
+  "usedValue": "مبلغ خرید",
+  "details": "جزئیات",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "programDetailModal": {
+  "title": "گزارش ریز خرید از مراکز خرید",
+  "program": "مرکز خرید",
+  "print": "چاپ",
+  "totalUsed": "جمع خرید"
+ },
+ "programDetailGrid": {
+  "date": "تاریخ",
+  "invoiceNo": "شماره صورتحساب",
+  "folioNo": "شماره فولیو",
+  "sValue": "مبلغ",
+  "noItemFound": "آیتمی یافت نشد"
+ }
+}

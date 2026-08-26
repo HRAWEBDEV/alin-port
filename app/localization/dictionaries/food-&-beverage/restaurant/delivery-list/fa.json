@@ -1,0 +1,75 @@
+{
+ "title": "لیست تحویل",
+ "updateDeliverySnackbarMessage": "سفارش با موفقیت ویرایش شد",
+ "removeOrderMessage": "آیا از حذف سفارش اطمینان دارید؟",
+ "removeDeliveryMessage": "آیا از حذف ارسال اطمینان دارید؟",
+ "endShiftMessage": "آیا از پایان نوبت کاری اطمینان دارید؟",
+ "deliveryModal": {
+  "title": "ارسال و تحویل",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "deliveryListFilters": {
+  "search": "جستجو",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "subscriptionCode": "کد اشتراک",
+  "awaitingDelivery": "در انتظار ارسال",
+  "posted": "ارسال شده",
+  "delivered": "تحویل شده",
+  "returned": "برگشت داده شده",
+  "removed": "حذف شده",
+  "current": "جاری",
+  "archive": "آرشیو",
+  "actions": "عملیات",
+  "deliveryAgentQueue": "صف نوبت پیک ها",
+  "endShift": "پایان نوبت کاری"
+ },
+ "deliveryListGrid": {
+  "dateTime": "تاریخ و ساعت",
+  "orderName": "سفارش",
+  "invoiceName": "صورتحساب",
+  "subscription": "اشتراک",
+  "name": "نام مشتری",
+  "deliveryAgentName": "نام پیک",
+  "deliveryDate": "تحویل به مشتری",
+  "actions": "عملیات",
+  "deliveryAgent": "پیک",
+  "show": "نمایش",
+  "delivery": "تحویل",
+  "deliveryByAgent": "تحویل به پیک",
+  "removeOrder": "حذف سفارش",
+  "removeDelivery": "حذف ارسال"
+ },
+ "deliveryForm": {
+  "deliveryDate": "تاریخ مراجعه",
+  "delivered": "تحویل شد",
+  "returned": "برگشت خورد",
+  "comment": "توضیحات",
+  "addToAgentQueue": "به صف نوبت پیک ها اضافه شود"
+ },
+ "deliveryFormValidation": {
+  "dateErrorMessage": "تاریخ مراجعه را وارد کنید",
+  "commentErrorMessage": "توضیحات را وارد کنید"
+ },
+ "deliveryAgentsModal": {
+  "title": "انتخاب و تعیین پیک",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "deliveryAgentsGrid": {
+  "row": "ردیف",
+  "name": "نام و نام خانوادگی",
+  "attendanceDate": "تاریخ و ساعت حضور"
+ },
+ "findSubscriberModal": {
+  "title": "لیست مشترکین",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findSubscriberGrid": {
+  "row": "ردیف",
+  "name": "نام و نام خانوادگی"
+ }
+}

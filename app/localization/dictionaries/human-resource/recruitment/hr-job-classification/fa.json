@@ -1,0 +1,26 @@
+{
+ "title": "طبقه بندی مشاغل ",
+ "jobRankGrid": {
+  "level": "گروه",
+  "groupValue": "مزد گروه",
+  "seniorityValue": "مزد سنوات",
+  "rankValue": "مزد رتبه",
+  "row": "ردیف"
+ },
+ "jobRankFilter": {
+  "year": "سال",
+  "confirm": "تایید"
+ },
+ "jobRankModal": {
+  "level": "گروه",
+  "groupValue": "مزد گروه",
+  "seniorityValue": "مزد سنوات",
+  "rankValue": "مزد رتبه",
+  "row": "ردیف",
+  "year": "سال",
+  "sortNo": "اولویت نمایش",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "addTitle": "ایجاد طبقه شغلی جدید"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "title": "نمودار درآمد",
+ "currentYear": "امسال",
+ "prevYear": "پارسال",
+ "month": "ماه",
+ "dashboardFilters": {
+  "year": "سال",
+  "month": "ماه",
+  "marketLead": "سرگروه بازار",
+  "market": "بازار",
+  "marketSubGroup": "زیرگروه بازار",
+  "customer": "مشتری",
+  "reload": "بروزرسانی مجدد"
+ },
+ "division": {
+  "title": "اقامت"
+ },
+ "foodAndBeverage": {
+  "title": "غذا و نوشیدنی"
+ },
+ "otherRevenue": {
+  "title": "سایر درآمدها"
+ },
+ "totalRevenue": {
+  "title": "درآمد کل"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام تجاری",
+  "customerTypeName": "نوع",
+  "name": "نام حقیقی یا حقوقی",
+  "show": "نمایش"
+ }
+}

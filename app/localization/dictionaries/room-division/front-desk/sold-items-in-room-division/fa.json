@@ -1,0 +1,56 @@
+{
+ "title": " فروش مراکز به حساب اتاق",
+ "soldItemInroomFilter": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "itemCode": "نام آیتم فروش",
+  "revenueCenter": "مرکز فروش",
+  "customer": "مشتری",
+
+  "title": "فیلتر های فروش به حساب اتاق"
+ },
+ "findItemModal": {
+  "title": "لیست آیتم های فروش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findItemGrid": {
+  "code": "کد",
+  "name": "عنوان",
+  "search": "جستجو"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "row": "ردیف",
+  "name": "نام مشتری"
+ },
+ "soldItemsInRoomActions": {
+  "print": "چاپ",
+  "title": "فیلتر های گزارش فروش بخش اقامتی",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها"
+ },
+ "soldItemInRoomGridInfo": {
+  "date": "تاریخ",
+  "folioNo": "شماره پذیرش",
+  "roomLabel": "شماره اتاق",
+  "itemName": "نام آیتم فروش",
+  "amount": "تعداد",
+  "price": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "sValue": "جمع",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "soldItemInRoomDetail": {
+  "totalSaleValue": "جمع فروش",
+  "totalDiscountValue": "تخفیفات",
+  "totalNetValue": "خالص فروش",
+  "totalServiceValue": "سرویس",
+  "totalTaxValue": "مالیات",
+  "totalValue": "جمع کل"
+ }
+}

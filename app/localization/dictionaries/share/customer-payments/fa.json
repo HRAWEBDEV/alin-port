@@ -1,0 +1,84 @@
+{
+ "title": "دریافت و پرداخت",
+ "totalSValue": "جمع کل",
+ "paymentsFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "customer": "مشتری",
+  "cashType": "بابت",
+  "payType": "نوع پرداخت",
+  "arz": "نوع ارز",
+  "search": "جستجو",
+  "print": "چاپ"
+ },
+ "paymentsGrid": {
+  "date": "تاریخ",
+  "refDocNo": "سند مرجع",
+  "docNo": "شماره سند",
+  "roomLabel": "شماره اتاق",
+  "cashType": "بابت",
+  "payType": "نوع پرداخت",
+  "sValue": "مبلغ",
+  "arzName": "نوع ارز",
+  "comment": "توضیحات",
+  "cashierName": "صندوقدار"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "code": "کد",
+  "customerName": "نام مشتری"
+ },
+ "findReferenceModal": {
+  "title": "لیست شماره سند",
+  "titleSelected": "لیست شماره ",
+  "search": "جستجو"
+ },
+ "findReferenceGrid": {
+  "value": "عنوان",
+  "row": "ردیف",
+  "refrenceNumSelected": "شماره ",
+  "refrenceNum": "شماره مرجع"
+ },
+ "receiptAndPaymentModal": {
+  "title": "دریافت و پرداخت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "receiptAndPaymentForm": {
+  "valueErr": "مبلغ را وارد نمایید",
+  "bankAccountErr": "حساب بانکی را وارد نمایید",
+  "paymentDateErr": "تاریخ پرداخت را وارد نمایید",
+  "systemNameErr": "نام برنامه را وارد نمایید",
+  "docErr": "نوع سند را وارد نمایید",
+  "forErr": "بابت را وارد نمایید",
+  "arzErr": "نوع ارز را وارد نمایید",
+  "referenceNumberErr": "شماره مرجع را وارد نمایید",
+  "paymentTypeErr": "نوع پرداخت را وارد نمایید",
+  "referenceTypeErr": "نوع رفرنس را وارد نمایید",
+  "roomNumErr": "شماره اتاق را وارد نمایید",
+  "bankAccountMessageErr": "حساب بانکی را انتخاب کنید",
+  "paymentNumberErr": "شماره رسید را وارد کنید",
+  "cashName": "نام صندوق",
+  "dateTime": "تاریخ و ساعت",
+  "serial": "سریال",
+  "subsystemName": "نام برنامه",
+  "currency": "نوع ارز",
+  "docType": "نوع ",
+  "for": "بابت",
+  "amount": "مبلغ",
+  "paymentType": "نوع پرداخت",
+  "paymentNumber": " شماره عطف",
+  "paymentDate": "تاریخ عطف",
+  "bankAccount": "حساب بانکی",
+  "customerName": "نام مشتری",
+  "referenceType": "نوع سند",
+  "referenceNumber": "شماره سند",
+  "search": "جستجو",
+  "roomNumber": "شماره اتاق",
+  "docDescription": "شرح سند",
+  "referenceNumberSelected": "شماره"
+ }
+}

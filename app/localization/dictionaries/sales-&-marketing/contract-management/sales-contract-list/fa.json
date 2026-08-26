@@ -1,0 +1,230 @@
+{
+ "title": "قرارداد ها",
+ "changeToCurrentMessage": "آیا از تغییر وضعیت قرارداد به جاری اطمینان دارید؟",
+ "changeToArchiveMessage": "آیا از تغییر وضعیت قرارداد به بایگانی اطمینان دارید؟",
+ "deleteContractMessage": "آیا از لغو قرارداد اطمینان دارید؟",
+ "contractListFilters": {
+  "search": "جستجو",
+  "current": "جاری",
+  "closed": "بسته شده",
+  "canceled": "لغو شده",
+  "all": "کل",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار"
+ },
+ "contractListGrid": {
+  "contractNo": "شماره",
+  "date": "تاریخ",
+  "customer": "مشتری",
+  "sumValue": "جمع مبلغ",
+  "sumPayment": "جمع پرداخت",
+  "remained": "مانده",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "status": "وضعیت",
+  "payment": "پرداخت",
+  "invoice": "صورتحساب",
+  "print": "چاپ",
+  "cancel": "لغو"
+ },
+ "contractModal": {
+  "title": "قرارداد",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "totalValue": "جمع کل",
+  "totalPayment": "جمع پراخت",
+  "remained": "مانده"
+ },
+ "contractForm": {
+  "contractNo": "شماره قرارداد",
+  "contractDate": "تاریخ قرارداد",
+  "customer": "مشتری",
+  "startDate": "تاریخ شروع",
+  "endDate": "تاریخ پایان",
+  "user": "کاربر ثبت کننده",
+  "contractingParty": "نام طرف قرارداد",
+  "mobileNo": "تلفن همراه",
+  "comment": "توضیحات"
+ },
+ "contractClauses": {
+  "title": "شرایط و بندهای قرارداد",
+  "clause": "بند",
+  "description": "شرح",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "contractDetails": {
+  "roomReserve": "رزرو اتاق",
+  "restaurantOrders": "سفارشات رستوران",
+  "banquet": "تالار و ضیافت",
+  "healthCenter": "ورزشی و تفریحی",
+  "otherRevenueCenters": "سایر مراکز درآمدی"
+ },
+ "newOrEditContractClause": {
+  "newTitle": "ایجاد بند قرارداد",
+  "editTitle": "اصلاح بند قرارداد",
+  "clauseNo": "بند شماره",
+  "clauseDescription": "شرح بند",
+  "clauseNoRangeError": "شماره بند باید عددی بین ۱ تا ۳۲۷۶۷ باشد",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "depositModal": {
+  "title": "دریافت و پرداخت قرارداد",
+  "totalValue": "جمع کل"
+ },
+ "depositFilters": {
+  "contractNo": "شماره قرارداد",
+  "customer": "مشتری",
+  "arzType": "نوع ارز"
+ },
+ "depositGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "description": "شرح",
+  "payType": "نوع پرداخت",
+  "sValue": "مبلغ",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "return": "برگشت",
+  "returnConfirmBoxMessage": "آیا از برگشت این رکورد اطمینان دارید؟"
+ },
+ "newDepositModal": {
+  "title": "دریافت و پرداخت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newDepositForm": {
+  "dateTime": "تاریخ و ساعت",
+  "serial": "سریال",
+  "currency": "نوع ارز",
+  "docType": "نوع سند",
+  "for": "بابت",
+  "amount": "مبلغ",
+  "paymentType": "نوع پرداخت",
+  "paymentNumber": "شماره رسید پرداخت",
+  "paymentDate": "تاریخ پرداخت",
+  "bankAccount": "حساب بانکی",
+  "customerName": "به حساب",
+  "pcPos": "کارتخوان",
+  "sentToPcPos": "ارسال به کارتخوان",
+  "comment": "توضیحات"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "customerCode": "کد مشتری",
+  "brand": "نام تجاری",
+  "customerType": "نوع مشتری",
+  "market": "بازار",
+  "commissionRate": "درصد کمیسیون",
+  "nameOrLegalName": "نام حقیقی یا حقوقی",
+  "fullName": "نام و نام خانوادگی"
+ },
+ "commentModal": {
+  "comment": "توضیحات",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "contractOrders": {
+  "title": "لیست سفارشات قرارداد",
+  "revenueCenter": "نام مرکز درآمد",
+  "totalValue": "جمع کل",
+  "deleteOrderMessage": "آیا از حذف این سفارش اطمینان دارید؟",
+  "selectRevenueCenterWarning": "لطفاً ابتدا نام مرکز درآمد را انتخاب کنید",
+  "grid": {
+   "orderNo": "شماره سفارش",
+   "date": "تاریخ",
+   "revenueCenter": "نام مرکز درآمد",
+   "createDate": "تاریخ ایجاد",
+   "price": "مبلغ",
+   "actions": "عملیات",
+   "show": "نمایش",
+   "edit": "اصلاح",
+   "cancel": "لغو"
+  },
+  "orderForm": {
+   "title": "ثبت سفارش قرارداد",
+   "revenueCenter": "نام مرکز درآمد",
+   "orderNo": "شماره سفارش",
+   "date": "تاریخ",
+   "mealType": "وعده غذائی",
+   "saleType": "نوع فروش",
+   "contractNo": "شماره قرارداد",
+   "customerName": "نام مشتری",
+   "save": "ذخیره",
+   "cancel": "بازگشت"
+  },
+  "orderItemsGrid": {
+   "code": "کد",
+   "title": "عنوان",
+   "qty": "تعداد",
+   "price": "قیمت",
+   "amount": "مبلغ",
+   "discount": "تخفیف",
+   "tax": "مالیات",
+   "service": "سرویس",
+   "total": "جمع",
+   "actions": "عملیات",
+   "show": "نمایش",
+   "edit": "اصلاح",
+   "delete": "حذف"
+  },
+  "addItemModal": {
+   "title": "افزودن به سفارش قرارداد",
+   "search": "جستجو",
+   "group": "گروه",
+   "code": "کد",
+   "itemTitle": "عنوان",
+   "price": "قیمت",
+   "qty": "تعداد",
+   "confirm": "تائید",
+   "cancel": "بازگشت",
+   "itemAddedSuccess": "کالا به سفارش اضافه شد"
+  },
+  "editItemModal": {
+   "title": "اصلاح سفارش قرارداد",
+   "unitPrice": "قیمت واحد",
+   "qty": "تعداد",
+   "amount": "مبلغ",
+   "discountRate": "درصد تخفیف",
+   "discountAmount": "مبلغ تخفیف",
+   "service": "سرویس",
+   "tax": "مالیات",
+   "confirm": "تائید",
+   "cancel": "بازگشت"
+  }
+ },
+ "roomReserve": {
+  "title": "لیست رزروهای قرارداد",
+  "grid": {
+   "reserveNo": "شماره رزرو",
+   "arrival": "تاریخ ورود",
+   "departure": "تاریخ خروج",
+   "nights": "مدت اقامت",
+   "createDate": "تاریخ ایجاد",
+   "amount": "مبلغ",
+   "actions": "عملیات",
+   "show": "نمایش",
+   "edit": "اصلاح",
+   "cancel": "لغو"
+  }
+ },
+ "hallAndBanquet": {
+  "title": "لیست تالار و ضیافت قرارداد",
+  "revenueCenter": "نام مرکز درآمد",
+  "selectRevenueCenterWarning": "لطفاً ابتدا نام مرکز درآمد را انتخاب کنید",
+  "grid": {
+   "number": "شماره",
+   "date": "تاریخ",
+   "revenueCenter": "نام مرکز درآمد",
+   "createDate": "تاریخ ایجاد",
+   "amount": "مبلغ",
+   "actions": "عملیات",
+   "details": "جزئیات"
+  }
+ }
+}

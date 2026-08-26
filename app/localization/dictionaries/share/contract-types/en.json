@@ -1,0 +1,117 @@
+{
+ "title": "مدل های قراردادی",
+ "editSnackbarMessage": "با موفقیت ویرایش شد",
+ "addSnackbarMessage": "با موفقیت اضافه شد",
+ "deleteSnackbarMessage": "قرارداد با موفقیت حذف شد",
+ "contractFilters": {
+  "search": "جستجو",
+  "current": "جاری",
+  "expired": "منقضی شده",
+  "deleted": "حذف شده",
+  "new": "جدید"
+ },
+ "newOrEditRecordModal": {
+  "editRecordModeTitle": "اصلاح تیپ قراردادی",
+  "newRecordModeTitle": "ایجاد تیپ قراردادی",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "contractModel": {
+  "id": "شناسه",
+  "title": "عنوان",
+  "createDateTime": "تاریخ ایجاد",
+  "edit": "اصلاح",
+  "detail": "جزئیات",
+  "delete": "حذف",
+  "confirmBoxMessage": "آیا از حذف این رکورد اطمینان دارید؟"
+ },
+ "salesChannel": {
+  "title": "کانال های فروش",
+  "grid": {
+   "id": "شناسه",
+   "salesChannelName": "نام کانال فروش",
+   "salesChannelType": "نوع",
+   "customer": "مشتری",
+   "market": "بازار",
+   "createDateTime": "تاریخ ایجاد",
+   "delete": "حذف",
+   "confirmBoxMessage": "آیا از حذف این رکورد اطمینان دارید؟",
+   "deleteSnackbarMessage": "کانال با موفقیت حذف شد",
+   "newSalesChannel": {
+    "modalTitle": "انتخاب و افزودن کانال فروش",
+    "saveErrorSnackbarMessage": "انتخاب حداقل یک کانال فروش الزامی است",
+    "saveSnackbarMessage": "با موفقیت ذخیره شد",
+    "grid": {
+     "id": "شناسه",
+     "name": "نام",
+     "customer": "مشتری",
+     "market": "بازار"
+    },
+    "cancel": "انصراف",
+    "confirm": "تایید"
+   }
+  },
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "contractDetail": {
+  "title": "جزئیات تیپ قراردادی",
+  "editSnackbarMessage": "با موفقیت ویرایش شد",
+  "addSnackbarMessage": "با موفقیت اضافه شد",
+  "contractFilters": {
+   "search": "جستجو",
+   "current": "جاری",
+   "expired": "منقضی شده",
+   "deleted": "حذف شده",
+   "new": "جدید"
+  },
+  "records": {
+   "fromDate": "از تاریخ",
+   "untilDate": "تا تاریخ",
+   "createDateTime": "تاریخ ایجاد",
+   "rateType": "نوع نرخ",
+   "edit": "اصلاح",
+   "delete": "حذف"
+  },
+  "newOrEditRecordModal": {
+   "editRecordModeTitle": "اصلاح جزئیات تیپ قراردادی",
+   "newRecordModeTitle": "ایجاد جزئیات تیپ قراردادی",
+   "dateMessage": "تاریخ را انتخاب کنید",
+   "rateTypeMessage": "نوع نرخ را وارد کنید",
+   "invalidDateMessage": "تاریخ خروج باید بعد از تاریخ ورود باشد",
+   "form": {
+    "deleted": "حذف شود",
+    "fromDate": "از تاریخ",
+    "untilDate": "تا تاریخ",
+    "rateType": "نوع نرخ",
+    "salesFeeIncludes": "کارمزد فروش شامل",
+    "salesFeeOptions": {
+     "extraBed": "تخت اضافه",
+     "earlyCheckin": "نیم شارژ ورود",
+     "lateCheckout": "نیم شارژ خروج",
+     "includeDiscount": "تخفیف از قیمت کسر شود"
+    }
+   },
+   "grid": {
+    "id": "شناسه",
+    "roomType": "نوع اتاق",
+    "feePercentage": "درصد کارمزد",
+    "newRoom": {
+     "title": "افزودن اتاق",
+     "roomType": "نوع اتاق",
+     "feePercentage": "درصد کارمزد",
+     "successMessage": "اتاق با موفقیت اضافه شد",
+     "roomTypeMessage": "نوع اتاق را انتخاب کنید",
+     "commissionRateMessage": "درصد کارمزد را وارد کنید",
+     "invalidCommissionRateMessage": "درصد کارمزد اشتباه است",
+     "cancel": "انصراف",
+     "confirm": "تایید"
+    }
+   },
+   "cancel": "انصراف",
+   "confirm": "تایید"
+  },
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

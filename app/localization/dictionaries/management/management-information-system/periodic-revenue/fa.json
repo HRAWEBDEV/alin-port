@@ -1,0 +1,16 @@
+{
+ "title": "درآمد دوره ای",
+ "totalValue": "جمع کل",
+ "revenueFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "withoutTax": "بدون مالیات",
+  "confirm": "تایید",
+  "print": "چاپ"
+ },
+ "revenueGrid": {
+  "title": "عنوان",
+  "sValue": "مبلغ",
+  "noItemFound": "آیتمی یافت نشد"
+ }
+}

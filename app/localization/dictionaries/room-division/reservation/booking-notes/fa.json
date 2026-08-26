@@ -1,0 +1,64 @@
+{
+ "title": "یادداشت های رزرو",
+ "toggleStateConfirmBoxMessage": "آیا از تغییر وضعیت یادداشت اطمینان دارید؟",
+ "deleteNoteConfirmBoxMessage": "آیا از حذف یادداشت اطمینان دارید؟",
+ "notesFilters": {
+  "reserveNo": "شماره رزرو",
+  "search": "جستجو",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "active": "فعال",
+  "disabled": "غیرفعال"
+ },
+ "notesGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "reserveNo": "شماره رزرو",
+  "comment": "متن یادداشت",
+  "showMode": "هنگام مشاهده",
+  "chargeMode": "هنگام شارژ",
+  "roomAssignMode": "تخصیص اتاق",
+  "editMode": "هنگام اصلاح",
+  "cancelMode": "هنگام لغو",
+  "registerMode": "کارت پذیرش",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "active": "فعال",
+  "disabled": "غیرفعال",
+  "show": "نمایش رزرو"
+ },
+ "findReserveModal": {
+  "title": "جستجو و انتخاب رزرو",
+  "search": "جستجو"
+ },
+ "findReserveGrid": {
+  "reserveNo": "شماره رزرو",
+  "reservatore": "رزرو کننده",
+  "customer": "مشتری",
+  "checkinDate": "تاریخ ورود",
+  "stayTime": "مدت اقامت"
+ },
+ "commentModal": {
+  "title": "یادداشت",
+  "comment": "متن یادداشت"
+ },
+ "newOrEditNoteModal": {
+  "newTitle": "ایجاد یادداشت",
+  "editTitle": "اصلاح یادداشت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditNoteForm": {
+  "reserveNo": "شماره رزرو",
+  "search": "جستجو",
+  "comment": "متن یادداشت",
+  "showComment": "نمایش یادداشت",
+  "showMode": "هنگام نمایش",
+  "chargeMode": "هنگام شارژ رزرو",
+  "roomAssignMode": "هنگام تخصیص اتاق",
+  "editMode": "هنگام اصلاح",
+  "cancelMode": "هنگام لغو رزرو",
+  "registerMode": "کارت پذیرش"
+ }
+}

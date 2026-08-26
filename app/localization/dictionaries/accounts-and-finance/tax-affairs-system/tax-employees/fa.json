@@ -1,0 +1,28 @@
+{
+ "title": "کارکنان",
+ "employeeFilters": {
+  "fullName": "نام و نام خانوادگی",
+  "search": "جستجو",
+  "type": "نوع",
+  "jobTitle": "عنوان شغلی",
+  "active": "فعال",
+  "disable": "غیر فعال"
+ },
+ "findPersonModal": {
+  "title": "لیست اشخاص",
+  "search": "جستجو",
+  "personType": "نوع"
+ },
+ "findPersonGrid": {
+  "row": "ردیف",
+  "fullName": "نام و نام خانوادگی"
+ },
+ "employeeGrid": {
+  "employeeNumber": "شماره کارمندی",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "fatherName": "نام پدر",
+  "jobTitle": "عنوان شغل",
+  "nationalCode": "کد ملی"
+ }
+}

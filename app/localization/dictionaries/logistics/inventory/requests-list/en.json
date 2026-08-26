@@ -1,0 +1,81 @@
+{
+ "title": "لیست درخواست ها",
+ "requestsListGrid": {
+  "id": "شناسه",
+  "time": "ساعت",
+  "date": "تاریخ",
+  "receipts": "رسیدها",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "cancellation": "ابطال",
+  "show": "نمایش",
+  "costCenter": "مرکز هزینه",
+  "confirmedValue": "مقدار تایید شده",
+  "unit": "واحد",
+  "amount": "مقدار",
+  "productName": "نام کالا",
+  "productCode": "کدکالا",
+  "cancellationConfirmMsg": "آیا از ابطال این آیتم اطمینان دارید؟",
+  "cancellationMsg": "با موفقیت باطل شد"
+ },
+
+ "filtersBox": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "productCode": "کدکالا",
+  "applicant": "درخواست کننده",
+  "accepted": "تایید شده",
+  "rejected": "تایید نشده",
+  "all": "همه",
+  "delivered": "تحویل شده",
+  "notDelivered": "تحویل نشده",
+  "voided": "باطل شده",
+  "remittanceRegistration": "ثبت حواله",
+  "print": "پرینت"
+ },
+ "findProductCode": {
+  "row": "شناسه",
+  "title": "جستجوی کد کالا",
+  "itemId": "شناسه کالا",
+  "name": "نام کالا",
+  "code": "کد کالا",
+  "accept": "تایید",
+  "cancel": "انصراف"
+ },
+ "findApplicant": {
+  "row": "شناسه",
+  "title": "جستجوی درخواست کننده",
+  "name": "درخواست کننده",
+  "accept": "تایید",
+  "cancel": "انصراف"
+ },
+ "findVerifier": {
+  "row": "شناسه",
+  "title": "جستجوی تایید کننده",
+  "name": "تایید کننده",
+  "accept": "تایید",
+  "cancel": "انصراف"
+ },
+ "showOrEditModal": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "amountErrMsg": "مقدار را وارد نمایید",
+  "costCenter": "مرکز هزینه",
+  "productCode": "کدکالا",
+  "productName": "نام کالا",
+  "amount": "مقدار",
+  "applicant": "درخواست کننده",
+  "comment": "توضیحات",
+  "verifier": "تاییدکننده",
+  "accept": "تایید",
+  "cancel": "انصراف",
+  "editSuccessMsg": "با موفقیت ویرایش شد",
+  "applicantErrMsg": "درخواست کننده را وارد نمایید",
+  "costCenteErrMsg": "مرکز هزینه را وارد نمایید",
+  "productCodeErrMsg": "کد کالا را وارد نمایید",
+  "show": "نمایش",
+  "edit": "اصلاح",
+  "requestEditSuccessMessage": "با موفقیت ویرایش شد",
+  "requestAddSuccessMessage": "با موفقیت اضافه شد"
+ }
+}

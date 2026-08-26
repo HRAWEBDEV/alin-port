@@ -1,0 +1,67 @@
+{
+ "title": "چک لیست خروج مهمان",
+ "removeCheckoutCheckListConfirmMessage": "آیا از حذف این چک لیست اطمینان دارید؟",
+ "checkoutListFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "room": "اتاق",
+  "maid": "خانه دار"
+ },
+ "checkoutListGrid": {
+  "row": "ردیف",
+  "date": "تاریخ",
+  "registerNo": "شماره پذیرش",
+  "room": "اتاق",
+  "maid": "خانه دار",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "preview": "نمایش",
+  "edit": "اصلاح",
+  "remove": "حذف"
+ },
+ "newCheckoutListModal": {
+  "addTitle": "افزودن چک لیست خروج مهمان",
+  "editTitle": "ویرایش چک لیست خروج مهمان",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newCheckoutListForm": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "roomLabel": "شماره اتاق",
+  "registerNo": "شماره پذیرش",
+  "maid": "خانه دار",
+  "comment": "توضیحات"
+ },
+ "newCheckoutListFormValidation": {
+  "requiredRoomLabel": "شماره اتاق را وارد کنید",
+  "requiredMaid": "خانه دار را انتخاب کنید"
+ },
+ "checkoutListDataModal": {
+  "title": "چک لیست خروج مهمان",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "checkoutListDataFilters": {
+  "registerNo": "شماره پذیرش",
+  "maid": "خانه دار",
+  "room": "اتاق"
+ },
+ "checkoutListDataGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "comment": "توضیحات",
+  "confirm": "تایید"
+ },
+ "checkoutListDataCommentModal": {
+  "title": "چک لیست خروج مهمان",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "checkoutListDataCommentForm": {
+  "comment": "توضیحات"
+ },
+ "checkoutListDataCommentFormValidation": {
+  "requiredComment": "توضیحات را وارد کنید"
+ }
+}

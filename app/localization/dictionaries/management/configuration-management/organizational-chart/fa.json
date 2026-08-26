@@ -1,0 +1,69 @@
+{
+ "title": "چارت سازمانی",
+ "removeRoleConfirmMessage": "آیا از حذف این ردیف اطمینان دارید؟",
+ "organizationChartActions": {
+  "actions": "عملیات",
+  "new": "جدید",
+  "saveChanges": "ذخیره",
+  "search": "جستجو",
+  "reload": "بروزرسانی",
+  "collapseAll": "بستن همه"
+ },
+ "organizationChartGrid": {
+  "title": "عنوان پست سازمانی",
+  "employee": "شاغل",
+  "level": "سطح سازمانی",
+  "team": "تیم",
+  "subLevel": "زیرسطح",
+  "edit": "اصلاح",
+  "remove": "حذف"
+ },
+ "newRoleModal": {
+  "updateEmployee": "ویرایش شاغل",
+  "newTitle": "ایجاد چارت سازمانی",
+  "editTitle": "ویرایش چارت سازمانی",
+  "subChartTitle": "زیرمجموعه چارت سازمانی",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newRoleForm": {
+  "parentLevelName": "سطح والد",
+  "job": "نقش سازمانی",
+  "jobName": "عنوان پست سازمانی",
+  "level": "سطح سازمانی",
+  "department": "بخش سازمانی",
+  "employeeFullName": "نام و نام خانوادگی"
+ },
+ "newRoleFormValidation": {
+  "requiredJob": "نقش را انتخاب کنید",
+  "requiredJobName": "عنوان را وارد کنید",
+  "requiredLevel": "سطح را انتخاب کنید",
+  "requiredDepartment": "بخش را انتخاب کنید"
+ },
+ "findEmployeeModal": {
+  "title": "اشخاص",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findEmployeeGrid": {
+  "search": "جستجو",
+  "row": "ردیف",
+  "personName": "نام و نام خانوادگی"
+ },
+ "teamModal": {
+  "title": "تیم اجرایی پست سازمانی"
+ },
+ "teamGrid": {
+  "title": "عنوان",
+  "jobTitle": "نقش سازمانی",
+  "jobLevel": "سطح سازمانی",
+  "fullName": "نام و نام خانوادگی",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "remove": "حذف"
+ },
+ "newTeamModal": {
+  "newTitle": "ایجاد تیم اجرایی",
+  "updateTitle": "ویرایش تیم اجرایی"
+ }
+}

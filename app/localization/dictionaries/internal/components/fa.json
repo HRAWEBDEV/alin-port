@@ -1,0 +1,179 @@
+{
+ "roomingConfirmMessage": "آیا از رومینگ اطمینان دارید؟",
+ "fiscalYearIsExpired": "سال مالی به اتمام رسیده است",
+ "fiscalYearExpired": "سال مالی به اتمام رسیده است، امکان ثبت سند وجود ندارد",
+ "goHome": "بازگشت به صفحه اصلی",
+ "accessDenied": "دسترسی غیرمجاز",
+ "quickAccess": {
+  "previewTablesRack": "رک میزها",
+  "previewRoomsRack": "رک اتاق‌ها",
+  "previewRoomsStats": "آمار اتاق ها",
+  "previewAlarmList": "نمایش لیست آلارم",
+  "previewArrivalReserves": "رزروهای ورودی",
+  "previewReserveList": "لیست رزروها",
+  "previewReserveCharge": "شارژ رزرو",
+  "previewCustomers": "مشتریان",
+  "previewInvoices": "صورتحساب‌ها",
+  "previewAccountBalance": "مانده حساب",
+  "previewCashTurnover": "گردش صندوق",
+  "previewArrivalAndDeparture": "مهمانان ورودی و خروجی",
+  "previewCheckinAndCheckout": "اتاق‌های ورودی و خروجی",
+  "previewResidentGuests": "مهمانان مقیم",
+  "previewOutOfOrderRooms": "اتاق های خارج از سرویس",
+  "previewSales": "فروش عادی",
+  "previewFastSales": "فروش سریع",
+  "previewSendToKitchen": "ارسال به آشپزخانه",
+  "previewOpenOrder": "سفارشات باز",
+  "previewDailyLimit": "محدودیت فروش روزانه",
+  "previewCustomerAccount": "مانده حساب مشتریان",
+  "previewDeliveryList": "لیست ارسال",
+  "previewDeliveries": "صف نوبت پیک‌ها",
+  "previewClosedOrders": "سفارشات بسته شده",
+  "previewSalesMenus": "منوهای فروش",
+  "previewContractMenus": "منوهای قراردادی",
+  "previewSubscribers": "مشترکین",
+  "previewAccountingDocument": "سند",
+  "previewDocumentsList": "لیست اسناد",
+  "previewSearchDocuments": "جستجو در اسناد",
+  "previewDocumentsError": "خطاهای اسناد",
+  "previewMechanizedDocs": "اسناد سیستمی",
+  "previewAccountTurnover": "گردش حساب",
+  "previewAccountBrowsing": "مرور حساب",
+  "previewFloatingTurnover": "گردش حساب شناور",
+  "previewFourColumns": "تراز چهار ستونی",
+  "previewEightColumns": "تراز هشت ستونی",
+  "previewLeaderLedger": "دفتر کل",
+  "perviewJournalBooks": "دفتر روزنامه",
+  "previewFloatingAccounts": "حساب‌های شناور",
+  "previewMechanizedDocsSetting": "تنظیمات اسناد سیستمی",
+  "previewSaleTicket": "فروش بلیط",
+  "previewMembers": "اعضا",
+  "previewMembershipPlans": "طرح‌های عضویت",
+  "previewTimeAndPrice": "زمان‌بندی و قیمت",
+  "previewSalesMenu": "منوی فروش",
+  "previewInventoryList": "لیست موجودی",
+  "previewGoodsCirculation": "گردش کالا",
+  "previewContracts": "قراردادهای جاری",
+  "previewArchivedContracts": "بایگانی قراردادها",
+  "previewClasses": "کلاس‌ها",
+  "previewTrainers": "مربیان",
+  "previewTrainees": "کارآموزان",
+  "previewLockerRack": "رک کمدها"
+ },
+ "uncaughtErrors": {
+  "message": "خطایی رخ داده است.",
+  "tryAgain": "تلاش مجدد"
+ },
+ "roomingSuccessMessage": "رومینگ با موفقیت انجام شد",
+ "confirmBox": {
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "title": "تاییدیه"
+ },
+ "MultiLanguageTextField": {
+  "persian": "فارسی",
+  "english": "انگلیسی",
+  "turkish": "ترکی",
+  "arabic": "عربی",
+  "multiLang": "چند زبانه",
+  "singleLang": "تک زبانه"
+ },
+ "FileTextField": {
+  "preview": "نمایش",
+  "chooseFile": "انتخاب فایل",
+  "sizeLimitError": "حجم فایل کمتر از "
+ },
+ "ProfileImagePicker": {
+  "preview": "نمایش",
+  "chooseFile": "انتخاب فایل",
+  "sizeLimitError": "حجم فایل کمتر از "
+ },
+ "ImageCarousel": {
+  "next": "بعدی",
+  "prev": "قبلی",
+  "title": "نمایش"
+ },
+ "NoItemFound": {
+  "message": "اطلاعاتی یافت نشد"
+ },
+ "BreadCrumb": {
+  "return": "بازگشت",
+  "reload": "بروزرسانی مجدد"
+ },
+ "GridCustomToolbar": {
+  "new": "جدید",
+  "reload": "بروزرسانی مجدد",
+  "delete": "حذف",
+  "search": "جستجو",
+  "copy": "کپی",
+  "moreActions": "عملیات بیشتر"
+ },
+ "PanelNavigation": {
+  "search": "جستجو",
+  "openNav": "باز کردن منو",
+  "closeNav": "بستن منو",
+  "nothingFound": "موردی یافت نشد"
+ },
+ "PanelHeaderTools": {
+  "actions": "عملیات‌ها",
+  "home": "خانه",
+  "changeLanguage": "تغییر زبان",
+  "requests": "درخواست ها",
+  "quickAccess": "دسترسی سریع",
+  "changeTheme": "تغییر رنگ بندی",
+  "noItemFound": "موردی یافت نشد",
+  "phonebook": "دفترچه تلفن",
+  "search": "جستجو",
+  "rooming": "رومینگ",
+  "notifications": "اعلانات"
+ },
+ "notifications": {
+  "title": "اعلانات",
+  "noItemFound": "آیتمی یافت نشد",
+  "youHaveNewNotification": "شما یک اعلان جدید دارید",
+  "noticeBoard": {
+   "noProgramsSelected": "برنامه‌ای انتخاب نشده است",
+   "removeNoticeConfirmMessage": "آیا از حذف اعلان اطمینان دارید؟",
+   "loadMore": "موارد بیشتر",
+   "filters": {
+    "programName": "نام برنامه",
+    "userName": "نام کاربر",
+    "new": "ثبت اعلان"
+   },
+   "form": {
+    "addTitle": "ایجاد اعلان",
+    "editTitle": "ویرایش اعلان",
+    "description": "توضیحات",
+    "programs": "برنامه‌ها",
+    "remove": "حذف",
+    "edit": "ویرایش",
+    "confirm": "تایید",
+    "title": "عنوان",
+    "cancel": "انصراف"
+   }
+  }
+ },
+ "PanelHeaderProfile": {
+  "darkMode": "حالت تاریک",
+  "setting": "تنظیمات",
+  "logOut": "خروج"
+ },
+ "warehouseInfo": {
+  "title": "اطلاعات بیشتر",
+  "activeFiscalYear": "سال مالی جاری: ",
+  "activeWarehouse": "انبار جاری: "
+ },
+ "accInfo": {
+  "activeFiscalYear": "سال مالی جاری: "
+ },
+ "paging": {
+  "page": "صفحه"
+ },
+ "userRegionCheck": {
+  "title": "تنظیم تاریخ و ساعت",
+  "toDisplayInformationIn": "برای نمایش اطلاعات به وقت",
+  "setYourSystemDateAndTime": "تاریخ و ساعت دستگاه خود را تنظیم کنید",
+  "activeRegion": "تاریخ و ساعت فعلی",
+  "okay": "باشه"
+ }
+}

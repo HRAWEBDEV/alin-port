@@ -1,0 +1,131 @@
+{
+ "title": "تیپ های قراردادی",
+ "editSnackbarMessage": "با موفقیت ویرایش شد",
+ "addSnackbarMessage": "با موفقیت اضافه شد",
+ "deleteSnackbarMessage": "قرارداد با موفقیت حذف شد",
+ "confirmBoxMessage": "آیا از حذف این رکورد اطمینان دارید؟",
+ "contractFilters": {
+  "search": "جستجو",
+  "current": "جاری",
+  "expired": "منقضی شده",
+  "deleted": "حذف شده"
+ },
+ "contractModel": {
+  "row": "ردیف",
+  "title": "عنوان تیپ قراردادی",
+  "createDateTime": "تاریخ ایجاد",
+  "edit": "اصلاح",
+  "datesRange": "تقویم فروش",
+  "salesChannels": "کانال های فروش",
+  "customers": "مشتریان",
+  "delete": "حذف",
+  "actions": "عملیات"
+ },
+ "salesChannel": {
+  "title": "کانال های فروش"
+ },
+ "salesChannelGrid": {
+  "row": "ردیف",
+  "salesChannelName": "نام کانال فروش",
+  "salesChannelType": "نوع",
+  "customer": "مشتری",
+  "market": "بازار",
+  "createDateTime": "تاریخ ایجاد",
+  "delete": "حذف"
+ },
+ "newSalesChannel": {
+  "modalTitle": "انتخاب و افزودن کانال فروش",
+  "saveErrorSnackbarMessage": "انتخاب حداقل یک کانال فروش الزامی است",
+  "customer": "مشتری",
+  "market": "بازار",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newSalesChannelGrid": {
+  "customerCode": "کد مشتری",
+  "name": "نام"
+ },
+ "newOrEditRecordModal": {
+  "editRecordModeTitle": "اصلاح تیپ قراردادی",
+  "newRecordModeTitle": "ایجاد تیپ قراردادی",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "contractDetail": {
+  "title": "تقویم فروش"
+ },
+ "contractDetailFilters": {
+  "current": "جاری",
+  "expired": "منقضی شده",
+  "deleted": "حذف شده"
+ },
+ "contractDetailGrid": {
+  "row": "ردیف",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "createDateTime": "تاریخ ایجاد",
+  "boardType": "نوع برد",
+  "rates": "نرخ ها"
+ },
+ "newOrEditContractDetailModal": {
+  "recordModeTitle": "نرخ های قرارداد",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditContractDetailForm": {
+  "deleted": "حذف شود",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "boardType": "نوع برد",
+  "salesFeeIncludes": "کمیسیون فروش شامل",
+  "salesFeeOptions": {
+   "extraBed": "تخت اضافه",
+   "earlyCheckin": "نیم شارژ ورود",
+   "lateCheckout": "نیم شارژ خروج",
+   "includeDiscount": "تخفیف از قیمت کسر شود"
+  }
+ },
+ "newOrEditContractDetailGrid": {
+  "row": "ردیف",
+  "roomType": "نوع اتاق",
+  "feePercentage": "درصد کمیسیون",
+  "discountPercentage": "درصد تخفیف",
+  "roomRate": "نرخ اتاق",
+  "exBedRate": "نرخ تخت اضافه",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "weekDaysRate": "نرخ روزهای هفته",
+  "roomBoardRate": "اتاق ( نرخ برد )",
+  "exBedBoardRate": "تخت اضافه ( نرخ برد )"
+ },
+ "newOrEditContractDetailNewRoom": {
+  "groupChangeDiscountAndCommission": "تغییر گروهی تخفیف و کمیسیون",
+  "title": "اصلاح اتاق",
+  "roomType": "نوع اتاق",
+  "roomRate": "نرخ اتاق",
+  "exBedRate": "نرخ تخت اضافه",
+  "feePercentage": "کمیسیون",
+  "discount": "تخفیف",
+  "weekDaysRate": "نرخ روزهای هفته",
+  "rateType": "نوع قیمت",
+  "board": "برد",
+  "min": "حداقل",
+  "max": "حداکثر",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "customersModal": {
+  "title": "لیست مشتریان",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "customersGrid": {
+  "customerCode": "کد مشتری",
+  "brand": "نام تجاری",
+  "customerType": "نوع مشتری",
+  "market": "بازار",
+  "commissionRate": "درصد کمیسیون",
+  "nameOrLegalName": "نام حقیقی یا حقوقی",
+  "select": "انتخاب"
+ }
+}

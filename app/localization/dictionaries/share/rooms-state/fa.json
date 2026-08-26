@@ -1,0 +1,48 @@
+{
+ "title": "وضعیت اتاق",
+ "roomsStateTable": {
+  "roomNumber": "اتاق",
+  "floor": "طبقه",
+  "roomType": "نوع اتاق",
+  "occupied": "اشغال",
+  "service": "سرویس",
+  "state": "وضعیت",
+  "entryDate": "تاریخ ورود",
+  "dateofDeparture": "تاریخ خروج",
+  "todayCheckin": "چک این امروز",
+  "todayCheckout": "چک اوت امروز",
+  "noShow": "نوشو",
+  "earlyCheckin": "نیم شارژ ورود",
+  "lateCheckin": "نیم شارژ خروج",
+  "guestNum": "تعداد",
+  "extraBed": "تخت اضافه",
+  "customerName": "نام مشتری",
+  "receptionNum": "شماره پذیرش",
+  "change": "تغییر"
+ },
+ "roomsStateFilter": {
+  "date": "تاریخ",
+  "floor": "طبقه",
+  "roomType": "نوع اتاق",
+  "roomOccupied": "اشغال",
+  "service": "سرویس",
+  "state": "وضعیت",
+  "vision": "چشم انداز",
+  "room": "اتاق",
+  "title": "فیلتر های وضعیت اتاق ها",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها"
+ },
+ "roomsStateModal": {
+  "roomStatusChangeForm": "فرم تغییر وضعیت اتاق ها",
+  "roomState": "وضعیت اتاق",
+  "entryDate": "تاریخ ورود",
+  "dateOfDeparture": "تاریخ خروج",
+  "guestName": "نام مهمان",
+  "lastName": "نام خانوادگی",
+  "customer": "مشتری",
+  "service": "سرویس",
+  "state": "وضعیت",
+  "save": "ذخیره"
+ }
+}

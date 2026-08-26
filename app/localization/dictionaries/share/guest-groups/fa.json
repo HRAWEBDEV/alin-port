@@ -1,0 +1,31 @@
+{
+ "relatedGuestTypesTitle": "انواع مهمان همراه",
+ "guestGroupsTitle": "انواع مهمان",
+ "deleteRelatedGuestSnackbarMessage": "نوع مهمان همراه با موفقیت حذف شد",
+ "deleteGuestGroupSnackbarMessage": "نوع مهمان با موفقیت حذف شد",
+ "deleteRelatedGuestConfirmBoxMessage": "آیا از حذف نوع مهمان همراه اطمینان دارید؟",
+ "deleteGuestGroupConfirmBoxMessage": "آیا از حذف نوع مهمان اطمینان دارید؟",
+ "grid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "modal": {
+  "editRelatedGuestSnackbarMessage": "نوع مهمان همراه با موفقیت اصلاح شد",
+  "editGuestGroupSnackbarMessage": "نوع مهمان با موفقیت اصلاح شد",
+  "newRelatedGuestSnackbarMessage": "نوع مهمان همراه با موفقیت اضافه شد",
+  "newGuestGroupSnackbarMessage": "نوع مهمان با موفقیت اضافه شد",
+  "editRelatedGuestTitle": "اصلاح نوع مهمان همراه",
+  "editGuestGroupTitle": "اصلاح نوع مهمان",
+  "newRelatedGuestTitle": "ایجاد نوع مهمان همراه",
+  "newGuestGroupTitle": "ایجاد نوع مهمان",
+  "name": "عنوان",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "schema": {
+  "nameValidation": "عنوان را وارد کنید"
+ }
+}

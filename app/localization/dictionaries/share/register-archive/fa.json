@@ -1,0 +1,59 @@
+{
+ "title": "سوابق کارت پذیرش",
+ "registerArchiveFilters": {
+  "folio": "فولیو",
+  "room": "اتاق",
+  "customer": "مشتری",
+  "search": "جستجو",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "canceled": "ابطال شده",
+  "current": "جاری",
+  "noShow": "فقط نوشو",
+  "noRoom": "فقط NoRoom"
+ },
+ "registerArchiveGrid": {
+  "folio": "شماره پذیرش",
+  "room": "اتاق",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "customer": "مشتری",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "checkoutTime": "ساعت خروج",
+  "stayingTime": "مدت اقامت",
+  "reserveNo": "شماره رزرو",
+  "reserveDate": "تاریخ رزرو",
+  "show": "نمایش"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "code": "کد",
+  "customerName": "نام مشتری"
+ },
+ "findFolioModal": {
+  "title": "لیست فولیو",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findFolioGrid": {
+  "row": "ردیف",
+  "folioNo": "شماره پذیرش",
+  "folioName": "نام"
+ },
+ "findRoomModal": {
+  "title": "اتاق ها",
+  "search": "جستجو"
+ },
+ "findRoomGrid": {
+  "row": "ردیف",
+  "roomLabel": "شماره اتاق",
+  "roomTypeName": "نوع اتاق"
+ }
+}

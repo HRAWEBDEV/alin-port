@@ -1,0 +1,19 @@
+{
+ "title": "رشته های آموزشی",
+ "deleteCourseConfirmBoxMessage": "آیا از حذف رشته آموزشی اطمینان دارید؟",
+ "search": "جستجو",
+ "courseFieldsGrid": {
+  "code": "کد",
+  "name": "عنوان",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "newOrEditModal": {
+  "title": "دوره آموزشی",
+  "courseCode": "کد دوره",
+  "courseTitle": "عنوان دوره",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

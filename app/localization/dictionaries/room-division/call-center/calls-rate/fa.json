@@ -1,0 +1,35 @@
+{
+ "title": "نرخ مکالمات تلفن",
+ "internationalConversations": "نرخ مکالمات بین المللی",
+ "longDistanceConversations": "نرخ مکالمات بین شهری",
+ "saveRateSuccessMessage": "مکالمه با موفقیت اضافه شد",
+ "updateRateSuccessMessage": "مکالمه با موفقیت ویرایش شد",
+ "deleteRateSuccessMessage": "مکالمه با موفقیت حذف شد",
+ "deleteRateConfirmMessage": "آیا از حذف این مکالمه اطمینان داید؟",
+ "conversationsGrid": {
+  "code": "کد",
+  "title": "عنوان",
+  "eachMinutePrice": "نرخ هر دقیقه",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "remove": "حذف"
+ },
+ "newConversationModal": {
+  "addTitle": "ایجاد مکالمه",
+  "editTitle": "ویرایش مکالمه",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newConversationForm": {
+  "code": "پیش شماره",
+  "name": "نام",
+  "minuteRate": "نرخ دقیقه هر مکالمه"
+ },
+ "newConverstaionFormValidation": {
+  "requiredCode": "کد را وارد کنید",
+  "invalidCode": "کد اشتباه است",
+  "requiredName": "نام را وارد کنید",
+  "requiredMinuteRate": "نرخ را وارد کنید",
+  "invalidMinuteRate": "نرخ اشتباه است"
+ }
+}

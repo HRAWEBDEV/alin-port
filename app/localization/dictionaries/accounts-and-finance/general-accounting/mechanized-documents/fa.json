@@ -1,0 +1,114 @@
+{
+ "title": "اسناد سیستمی",
+ "noItemsSelected": "آیتمی انتخاب نشده است",
+ "deleteSysDocConfirmMessage": "آیا از حذف این آیتم اطمینان دارید؟",
+ "mechanizedDocsFilters": {
+  "date": "تاریخ",
+  "tomorrow": "روز بعد",
+  "yesterday": "روز قبل",
+  "docType": "نوع سند",
+  "programName": "نام زیرسیستم",
+  "ownerName": "نام سازمان",
+  "all": "همه",
+  "registered": "ثبت شده",
+  "notRegistered": "ثبت نشده",
+  "reloadSendDocs": "به روزآوری اسناد ارسالی",
+  "confirmDoc": "ثبت سند",
+  "confirmMultiDocs": "سند تجمیعی",
+  "actions": "عملیات",
+  "returnDocs": "برگشت اسناد"
+ },
+ "mechanizedDocsGrid": {
+  "date": "تاریخ",
+  "docType": "نوع سند",
+  "programName": "نام زیرسیستم",
+  "docNo": "شماره سند",
+  "fiscalYear": "سال مالی",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "doc": "ثبت سند",
+  "showDoc": "نمایش سند",
+  "deleteDoc": "حذف سند"
+ },
+ "reloadSendDocsModal": {
+  "title": "دریافت سند سیستمی مراکز",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "reloadSendDocsForm": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "programName": "نام برنامه",
+  "docType": "نوع سند",
+  "ownerName": "نام سازمان"
+ },
+ "reloadSendDocsValidation": {
+  "dateErrorMessage": "تاریخ را انتخاب کنید",
+  "docTypeErrorMessage": "نوع سند را انتخاب کنید",
+  "invalidDate": "تاریخ صحیح نمی باشد"
+ },
+ "docArticlesModal": {
+  "title": "آرتیکل های سند ارسالی"
+ },
+ "docArticlesFilters": {
+  "date": "تاریخ",
+  "docType": "نوع سند",
+  "confirmDoc": "ثبت سند",
+  "veryDetailed": "خیلی مشروح",
+  "detailed": "مشروح",
+  "summary": "خلاصه"
+ },
+ "docArticlesGrid": {
+  "generalCode": "کدحساب",
+  "accCodeName": "نام حساب",
+  "fOne": "شناور 1",
+  "fTwo": "شناور 2",
+  "accPersonID1Name": "نام شناور 1",
+  "accPersonID2Name": "نام شناور 2",
+  "articleDescription": "شرح آرتیکل",
+  "refNo": "شماره عطف",
+  "refDate": "تاریخ عطف",
+  "centerCode": "مرکز",
+  "centerName": "نام مرکز",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار"
+ },
+ "docArticlesDetails": {
+  "besValue": "جمع بستانکار",
+  "bedValue": "جمع بدهکار"
+ },
+ "confirmDocsModal": {
+  "notRegisteredDocsTitle": "لیست اسناد ثبت نشده",
+  "title": "لیست اسناد",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "returnDocsModal": {
+  "title": "برگشت اسناد سیستمی",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "checkSysDocCodesModal": {
+  "title": "حساب‌های بدون سرفصل حساب",
+  "cancel": "انصراف",
+  "accCode": "کد حساب",
+  "accCodeName": "نام حساب",
+  "customerTitle/revenueItem": "عنوان مشتری / آیتم درآمدی",
+  "confirm": "تایید",
+  "noItemFound": "آیتمی یافت نشد",
+  "requiredAccCode": "کد حساب را انتخاب کنید"
+ },
+ "codesModal": {
+  "title": "کد",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "codesGrid": {
+  "code": "کدحساب",
+  "search": "جستجو",
+  "accountTitle": "عنوان حساب",
+  "totalAccount": "حساب کل",
+  "moeinAccount": "حساب معین",
+  "tafsiliAccount": "حساب تفصیلی"
+ }
+}

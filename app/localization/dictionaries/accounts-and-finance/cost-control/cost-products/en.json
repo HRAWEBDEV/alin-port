@@ -1,0 +1,137 @@
+{
+ "title": "Products & Services",
+ "deleteItemMenuConfirmMessage": "Are you sure you want to delete this item?",
+ "deleteItemRecipeMessage": "Are you sure you want to delete this record?",
+ "itemGrid": {
+  "row": "Row",
+  "productCode": "Product code",
+  "name": "Product name",
+  "createDate": "Created at",
+  "modules": "Connections",
+  "recipe": "Recipe",
+  "actions": "Actions",
+  "edit": "Edit",
+  "delete": "Delete"
+ },
+ "costItemsFilter": {
+  "title": "Filters",
+  "filters": "Filters",
+  "removeFilters": "Clear filters",
+  "search": "Search",
+  "system": "System",
+  "program": "Program",
+  "active": "Active",
+  "deactivate": "Deleted"
+ },
+ "newItemModal": {
+  "addTitle": "New product",
+  "editTitle": "Edit product",
+  "cancel": "Cancel",
+  "confirm": "Confirm"
+ },
+ "newItemForm": {
+  "name": "Name",
+  "linkedItem": "Item",
+  "unit": "Unit",
+  "scale": "Scale",
+  "itemType": "Item type",
+  "revenueType": "Revenue type",
+  "system": "System",
+  "createDate": "Created at",
+  "creator": "Created by"
+ },
+ "findPubItemModal": {
+  "title": "Items list",
+  "search": "Search"
+ },
+ "findPubItemGrid": {
+  "row": "Row",
+  "code": "Code",
+  "name": "Title"
+ },
+ "recipeCatalogModal": {
+  "title": "Add recipe from catalog",
+  "search": "Search",
+  "system": "System",
+  "row": "Row",
+  "itemName": "Title",
+  "recipeItemName": "Equivalent warehouse item",
+  "amount": "Amount",
+  "scale": "Unit",
+  "cancel": "Cancel",
+  "add": "Add"
+ },
+ "newItemFormValidation": {
+  "systemError": "Select a system",
+  "titleError": "Enter a name",
+  "scaleError": "Select a scale",
+  "itemTypeError": "Select an item type",
+  "revenueTypeError": "Select a revenue type"
+ },
+ "programGrids": {
+  "row": "Row",
+  "itemCode": "Sales item code",
+  "itemName": "Sales item title",
+  "programName": "Program",
+  "createDate": "Created at",
+  "createUser": "User",
+  "actions": "Actions",
+  "delete": "Delete"
+ },
+ "programFilters": {
+  "name": "Product title",
+  "program": "Program"
+ },
+ "programModal": {
+  "title": "Sales items connected to the product"
+ },
+ "recipeModal": {
+  "title": "Product recipe"
+ },
+ "recipeFilters": {
+  "itemName": "Product name",
+  "date": "Date"
+ },
+ "recipeGrid": {
+  "itemCode": "Item code",
+  "itemName": "Item name",
+  "amount": "Amount",
+  "scale": "Scale",
+  "comment": "Comments",
+  "actions": "Actions",
+  "edit": "Edit",
+  "delete": "Delete"
+ },
+ "newOrEditRecipe": {
+  "title": "Add to product recipe",
+  "cancel": "Cancel",
+  "confirm": "Confirm"
+ },
+ "newOrEditRecipeForm": {
+  "item": "Item",
+  "search": "Search",
+  "amount": "Amount",
+  "scale": "Scale",
+  "comment": "Comments",
+  "createDate": "Created at",
+  "creator": "Created by"
+ },
+ "findItemModal": {
+  "title": "Items list",
+  "search": "Search"
+ },
+ "findItemGrid": {
+  "row": "Row",
+  "code": "Item code",
+  "name": "Item name"
+ },
+ "connectItemModal": {
+  "modalTitle": "Select sales item to connect",
+  "search": "Search",
+  "program": "Program",
+  "code": "Code",
+  "title": "Title",
+  "cancel": "Cancel",
+  "confirm": "Confirm"
+ }
+}

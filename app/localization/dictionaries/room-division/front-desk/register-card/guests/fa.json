@@ -1,0 +1,180 @@
+{
+ "guestInfoModal": {
+  "title": "اطلاعات مهمانان اتاق",
+  "room": "اتاق"
+ },
+ "guestInfoGrid": {
+  "deleteSnackbarMessage": "با موفقیت حذف شد",
+  "removeConfirmBoxMessage": "آیا از حذف مهمان اطمینان دارید؟",
+  "checkoutConfirmBoxMessage": "آیا از چک اوت مهمان اطمینان دارید؟",
+  "roomNumber": "اتاق",
+  "registrationNumber": "شماره پذیرش",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "gender": "جنسیت",
+  "nationality": "ملیت",
+  "nationalCode": "شماره ملی",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "show": "نمایش",
+  "isMaster": "نفر اصلی",
+  "isFolio": "صاحب حساب",
+  "checkout": "چک اوت",
+  "priceType": "نوع قیمت",
+  "transfer": "انتقال",
+  "mobileNo": "تلفن همراه"
+ },
+ "newGuestInfoModal": {
+  "title": "اطلاعات مهمان",
+  "blackListPersonMessage": "اطلاعات وارد شده مربوط به فردی است که در لیست اعلام هشدار وجود دارد",
+  "showInfo": "مشاهده اطلاعات",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newGuestInfoFormValidation": {
+  "firstNameMessage": "نام مهمان را وارد کنید",
+  "lastNameMessage": "نام خانوادگی مهمان را وارد کنید",
+  "dateTimeMessage": "تاریخ و ساعت را وارد کنید",
+  "invalidDateTimeMessage": "تاریخ خروج باید بعد از تاریخ ورود باشد",
+  "dateMessage": "تاریخ را وارد کنید",
+  "genderMessage": "جنسیت را انتخاب کنید",
+  "nationalityMessage": "ملیت را انتخاب کنید",
+  "emailMessage": "ایمیل را به طور صحیح وارد کنید",
+  "arrivalValidationMessage": "تاریخ ورود نباید از تاریخ پذیرش کوچکتر باشد",
+  "departureValidationMessage": "تاریخ ورود نباید از تاریخ پایان پذیرش بزرگتر باشد",
+  "enterValue": "را وارد کنید"
+ },
+ "newGuestInfoPersonalInfo": {
+  "title": "مشخصات فردی",
+  "nationality": "ملیت",
+  "reserveList": "لیست رزرو",
+  "archive": "سوابق",
+  "nationalCode": "شناسه ملی",
+  "email": "ایمیل",
+  "phoneNo": "شماره تماس",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "middleName": "نام میانی",
+  "fatherName": "نام پدر",
+  "homeAddress": "آدرس محل سکونت",
+  "gender": "جنسیت",
+  "idCardNo": "شماره شناسنامه",
+  "birthDate": "تاریخ تولد",
+  "passportNo": "شماره گذرنامه",
+  "birthCityZone": "محل تولد",
+  "officeAddress": "آدرس محل کار",
+  "idCardCityZone": "محل صدور"
+ },
+ "newGuestInfoTravelInfo": {
+  "title": "اطلاعات سفر",
+  "sourceZone": "مبدا",
+  "targetZone": "مقصد",
+  "travelReason": "دلیل سفر",
+  "travelVehicle": "وسیله سفر",
+  "job": "شغل",
+  "relative": "نسبت",
+  "visaType": "نوع ویزا",
+  "visaNo": "شماره ویزا",
+  "visaExpireDate": "تاریخ انقضای ویزا",
+  "entranceBorder": "مرز ورودی"
+ },
+ "newGuestInfoFurtherInfo": {
+  "title": "اطلاعات تکمیلی",
+  "checkinDateTime": "تاریخ و ساعت ورود",
+  "checkoutDateTime": "تاریخ و ساعت خروج",
+  "guestType": "نوع مهمان",
+  "priceType": "نوع قیمت",
+  "fullPrice": "تمام بها",
+  "halfPrice": "نیم بها",
+  "free": "رایگان",
+  "accountOwner": "صاحب حساب",
+  "isMaster": "نفر اصلی"
+ },
+ "newGuestInfoReserveListModal": {
+  "title": "لیست رزرو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newGuestInfoReserveListGrid": {
+  "roomNumber": "شماره اتاق",
+  "registrationNumber": "شماره پذیرش",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "middleName": "نام میانی",
+  "gender": "جنسیت",
+  "male": "مرد",
+  "female": "زن",
+  "nationality": "ملیت",
+  "nationalCode": "شماره ملی",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج"
+ },
+ "newGuestInfoArchiveModal": {
+  "title": "سوابق",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newGuestInfoArchiveGrid": {
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "nationalCode": "شماره ملی",
+  "room": "اتاق",
+  "passportNo": "شماره گذرنامه",
+  "reserveNo": "شماره رزرو",
+  "folioNo": "شماره فولیو"
+ },
+ "guestInfoTransferModal": {
+  "title": "انتقال مهمان",
+  "saveSnackbarMessage": "با موفقیت انتقال یافت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "guestInfoTransferForm": {
+  "transferGuest": "جابجایی مهمان",
+  "registerCardIssuing": "صدور کارت پذیرش",
+  "room": "اتاق"
+ },
+ "guestInfoTransferFormValidation": {
+  "roomsMessage": "اتاق را انتخاب کنید"
+ },
+ "newBlackModal": {
+  "addTitle": "افزودن افراد در لیست سیاه",
+  "editTitle": "ویرایش افراد در لیست سیاه",
+  "previewTitle": "اطلاعات فرد در لیست سیاه",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newBlackForm": {
+  "firstName": "نام",
+  "middleName": "نام میانی",
+  "lastName": "نام خانوادگی",
+  "gender": "جنسیت",
+  "age": "سن",
+  "fatherName": "نام پدر",
+  "nationality": "ملیت",
+  "nationalCode": "کدملی",
+  "cardNo": "شماره شناسنامه",
+  "passportNo": "شماره گذرنامه",
+  "unCode": "کدفراگیر",
+  "description": "شرح علت",
+  "posted": "ارسال شده",
+  "applicantName": "اعلام کننده",
+  "craetedDateTime": "تارخ و ساعت ثبت",
+  "expireDate": "تاریخ انقضا",
+  "forPublish": "اعلام به دیگران",
+  "deleted": "حذف شود",
+  "deletedName": "حذف کننده",
+  "deletedDateTime": "تاریخ و ساعت حذف"
+ },
+ "newBlackFormValidation": {
+  "requiredFirstName": "نام را وارد کنید",
+  "requiredLastName": "نام خانوادگی را وارد کنید",
+  "requiredGender": "جنسیت را وارد کنید",
+  "requiredDescription": "توضیحات را وارد کنید"
+ }
+}

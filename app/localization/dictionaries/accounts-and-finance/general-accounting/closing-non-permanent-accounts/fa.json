@@ -1,0 +1,17 @@
+{
+ "title": "بستن حساب های غیر دائمی",
+ "cancel": "انصراف",
+ "confirm": "تایید",
+ "closeAccountConfirmMessage": "آیا از بستن این حساب اطمینان دارید؟",
+ "closeAccountSuccessMessage": "حساب با موفقیت بسته شد",
+ "closeFiscalForm": {
+  "fiscalYear": "سال مالی",
+  "currentAccountProfitAndLoss": "حساب سود و زیان سال جاری",
+  "accountProfitAndLoss": "حساب سود و زیان انباشته"
+ },
+ "closeFiscalFormValidation": {
+  "requiredFiscalYear": "سال مالی را انتخاب کنید",
+  "requiredCurrentAccountProfitAndLoss": "حساب سود و زیان را انتخاب کنید",
+  "requiredAccountProfitAndLoss": "حساب سود و زیان را انتخاب کنید"
+ }
+}

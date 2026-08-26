@@ -1,0 +1,33 @@
+{
+ "menuDetailsModal": {
+  "title": "محتوای منوی ضیافت"
+ },
+ "menuDetailsGrid": {
+  "row": "ردیف",
+  "saleItemName": "عنوان آیتم فروش",
+  "count": "تعداد",
+  "discount": "درصد",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "newOrEditMenuDetailModal": {
+  "newTitle": "ایجاد آیتم منوی ضیافت",
+  "editTitle": "اصلاح آیتم منوی ضیافت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditMenuDetailForm": {
+  "saleItem": "آیتم فروش",
+  "search": "جستجو",
+  "count": "تعداد",
+  "discount": "درصد"
+ },
+ "findSaleItemModal": {
+  "title": "لیست آیتم های فروش"
+ },
+ "findSaleItemGrid": {
+  "row": "ردیف",
+  "name": "عنوان"
+ }
+}

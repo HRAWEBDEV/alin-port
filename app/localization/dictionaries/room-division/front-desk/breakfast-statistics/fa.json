@@ -1,0 +1,34 @@
+{
+ "title": "آمار صبحانه",
+ "breakfastStatisticsGridInfo": {
+  "row": "ردیف",
+  "folioNo": "شماره پذیرش",
+  "roomLabel": "اتاق",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "nationality": "ملیت",
+  "guests": "تعداد مهمان",
+  "amount": "تعداد سرو شده",
+  "served": "سرو شده",
+  "noItemFound": "آیتمی یافت نشد",
+  "date": "تاریخ",
+  "customer": "مشتری",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج"
+ },
+ "breakfastStatisticsActions": {},
+ "breakfastReportFilter": {
+  "title": "فیلتر های آمار صبحانه",
+  "detail": "مشروح",
+  "summary": "خلاصه",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "roomLabel": "اتاق",
+  "breakfastType": "نوع صبحانه ",
+  "detailtitle": "جزییات آمار صبحانه",
+  "totalGuest": "تعداد مهمانان مقیم",
+  "totalGuestwithoutBreakfast": "تعداد مهمانان بدون صبحانه",
+  "checkinGuest": "مهمانان رزروهای ورودی",
+  "totalBreakfast": "تعداد کل صبحانه فروخته شده"
+ }
+}

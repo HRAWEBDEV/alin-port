@@ -1,0 +1,196 @@
+{
+ "title": "لیست اعضا",
+ "month": "ماهه",
+ "removeMemberConfirmBoxMessage": "آیا از حذف عضو اطمینان دارید؟",
+ "removeMemberPlanConfirmBoxMessage": "آیا از حذف طرح اطمینان دارید؟",
+ "returnDepositConfirmBoxMessage": "آیا از برگشت این رکورد اطمینان دارید؟",
+ "saveCreditCardErrorMessage": "خطا در ارتباط با کارتخوان",
+ "deleteCreditCardConfirmMessage": "آیا از ابطال کارت اطمینان دارید؟",
+ "changeCardStateConfirmMessage": "آیا از تغییر وضعیت کارت اطمینان دارید؟",
+ "membersFilters": {
+  "program": "زیرسیستم",
+  "membershipType": "نوع عضویت"
+ },
+ "membersGrid": {
+  "row": "ردیف",
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "fatherName": "نام پدر",
+  "gender": "جنسیت",
+  "program": "زیرسیستم",
+  "actions": "عملیات",
+  "payment": "پرداخت",
+  "membershipFee": "حق عضویت",
+  "memberCard": "کارت عضویت",
+  "show": "نمایش",
+  "delete": "حذف"
+ },
+ "newMemberModal": {
+  "newTitle": "ایجاد عضو",
+  "showTitle": "عضو",
+  "invalidPersonErrorMessage": "انتخاب یا ایجاد شخص الزامی است",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newMemberForm": {
+  "membershipType": "نوع عضویت",
+  "name": "نام",
+  "lastname": "نام خانوادگی",
+  "fathername": "نام پدر",
+  "nationality": "ملیت",
+  "gender": "جنسیت",
+  "birthDate": "تاریخ تولد",
+  "nationalCode": "کدملی",
+  "mobileNo": "تلفن همراه",
+  "email": "ایمیل",
+  "address": "آدرس",
+  "passportNo": "شماره گذرنامه",
+  "newPerson": "شخص جدید",
+  "editPerson": "اصلاح شخص",
+  "personList": "لیست اشخاص"
+ },
+ "findPersonModal": {
+  "title": "لیست اشخاص حقیقی",
+  "personType": "نوع",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findPersonGrid": {
+  "search": "جستجو",
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "fatherName": "نام پدر",
+  "nationalCode": "شناسه ملی",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "select": "انتخاب"
+ },
+ "membershipFeeModal": {
+  "title": "حق عضویت",
+  "totalIndebtedness": "جمع بدهکاری",
+  "totalPayment": "جمع پرداخت",
+  "totalRemain": "مانده",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "membershipFeeFilters": {
+  "name": "نام و نام خانوادگی",
+  "program": "زیرسیستم",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "print": "چاپ"
+ },
+ "membershipFeeGrid": {
+  "purchaseDate": "تاریخ خرید",
+  "membershipType": "نوع عضویت",
+  "membershipPlan": "طرح عضویت",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "sValue": "مبلغ",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "delete": "حذف"
+ },
+ "newOrEditFeeModal": {
+  "newTitle": "خرید طرح عضویت",
+  "showTitle": "طرح عضویت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditFeeForm": {
+  "memberCode": "کد عضو",
+  "name": "نام و نام خانوادگی",
+  "purchaseDate": "تاریخ خرید",
+  "membershipType": "نوع عضویت",
+  "membershipPlan": "طرح عضویت",
+  "duration": "مدت",
+  "membershipFee": "حق عضویت",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ"
+ },
+ "newOrEditFeeFormValidation": {
+  "invalidUntilDateMessage": "باید بعد از تاریخ شروع باشد",
+  "dateErrorMessage": "تاریخ را انتخاب کنید",
+  "membershipPlanErrorMessage": "طرح عضویت را انتخاب کنید",
+  "durationErrorMessage": "مدت طرح را انتخاب کنید"
+ },
+ "paymentsModal": {
+  "title": "لیست دریافت و پرداخت",
+  "totalValue": "جمع کل"
+ },
+ "paymentsFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "payType": "نوع پرداخت",
+  "currencyType": "نوع ارز",
+  "program": "زیرسیستم",
+  "cashType": "بابت",
+  "print": "چاپ"
+ },
+ "paymentsGrid": {
+  "date": "تاریخ",
+  "cashType": "بابت",
+  "payType": "نوع پرداخت",
+  "serialNo": "شماره سند",
+  "currencyName": "نام ارز",
+  "sValue": "مبلغ",
+  "cashierName": "صندوقدار",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "return": "برگشت",
+  "description": "شرح",
+  "comment": "توضیحات",
+  "receipt": "رسید"
+ },
+ "newPaymentModal": {
+  "title": "دریافت و پرداخت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newPaymentModalForm": {
+  "dateTime": "تاریخ و ساعت",
+  "serial": "سریال",
+  "currency": "نوع ارز",
+  "docType": "نوع سند",
+  "for": "بابت",
+  "amount": "مبلغ",
+  "paymentType": "نوع پرداخت",
+  "paymentNumber": "شماره رسید پرداخت",
+  "paymentDate": "تاریخ پرداخت",
+  "bankAccount": "حساب بانکی",
+  "customerName": "به حساب",
+  "pcPos": "کارتخوان",
+  "sentToPcPos": "ارسال به کارتخوان",
+  "comment": "توضیحات"
+ },
+ "newPaymentModalFormValidation": {
+  "sValueMessage": "مبلغ را وارد کنید",
+  "bankAccountMessage": "حساب بانکی را انتخاب کنید",
+  "currencyMessage": "نوع ارز را انتخاب کنید",
+  "docTypeMessage": "نوع سند را انتخاب کنید",
+  "cashTypesMessage": "بابت را انتخاب کنید",
+  "payTypesMessage": "نوع پرداخت را انتخاب کنید",
+  "requiredPaymentNo": "شماره رسید را وارد کنید"
+ },
+ "memberCardModal": {
+  "title": "کارت عضویت",
+  "cardIssuance": "صدور کارت",
+  "changeValidityDate": "تغییر تاریخ اعتبار",
+  "cardCancellation": "ابطال کارت",
+  "disabled": "غیرفعال",
+  "active": "فعال",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "actions": "عملیات"
+ },
+ "memberCardForm": {
+  "cardId": "شناسه کارت",
+  "issuanceDate": "تاریخ صدور",
+  "membershipType": "نوع عضویت",
+  "issuingPerson": "صادر کننده",
+  "memberCode": "کد عضو",
+  "memberName": "نام عضو",
+  "expireDate": "تاریخ انقضا"
+ }
+}

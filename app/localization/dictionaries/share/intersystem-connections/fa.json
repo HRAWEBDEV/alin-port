@@ -1,0 +1,21 @@
+{
+ "title": "ارتباطات سیستمی",
+ "programCode": "شناسه برنامه",
+ "programName": "نام برنامه",
+ "accCode": "شناسه حسابداری",
+ "warehouseCode": "شناسه انبار",
+ "subWarehouseCode": "شناسه زیرانبار",
+ "empProgramCode": "شناسه منابع انسانی",
+ "costCenterCode": "کد مرکز هزینه",
+ "edit": "اصلاح",
+ "editSettingModal": {
+  "title": "تنظیمات سیستمی برنامه",
+  "acc": "حسابداری",
+  "empProgram": "منابع انسانی",
+  "warehouse": "انبار",
+  "subWarehouse": "زیر انبار",
+  "costCenter": "مرکز هزینه",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

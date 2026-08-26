@@ -1,0 +1,34 @@
+{
+ "newOrEditTraineeModal": {
+  "title": "فرم ثبت نام",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditTraineeForm": {
+  "fromPersonsList": "از لیست اشخاص",
+  "code": "کد اختصاصی",
+  "registerTime": "زمان ثبت نام",
+  "userPerson": "ثبت نام کننده",
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "gender": "جنسیت",
+  "birthDate": "تاریخ تولد",
+  "nationality": "ملیت",
+  "nationalCode": "کد ملی",
+  "educationLevel": "سطح تحصیلات",
+  "educationField": "رشته تحصیلی",
+  "phoneNo": "شماره تماس",
+  "email": "ایمیل",
+  "address": "آدرس",
+  "comment": "توضیحات"
+ },
+ "personModal": {
+  "title": "اشخاص",
+  "search": "جستجو",
+  "personType": "نوع"
+ },
+ "personGrid": {
+  "row": "ردیف",
+  "name": "نام و نام خانوادگی"
+ }
+}

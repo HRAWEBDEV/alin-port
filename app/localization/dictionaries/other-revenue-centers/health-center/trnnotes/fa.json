@@ -1,0 +1,56 @@
+{
+ "title": "یادداشت ها",
+ "deleteNoteConfirmBoxMessage": "آیا از حذف یادداشت اطمینان دارید؟",
+ "notesFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "trainee": "کارآموز",
+  "trainer": "استاد یا مربی",
+  "classCode": "کد کلاس",
+  "search": "جستجو"
+ },
+ "notesGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "trainee": "کارآموز",
+  "trainer": "استاد یا مربی",
+  "classCode": "کد کلاس",
+  "note": "متن یادداشت",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "findTraineeModal": {
+  "title": "لیست کارآموزان",
+  "search": "جستجو"
+ },
+ "findTraineeGrid": {
+  "row": "ردیف",
+  "trainee": "کارآموز"
+ },
+ "findTrainerModal": {
+  "title": "لیست استادان یا مربیان",
+  "search": "جستجو"
+ },
+ "findTrainerGrid": {
+  "row": "ردیف",
+  "trainer": "استاد یا مربی"
+ },
+ "newOrEditNoteModal": {
+  "newTitle": "یادداشت جدید",
+  "editTitle": "اصلاح یادداشت",
+  "readTitle": "یادداشت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditNoteForm": {
+  "title": "عنوان",
+  "dateTime": "تاریخ و ساعت",
+  "user": "کاربر",
+  "classCode": "کد کلاس",
+  "trainee": "کارآموز",
+  "trainer": "استاد یا مربی",
+  "note": "متن یادداشت"
+ }
+}

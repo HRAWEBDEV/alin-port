@@ -1,0 +1,83 @@
+{
+ "title": "مرخصی ها",
+ "deleteConfirmMessage": "آیا از حذف ایمن مرخصی مطمئن هستید؟",
+ "leaveFilter": {
+  "title": "فیلترهای مرخصی",
+  "employee": "کارمندان",
+  "leaveType": "نوع مرخصی",
+  "costCenter": "مرکز هزینه",
+  "jobTitle": "شغل",
+  "leaveStartDate": "از تاریخ ",
+  "leaveEndDate": "تا تاریخ",
+  "hourly": "ساعتی",
+  "daily": "روزانه",
+  "vacationCirculation": "گردش مرخصی"
+ },
+ "leaveGrid": {
+  "employeeCode": "شماره پرسنلی",
+  "fristName": "نام",
+  "lastName": "نام خانوادگی",
+  "vacationTypeName": "نوع مرخصی",
+  "startDateTimeOffset": "تاریخ شروع",
+  "endDateTimeOffset": "تاریخ پایان",
+  "startTime": "ساعت شروع",
+  "endTime": "ساعت پایان",
+  "days": "روز",
+  "hours": "ساعت",
+  "minutes": "دقیقه",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "print": "برگه مرخصی"
+ },
+ "findEmployeeGrid": {
+  "title": "لیست کارمندان",
+  "active": "جاری",
+  "disabled": "غیرفعال",
+  "employeeName": "نام کارمند",
+  "employeeCode": "شماره پرسنلی",
+  "employeeNationalCode": "شماره ملی کارمند",
+  "row": "ردیف",
+  "name": "نام و نام خانوادگی"
+ },
+ "newOrEditVacationForm": {
+  "employee": "کارمندان",
+  "comment": "توضیحات",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "vacationType": "نوع مرخصی",
+  "vacationEffect": "نوع تاثیر",
+  "hourly": "ساعتی",
+  "daily": "روزانه",
+  "startDateHourly": "تاریخ",
+  "startTime": "ساعت شروع",
+  "endTime": "ساعت پایان",
+  "startDateDaily": "تاریخ شروع",
+  "endDate": "تاریخ پایان",
+  "startDateNormal": "در تاریخ",
+  "days": "روز",
+  "hours": "ساعت",
+  "minutes": "دقیقه"
+ },
+ "vacationCirculationsFilter": {
+  "employee": "کارمند",
+  "fromDate": "تاریخ شروع کار",
+  "toDate": "تاریخ پایان کار",
+  "year": "سال",
+  "month": "ماه"
+ },
+ "vacationCirculationGrid": {
+  "startDateTime": "تاریخ شروع",
+  "endDateTime": "تاریخ پایان",
+  "vacationTypeName": "نوع مرخصی",
+  "type": "نوع",
+  "days": "روز",
+  "hours": "ساعت",
+  "minutes": "دقیقه",
+  "remineDays": "مانده روز",
+  "remindHours": "مانده ساعت",
+  "comment": "توضیحات",
+  "remindeMinutes": "مانده دقیقه",
+  "title": "گردش مرخصی"
+ }
+}

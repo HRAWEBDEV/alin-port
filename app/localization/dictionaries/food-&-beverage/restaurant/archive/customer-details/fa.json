@@ -1,0 +1,16 @@
+{
+ "customerDetailsModal": {
+  "title": "اطلاعات تماس مشتریان",
+  "excelReport": "گزارش اکسل",
+  "print": "چاپ"
+ },
+ "customerDetailsGrid": {
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastname": "نام خانوادگی",
+  "mobileNo": "شماره تماس",
+  "numberOfTimes": "تعداد دفعات",
+  "firstDate": "اولین تاریخ",
+  "lastDate": "آخرین تاریخ"
+ }
+}

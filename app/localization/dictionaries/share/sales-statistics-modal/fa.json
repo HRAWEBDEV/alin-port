@@ -1,0 +1,40 @@
+{
+ "salesStatisticsModal": {
+  "title": "آمار فروش",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "cancel": "انصراف",
+  "print": "چاپ"
+ },
+ "salesStatisticsGrid": {
+  "name": "عنوان",
+  "receive": "دریافت",
+  "payment": "پرداخت",
+  "pure": "خالص",
+  "cash": "نقدی",
+  "pos": "کارتخوان",
+  "bankTransfer": "حواله",
+  "cheque": "چک",
+  "online": "آنلاین",
+  "wallet": "کیف پول",
+  "recievedAndPaidSum": "جمع دریافت و پرداخت",
+  "residentGuesPaid": "پرداخت مهمان مقیم",
+  "reservePreDeposit": "پیش دریافت رزرو",
+  "customerPreDeposit": "پیش دریافت از مشتریان",
+  "sumPreDeposit": "جمع پیش دریافت ها",
+  "setteledDebt": "تسویه مطالبات و بدهی ها",
+  "preDepositSetteled": "تسویه از محل پیش دریافت",
+  "sumSetteled": "جمع تسویه ها",
+  "sale": "فروش",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات بر ارزش افزوده",
+  "returnFromSale": "برگشت از فروش",
+  "netSale": "خالص فروش",
+  "roomNonCash": "غیرنقدی اتاق",
+  "customerNonCash": "غیرنقدی مشتریان",
+  "sumNonCash": "جمع غیرنقدی",
+  "modification": "اصلاحات",
+  "totalSaleWithTax": "جمع کل فروش و مالیات بر ارزش افزوده"
+ }
+}

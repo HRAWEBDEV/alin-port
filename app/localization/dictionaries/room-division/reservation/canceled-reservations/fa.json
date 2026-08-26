@@ -1,0 +1,37 @@
+{
+ "title": "رزروهای کنسل شده",
+ "sumCount": "جمع تعداد",
+ "sumDuration": "جمع مدت",
+ "sumPrice": "جمع کل",
+ "canceledFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "dateType": "نوع تاریخ",
+  "customer": "مشتری",
+  "search": "جستجو",
+  "cancelReason": "علت لغو",
+  "roomType": "نوع اتاق"
+ },
+ "canceledGrid": {
+  "reserveNo": "شماره رزرو",
+  "reservatore": "رزرو کننده",
+  "roomType": "نوع اتاق",
+  "amount": "تعداد",
+  "checkinDate": "تاریخ ورود",
+  "nights": "مدت",
+  "cancelDate": "تاریخ لغو",
+  "cancelReason": "علت لغو رزرو",
+  "customer": "مشتری",
+  "market": "بازار هدف",
+  "sValue": "مبلغ",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "مشتری"
+ }
+}

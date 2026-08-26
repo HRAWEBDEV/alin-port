@@ -1,0 +1,27 @@
+{
+ "title": "نرم افزار یکپارچه آلین",
+ "homeContent": {
+  "profile": {
+   "lastLogin": "آخرین ورود",
+   "gregorian": "میلادی"
+  },
+  "requestSupport": {
+   "title": "درخواست پشتیبانی"
+  },
+  "onlineReservation": {
+   "title": "ارسال لینک رزرو آنلاین هتل برای مهمان",
+   "sendMessage": "ارسال پیامک"
+  },
+  "homeDetails": {
+   "messages": "پیام‌ها",
+   "warnings": "هشدارها",
+   "phoneBook": "دفترچه تلفن",
+   "myNotes": "یادداشت‌های من"
+  }
+ },
+ "homeMenu": {
+  "programs": "نمای کلی",
+  "shortcuts": "دسترسی سریع"
+ },
+ "shorcuts": { "noItemFound": "موردی یافت نشد" }
+}

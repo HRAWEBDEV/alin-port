@@ -1,0 +1,82 @@
+{
+ "title": "حساب های شناور",
+ "editSuccessMessage": "ویرایش حساب شناور با موفقیت انجام شد",
+ "addSuccessMessage": "ذخیره حساب شناور با موفقیت انجام شد",
+ "deleteSuccessMessage": "حذف حساب شناور با موفقیت انجام شد",
+ "deleteConfirmBoxMessage": "آیا از حذف این حساب شناور مطمئن هستید؟",
+ "floatAccountsFilter": {
+  "accountType": "نوع حساب",
+  "name": "عنوان",
+  "print": "چاپ",
+  "newFloatAccount": "جدید",
+  "search": "جستجو"
+ },
+ "floatAccountModalSchema": {
+  "code": "کد حساب را وارد کنید",
+  "name": "عنوان را وارد کنید",
+  "accountType": "نوع حساب را مشخص کنید",
+  "person": "شخصیت حقیقی را انتخاب کنید",
+  "company": "شخصیت حقوقی را انتخاب کنید",
+  "invalidCodeRange": "کد انتخابی در بازه مناسب نمی باشد"
+ },
+ "floatAccountsGrid": {
+  "code": "کد حساب",
+  "name": "عنوان",
+  "personTypeName": "نوع حساب",
+  "personName": "نام",
+  "personLastName": "نام خانوادگی",
+  "companyName": "شخصیت حقوقی",
+  "alias": "شناسه اختصاری",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "newFloatAccountForm": {
+  "code": "کد حساب",
+  "accountType": "نوع حساب",
+  "name": "عنوان",
+  "person": "شخصیت حقیقی",
+  "company": "شخصیت حقوقی",
+  "alias": "شناسه اختصاری"
+ },
+ "newFloatAccountModal": {
+  "editTitle": "ویرایش حساب شناور",
+  "addTitle": "ایجاد حساب شناور",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "codeRange": "کد حساب باید در این بازه باشد"
+ },
+ "findPersonModal": {
+  "title": "لیست اشخاص حقیقی",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findPersonGrid": {
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "fatherName": "نام پدر",
+  "nationalCode": "شناسه ملی",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "select": "انتخاب"
+ },
+ "findCompanyModal": {
+  "title": "لیست اشخاص حقوقی",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findCompanyGrid": {
+  "row": "ردیف",
+  "name": "نام",
+  "nationalCode": "شناسه ملی",
+  "show": "نمایش",
+  "select": "انتخاب"
+ },
+ "findFindCompanyFilter": {
+  "search": "جستجو"
+ },
+ "findFindPersonFilter": {
+  "search": "جستجو"
+ }
+}

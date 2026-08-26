@@ -1,0 +1,27 @@
+{
+ "title": "سالن ها",
+ "cancelConfirmBoxMessage": "آیا از حذف این سالن اطمینان دارید؟",
+ "deleteSuccessMessage": "سالن مورد نظر حذف شد",
+ "editSuccessMessage": "سالن با موفقیت ویرایش شد",
+ "addSuccessMessage": "سالن با موفقیت ذخیره شد",
+ "gridInfo": {
+  "row": "ردیف",
+  "name": "نام سالن",
+  "maxCapacity": "حداکثر ظرفیت",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "newSalonModalValidation": {
+  "requiredMaxCapacity": "حداکثر ظرفیت را وارد کنید",
+  "requiredTitle": "عنوان را وارد کنید"
+ },
+ "SalonModal": {
+  "addTitle": "افزودن",
+  "editTitle": "ویرایش ",
+  "name": "نام سالن ",
+  "maxCapacity": "حداکثر ظرفیت",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ }
+}

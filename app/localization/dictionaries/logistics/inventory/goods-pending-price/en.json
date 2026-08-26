@@ -1,0 +1,29 @@
+{
+ "title": "کالاهای در انتظار قیمت",
+ "requiredRoomInventoryFilters": "برای مشاهده ی کالاهای در انتظار قیمت فیلتر شماره رسید را پر کنید",
+ "goodsPendingPriceGrid": {
+  "row": "ردیف",
+  "receiptNumber": "شماره رسید",
+  "receiptType": "نوع رسید",
+  "date": "تاریخ",
+  "productName": "نام کالا",
+  "unit": "واحد",
+  "amount": "مقدار",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "edit": "اصلاح"
+ },
+ "goodsPendingPriceFilters": {
+  "receiptNumber": "شماره رسید",
+  "productNameSearch": "جستجوی نام کالا"
+ },
+
+ "findDocModal": {
+  "title": "جستجوی شماره رسید",
+  "id": "شناسه",
+  "docNumber": "شماره رسید",
+  "accept": "تایید",
+  "edit": "ویرایش",
+  "cancel": "انصراف"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "title": "تنظیمات چک لیست خروج مهمان",
+ "saveCheckListSnackbarMessage": "چک لیست با موفقیت اضافه شد",
+ "updateCheckListSnackbarMessage": "چک لیست با موفقیت اصلاح شد",
+ "deleteCheckListSnackbarMessage": "جک لیست با موفقیت حذف شد",
+ "deleteCheckListConfirmBoxMessage": "آیا از حذف چک لیست اطمینان دارید؟",
+ "name": "عنوان",
+ "titleErrorMessage": "عنوان را وارد کنید",
+ "checkListGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "newOrEditCheckListModal": {
+  "editTitle": "اصلاح چک لیست خروج مهمان",
+  "newTitle": "ایجاد چک لیست خروج مهمان",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

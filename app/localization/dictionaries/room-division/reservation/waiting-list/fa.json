@@ -1,0 +1,46 @@
+{
+ "title": "لیست انتظار",
+ "filters": {
+  "waitNo": "شماره",
+  "checkinDate": "تاریخ ورود",
+  "channel": "کانال",
+  "reservatore": "رزرو کننده",
+  "current": "جاری",
+  "reserved": "رزرو شده",
+  "canceled": "لغو شده",
+  "search": "جستجو"
+ },
+ "updateToReserveMessage": "با موفقیت رزرو شد",
+ "cancelReserveMessage": "رزرو با موفقیت لغو شد",
+ "reserveConfirmBoxMessage": "آیا میخواهید این ردیف را رزرو کنید؟",
+ "cancelReserveConfirmBoxMessage": "آیا میخواهید این رزرو را لغو کنید؟",
+ "gridInfo": {
+  "waitNo": "شماره",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "reservatore": "رزرو کننده",
+  "channel": "کانال",
+  "actions": "عملیات",
+  "reserve": "رزرو",
+  "showRooms": "نمایش اتاق ها",
+  "edit": "اصلاح",
+  "cancel": "لغو"
+ },
+ "roomsList": "لیست اتاق ها",
+ "roomsGridInfo": {
+  "row": "ردیف",
+  "roomType": "نوع اتاق",
+  "number": "تعداد"
+ },
+ "findChannelModal": {
+  "title": "انتخاب کانال",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findChannelGridInfo": {
+  "name": "نام",
+  "channelType": "نوع"
+ }
+}

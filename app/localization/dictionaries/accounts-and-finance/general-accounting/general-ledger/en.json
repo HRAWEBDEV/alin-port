@@ -1,0 +1,63 @@
+{
+ "title": "دفتر کل",
+ "generalLedgerGrid": {
+  "row": "ردیف",
+  "docNumber": "شماره سند",
+  "date": "تاریخ",
+  "headerCode": "کد سر فصل",
+  "comment": "شرح",
+  "ref": "عطف",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "remained": "مانده",
+  "doc": "سند"
+ },
+ "generalLedgerFilters": {
+  "invalidFromDate": "عدم تطابق در تاریخ ها",
+  "accountCodeErr": "کد حساب را وارد نمایید",
+  "fromDateErr": "ناریخ را وارد نمایید",
+  "toDateErr": "ناریخ را وارد نمایید",
+  "orderViewErr": "ترتیب نمایش را مشخص نمایید",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "accountCode": "کدحساب",
+  "accountName": "نام حساب",
+  "floatAccount": "حساب شناور",
+  "floatAccountName": "نام حساب شناور",
+  "floatAccountType": "نوع ",
+  "viewOrder": "ترتیب نمایش",
+  "definitiveDocs": "اسناد قطعی",
+  "normalDocs": "اسناد عادی",
+  "draftDocs": "اسناد پیش نویس",
+  "openning": "افتتاحیه",
+  "closing": "اختتامیه",
+  "closingNonePermentAccounts": "بستن حساب های غیر دایمی",
+  "adjustmentAndClassification": "تعدیل و طبقه بندی",
+  "quoteFromBalance": "نقل از مانده",
+  "print": "چاپ",
+  "search": "جستجو"
+ },
+ "accountCodeModal": {
+  "title": "جستجوی کد حساب",
+  "row": "ردیف",
+  "search": "جستجو",
+  "accountCode": "کد حساب",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "floatAccountModal": {
+  "title": "جستجوی حساب شناور",
+  "row": "ردیف",
+  "floatAccount": "حساب شناور",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "generalLedgerFooter": {
+  "totalDebtor": "جمع بدهکار",
+  "totalCreditor": "جمع بستانکار",
+  "remaind": "مانده",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار"
+ }
+}

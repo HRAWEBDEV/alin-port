@@ -1,0 +1,194 @@
+{
+ "title": "صورتحساب های غیرنقدی",
+ "requiredCustomerMessage": "انتخاب مشتری الزامی است",
+ "requiredBedPaymentErrorMessage": "ثبت اطلاعات دریافت الزامی است",
+ "requiredBesPaymentErrorMessage": "ثبت اطلاعات پرداخت الزامی است",
+ "settlementMessage": "آیا نسبت به تسویه به صورت",
+ "postInvoicesConfirmMessage": "آیا از ارسال صورتحساب های انتخاب شده اطمینان دارید؟",
+ "notPostInvoicesConfirmMessage": "آیا از عدم ارسال صورتحساب های انتخاب شده اطمینان دارید؟",
+ "confirmMessage": "اطمینان دارید؟",
+ "nonCashFilters": {
+  "customer": "مشتری",
+  "program": "نام زیرسیستم",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "settlement": "تسویه",
+  "search": "جستجو",
+  "print": "چاپ",
+  "excel": "اکسل",
+  "notPosted": "فقط ارسال نشده",
+  "actions": "عملیات",
+  "post": "ارسال",
+  "notPost": "عدم ارسال",
+  "guestName": "نام مهمان",
+  "word": "فایل ورد (Word)",
+  "settlementRecords": "سوابق تسویه ها",
+  "justSelected": "فقط انتخاب شده"
+ },
+ "nonCashGrid": {
+  "invoiceNo": "شماره",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "docType": "نوع سند",
+  "docNo": "شماره سند",
+  "roomLabel": "اتاق",
+  "customerName": "نام مشتری",
+  "invoiceSValue": "مبلغ صورتحساب",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "selectForSettlement": "انتخاب برای تسویه",
+  "posted": "ارسال",
+  "show": "نمایش",
+  "program": "نام زیرسیستم",
+  "folioNo": "شماره پذیرش",
+  "guestName": "نام مهمان",
+  "discount": "تخفیف",
+  "actions": "عملیات",
+  "transfer": "انتقال",
+  "registerCard": "کارت پذیرش"
+ },
+ "nonCashDetails": {
+  "totalSValue": "جمع صورتحساب ها",
+  "totalDebtSValue": "جمع بدهکار",
+  "totalCreditSValue": "جمع بستانکار",
+  "remained": "مانده",
+  "selected": "انتخاب شده"
+ },
+ "settlementModal": {
+  "title": "تسویه صورتحساب های غیرنقدی",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "settlementForm": {
+  "newPayment": "پرداخت جدید",
+  "newReceive": "دریافت جدید",
+  "new": "جدید",
+  "bedTitle": "ثبت دریافت",
+  "besTitle": "ثبت پرداخت",
+  "newPrePayment": "پیش دریافت جدید",
+  "settlement": "مبلغ قابل تسویه",
+  "prePayment": "از محل پیش دریافت",
+  "prePaymentRemained": "مانده پیش دریافت",
+  "banquetCost": "هزینه پذیرایی و تشریفات",
+  "debtorAndCreditor": "تهاتر صورتحساب های بدهکار و بستانکار",
+  "transferingToPreDepositAccount": "انتقال به حساب پیش دریافت"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "code": "کد",
+  "customerName": "نام تجاری"
+ },
+ "paymentModal": {
+  "title": "دریافت و پرداخت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "paymentModalForm": {
+  "dateTime": "تاریخ و ساعت",
+  "serial": "سریال",
+  "currency": "نوع ارز",
+  "docType": "نوع سند",
+  "for": "بابت",
+  "amount": "مبلغ",
+  "paymentType": "نوع پرداخت",
+  "paymentNumber": "شماره سند",
+  "paymentDate": "تاریخ عطف",
+  "bankAccount": "حساب بانکی",
+  "customerName": "نام مشتری",
+  "pcPos": "کارتخوان",
+  "sentToPcPos": "ارسال به کارتخوان",
+  "comment": "توضیحات"
+ },
+ "paymentModalFormValidation": {
+  "bankAccountMessage": "حساب بانکی را انتخاب کنید",
+  "currencyMessage": "نوع ارز را انتخاب کنید",
+  "docTypeMessage": "نوع سند را انتخاب کنید",
+  "cashTypesMessage": "بابت را انتخاب کنید",
+  "payTypesMessage": "نوع پرداخت را انتخاب کنید",
+  "requiredPaymentNo": "شماره سند را وارد کنید",
+  "sValueErrorMessage": "مبلغ را وارد کنید"
+ },
+ "findSaleItemsModal": {
+  "title": "انتخاب آیتم های فروش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findSaleItemsGrid": {
+  "code": "کد",
+  "name": "عنوان",
+  "price": "قیمت"
+ },
+ "newSaleItemFilters": {
+  "program": "برنامه",
+  "name": "جستجو"
+ },
+ "newSaleItemItemModal": {
+  "title": "آیتم فروش جدید",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newSaleItemItemForm": {
+  "code": "کد",
+  "count": "تعداد",
+  "title": "عنوان",
+  "add": "افزودن",
+  "invalidCode": "کد نامعتبر",
+  "validCode": "کدمعتبر",
+  "date": "تاریخ",
+  "price": "قیمت"
+ },
+ "newSaleItemItemFormValidation": {
+  "reqiredCustomer": "مشتری را انتخاب کنید"
+ },
+ "discountModal": {
+  "title": "تخفیفات صورتحساب",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "discountInfo": {
+  "date": "تاریخ",
+  "invoiceNo": "شماره صورتحساب",
+  "customerName": "نام مشتری",
+  "folioNo": "شماره پذیرش",
+  "invoiceRemain": "مانده صورتحساب",
+  "allRowDiscount": "تخفیف کلی"
+ },
+ "discountGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "totalValue": "جمع کل"
+ },
+ "newDiscountModal": {
+  "title": "ثبت تخفیفات صورتحساب",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newDiscountForm": {
+  "allRowsMessage": "تمامی ردیف ها شامل تخفیف خواهند شد",
+  "oneRowMessage": "تنها ردیف انتخاب شده شامل تخفیف خواهد شد",
+  "overrideDiscount": "تخفیف قبلی حذف و تخفیف جدید جایگزین شود",
+  "discountValue": "مبلغ تخفیف",
+  "discountPercentage": "درصد تخفیف"
+ },
+ "transferModal": {
+  "title": "انتقال صورتحساب",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "transferForm": {
+  "transferFrom": "انتقال از حساب",
+  "transferTo": "انتقال به حساب",
+  "search": "جستجو"
+ }
+}

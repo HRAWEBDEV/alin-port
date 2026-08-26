@@ -1,0 +1,18 @@
+{
+ "title": "گزارش مینی بار شارژ شده",
+ "chargedMinibarFilters": {
+  "date": "تاریخ",
+  "search": "جستجو",
+  "print": "چاپ"
+ },
+ "chargedMinibarGrid": {
+  "noItemFound": "موردی یافت نشد",
+  "room": "اتاق",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "folioNo": "شماره پذیرش",
+  "groupName": "نام گروه",
+  "guestName": "نام مهمان",
+  "amount": "مبلغ"
+ }
+}

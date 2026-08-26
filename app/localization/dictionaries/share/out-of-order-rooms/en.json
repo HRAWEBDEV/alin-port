@@ -1,0 +1,43 @@
+{
+ "title": "اتاق های خارج از سرویس",
+ "filters": {
+  "date": "تاریخ",
+  "floor": "طبقه",
+  "roomType": "نوع اتاق",
+  "room": "اتاق"
+ },
+ "grid": {
+  "deleteSnackbarMessage": "اتاق با موفقیت حذف شد",
+  "deleteConfirmBoxMessage": "آیا از حذف این اتاق اطمینان دارید؟",
+  "roomNumber": "شماره اتاق",
+  "floor": "طبقه",
+  "roomType": "نوع اتاق",
+  "startDate": "از تاریخ",
+  "endDate": "تا تاریخ",
+  "reason": "علت",
+  "description": "توضیحات",
+  "recordDate": "تاریخ ثبت",
+  "user": "کاربر",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "modal": {
+  "editSnackbarMessage": "اتاق با موفقیت اصلاح شد",
+  "newSnackbarMessage": "اتاق با موفقیت اضافه شد",
+  "newTitle": "ایجاد اتاق خارج از سرویس",
+  "editTitle": "اصلاح اتاق خارج از سرویس",
+  "roomNo": "شماره اتاق",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "reason": "علت",
+  "description": "توضیحات",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "formValidation": {
+   "roomNoMessage": "شماره اتاق را انتخاب کنید",
+   "dateMessage": "تاریخ را وارد کنید",
+   "reasonMessage": "علت را انتخاب کنید"
+  }
+ }
+}

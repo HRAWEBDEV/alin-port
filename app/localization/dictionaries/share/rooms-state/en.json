@@ -1,0 +1,46 @@
+{
+ "title": "Rooms State",
+ "roomsStateTable": {
+  "roomNumber": "Room Number",
+  "floor": "Floor",
+  "roomType": "Room Type",
+  "occupied": "Occupied",
+  "service": "Service",
+  "state": "State",
+  "entryDate": "Entry Date",
+  "dateofDeparture": "Date of Departure",
+  "todayCheckin": "Today Check In",
+  "todayCheckout": "Today Check Out",
+  "noShow": "No Show",
+  "earlyCheckin": "Early Check In",
+  "lateCheckin": "Late Check In",
+  "guestNum": "Guest Number",
+  "extraBed": "Extra Bed",
+  "customerName": "Customer Name",
+  "receptionNum": "Reception Number",
+  "changeState": "Change State"
+ },
+ "roomsStateFilter": {
+  "date": "Date",
+  "floor": "Floor",
+  "roomType": "Room Type",
+  "roomOccupied": "Room Occupied",
+  "service": "Service",
+  "state": "State",
+  "vision": "Vision",
+  "room": "Room"
+ },
+ "roomsStateModal": {
+  "roomStatusChangeForm": "Room Status Change Form",
+  "roomState": "Room State",
+  "entryDate": "Entry Date",
+  "dateOfDeparture": "date of departure",
+  "guestName": "GuestName",
+  "lastName": "Last Name",
+  "customer": "Customer",
+  "service": "Service",
+  "state": "State",
+  "accept": "Accept",
+  "cancel": "Cancel"
+ }
+}

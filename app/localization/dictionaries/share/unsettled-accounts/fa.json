@@ -1,0 +1,342 @@
+{
+ "title": "صورت وضعیت",
+ "deleteUnsettledConfirmMessage": "آیا از حذف صورت وضعیت اطمینان دارید؟",
+ "deleteInvoiceConfirmMessage": "آیا از حذف این صورتحساب اطمینان دارید؟",
+ "requiredBedPaymentErrorMessage": "ثبت اطلاعات دریافت الزامی است",
+ "requiredBesPaymentErrorMessage": "ثبت اطلاعات پرداخت الزامی است",
+ "settlementMessage": "آیا نسبت به تسویه به صورت",
+ "confirmMessage": "اطمینان دارید؟",
+ "sendTaxMessage": "آیا از ارسال صورتحساب اطمینان دارید؟",
+ "inquiryTaxMessage": "آیا از به روزآوری صورتحساب اطمینان دارید؟",
+ "approvedConfirmBoxMessage": "آیا از تغییر وضعیت به تایید شده اطمینان دارید؟",
+ "confirmedConfirmBoxMessage": "آیا از تغییر وضعیت به قطعی شده اطمینان دارید؟",
+ "updateSendTypeToReadyToSendMessage": "آیا از تغییر وضعیت صورتحساب به آماده ارسال اطمینان دارید؟",
+ "updateSendTypeToNotSendingMessage": "آیا از تغییر وضعیت صورتحساب به عدم ارسال اطمینان دارید؟",
+ "cancelSendConfirmBoxMessage": "آیا از لغو ارسال اطمینان دارید؟",
+ "resendConfirmBoxMessage": "آیا از تغییر وضعیت به آماده ارسال مجدد اطمینان دارید؟",
+ "unsettledAccountsGrid": {
+  "serial": "سریال",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "customerName": "نام مشتری",
+  "numberInvoices": "تعداد صورتحساب",
+  "describtions": "توضیحات",
+  "actioner": "اقدام کننده",
+  "closed": "بسته شده",
+  "show": "نمایش",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "close": "بستن",
+  "actions": "عملیات",
+  "print": "چاپ",
+  "nonCashPrint": "تسویه نشده",
+  "word": "فایل ورد (Word) تسویه نشده",
+  "send": "ارسال (مالیات)",
+  "update": "به روزآوری (مالیات)",
+  "status": "وضعیت (مالیات)",
+  "errors": "خطاها (مالیات)",
+  "cancelSend": "لغو ارسال (مالیات)",
+  "updateDate": "اصلاح تاریخ ارسال (مالیات)",
+  "times": "زمان ها (مالیات)",
+  "taxSeries": "سریال های مالیاتی"
+ },
+ "printModal": {
+  "title": "چاپ",
+  "printType": "نوع",
+  "brief": "خلاصه",
+  "detail": "مشروح",
+  "veryDetail": "خیلی مشروح",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "closeModal": {
+  "serialNo": "شماره سریال",
+  "customerName": "نام مشتری",
+  "dateTime": "تاریخ و ساعت",
+  "actioner": "اقدام کننده",
+  "cancel": "انصراف",
+  "close": "بسته گردد",
+  "accept": "تایید",
+  "closeUnsettledAccount": "بستن صورت حساب"
+ },
+ "unsettledAccountsFilters": {
+  "customer": "مشتری",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "closed": "بسته شده",
+  "current": "جاری",
+  "expired": "منقضی شده",
+  "listType": "نوع لیست",
+  "original": "اصلی",
+  "sent": "ارسالی"
+ },
+ "accountDetailModal": {
+  "title": "صورت وضعیت",
+  "totalInvoices": "جمع صورتحساب ها",
+  "totalRemained": "جمع مانده"
+ },
+ "accountDetailFilters": {
+  "serialNo": "شماره",
+  "date": "تاریخ",
+  "customerName": "نام مشتری",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "delete": "حذف",
+  "setteled": "تسویه شده",
+  "clearing": "تسویه",
+  "listType": "نوع لیست",
+  "original": "اصلی",
+  "sent": "ارسالی"
+ },
+ "accountDetailGrid": {
+  "row": "ردیف",
+  "serialNo": "شماره صورتحساب",
+  "date": "تاریخ",
+  "fulioNo": "شماره پذیرش",
+  "name": "نام مهمان",
+  "totalBill": "جمع صورتحساب",
+  "remained": "مانده حساب",
+  "actions": "عملیات",
+  "delete": "حذف",
+  "show": "مشاهده",
+  "notSending": "عدم ارسال",
+  "sent": "صورتحساب ارسالی"
+ },
+ "addInvoiceModal": {
+  "title": "افزودن صورتحساب به صورت وضعیت",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "addInvoiceGrid": {
+  "serialNo": "شماره سریال",
+  "date": "تاریخ",
+  "guestName": "نام مهمان",
+  "amount": "مبلغ",
+  "debtor": "بدهکار",
+  "creditor": "طلبکار",
+  "select": "انتخاب",
+  "confirm": "تایید"
+ },
+ "newUnsettledAccountModal": {
+  "editTitle": "ویرایش صورت وضعیت",
+  "addTitle": "ایجاد صورت وضعیت",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newUnsettledForm": {
+  "serialNo": "شماره سریال",
+  "customerName": "نام مشتری",
+  "creationDateTime": "تاریخ و ساعت ایجاد",
+  "actioner": "اقدام کننده",
+  "describtions": "توضیحات",
+  "closeDateTime": "تاریخ و ساعت بستن",
+  "closedBy": "بسته شده توسط"
+ },
+ "newUnsettledFormValidation": {
+  "requiredCustomer": "مشتری را انتخاب کنید"
+ },
+ "findCustomerModal": {
+  "title": "لیست اشخاص حقوقی",
+  "search": "جستجو",
+  "legalName": "نام",
+  "nationalId": "شناسه ملی"
+ },
+ "settlementModal": {
+  "title": "تسویه صورتحساب های غیرنقدی",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "settlementForm": {
+  "newPayment": "پرداخت جدید",
+  "newReceive": "دریافت جدید",
+  "new": "جدید",
+  "bedTitle": "ثبت دریافت",
+  "besTitle": "ثبت پرداخت",
+  "newPrePayment": "پیش دریافت جدید",
+  "settlement": "مبلغ قابل تسویه",
+  "prePayment": "از محل پیش دریافت",
+  "prePaymentRemained": "مانده پیش دریافت",
+  "banquetCost": "هزینه پذیرایی و تشریفات",
+  "debtorAndCreditor": "تهاتر صورتحساب های بدهکار و بستانکار",
+  "transferingToPreDepositAccount": "انتقال به حساب پیش دریافت"
+ },
+ "paymentModal": {
+  "title": "دریافت و پرداخت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "paymentModalForm": {
+  "dateTime": "تاریخ و ساعت",
+  "serial": "سریال",
+  "currency": "نوع ارز",
+  "docType": "نوع سند",
+  "for": "بابت",
+  "amount": "مبلغ",
+  "paymentType": "نوع پرداخت",
+  "paymentNumber": "شماره سند",
+  "paymentDate": "تاریخ عطف",
+  "bankAccount": "حساب بانکی",
+  "customerName": "نام مشتری",
+  "pcPos": "کارتخوان",
+  "sentToPcPos": "ارسال به کارتخوان",
+  "comment": "توضیحات"
+ },
+ "paymentModalFormValidation": {
+  "bankAccountMessage": "حساب بانکی را انتخاب کنید",
+  "currencyMessage": "نوع ارز را انتخاب کنید",
+  "docTypeMessage": "نوع سند را انتخاب کنید",
+  "cashTypesMessage": "بابت را انتخاب کنید",
+  "payTypesMessage": "نوع پرداخت را انتخاب کنید",
+  "requiredPaymentNo": "شماره سند را وارد کنید",
+  "sValueErrorMessage": "مبلغ را وارد کنید"
+ },
+ "invoiceDetailsModal": {
+  "originalTitle": "صورتحساب اصلی",
+  "sendTitle": "صورتحساب ارسالی",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "type": "نوع",
+  "summary": "خلاصه",
+  "detailed": "مشروح",
+  "veryDetailed": "خیلی مشروح",
+  "print": "چاپ",
+  "enPrint": "چاپ انگلیسی",
+  "offPrint": "چاپ رسمی",
+  "printType": "نوع چاپ",
+  "printLang": "زبان چاپ",
+  "printExport": "خروجی"
+ },
+ "invoiceDetailsFilters": {
+  "invoiceNo": "شماره صورتحساب",
+  "date": "تاریخ",
+  "customer": "مشتری"
+ },
+ "invoiceDetailsGrid": {
+  "row": "ردیف",
+  "date": "تاریخ",
+  "name": "عنوان",
+  "price": "قیمت",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "invoiceDetailsResult": {
+  "totalSValue": "جمع مبلغ",
+  "totalDiscount": "جمع تخفیف",
+  "totalService": "جمع سرویس",
+  "totalTax": "جمع مالیات",
+  "totalValue": "جمع کل"
+ },
+ "findSaleItemsModal": {
+  "title": "انتخاب آیتم های فروش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findSaleItemsGrid": {
+  "code": "کد",
+  "name": "عنوان",
+  "price": "قیمت"
+ },
+ "newSaleItemFilters": {
+  "program": "برنامه",
+  "name": "جستجو"
+ },
+ "newSaleItemItemModal": {
+  "title": "آیتم فروش جدید",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newSaleItemItemForm": {
+  "code": "کد",
+  "count": "تعداد",
+  "title": "عنوان",
+  "add": "افزودن",
+  "invalidCode": "کد نامعتبر",
+  "validCode": "کدمعتبر",
+  "date": "تاریخ",
+  "price": "قیمت",
+  "room": "اتاق",
+  "comment": "توضیحات"
+ },
+ "editInvoiceModal": {
+  "title": "اصلاح صورتحساب",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "editInvoiceForm": {
+  "title": "عنوان",
+  "price": "قیمت",
+  "count": "تعداد",
+  "discount": "تخفیف",
+  "discountRate": "درصد تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "rate": "ثابت",
+  "ratio": "درصد",
+  "totalValue": "جمع کل",
+  "comment": "توضیحات",
+  "date": "تاریخ"
+ },
+ "editInvoiceFormValidation": {
+  "requiredPrice": "قیمت را وارد کنید",
+  "requiredAmount": "تعداد را وارد کنید",
+  "requiredDiscount": "تخفیف را وارد کنید",
+  "requiredService": "سرویس را وارد کنید",
+  "requiredTax": "مالیات را وارد کنید",
+  "discountLimitReached": "تخفیف بیشتر از حد مجاز است"
+ },
+ "updateTaxSendDate": {
+  "title": "اصلاح صورتحساب",
+  "cash": "نقدی",
+  "invoiceDate": "تاریخ صورتحساب",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "changeStateModal": {
+  "title": "تغییر وضعیت ارسال",
+  "readyToSend": "آماده ارسال",
+  "readyToReSend": "آماده ارسال مجدد",
+  "stopSending": "توقف ارسال",
+  "notSending": "عدم ارسال",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "invoiceErrorsModal": {
+  "title": "خطاهای ارسال به سامانه امور مالیاتی",
+  "invoiceNo": "شماره صورتحساب"
+ },
+ "invoiceErrorsGrid": {
+  "invoiceNo": "شماره صورتحساب",
+  "errorDescription": "عنوان خطا",
+  "show": "نمایش"
+ },
+ "invoiceErrorsTextModal": {
+  "title": "نمایش متن پیام خطا",
+  "errorText": "متن پیام خطا"
+ },
+ "timesModal": {
+  "title": "زمان های صورتحساب",
+  "issueDateTime": "تاریخ و ساعت صدور",
+  "sendDate": "تاریخ ارسال",
+  "sendEventDateTime": "تاریخ و ساعت رویداد ارسال",
+  "approveDate": "تاریخ تایید",
+  "cancelDate": "تاریخ لغو"
+ },
+ "statementTaxSeries": {
+  "title": "سریال های مالیاتی",
+  "sendTaxState": "وضعیت صورتحساب",
+  "sendTaxType": "نوع صورتحساب",
+  "invoiceTaxID": "شناسه مالیاتی",
+  "cancelInvoiceTaxID": "شناسه مالیاتی ابطالی",
+  "invoiceTaxRefNo": "شناسه پیگیری",
+  "cancelInvoiceTaxRefNo": "شناسه پیگیری ابطالی"
+ }
+}

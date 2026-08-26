@@ -1,0 +1,34 @@
+{
+ "title": "انواع حسابهای شناور",
+ "deleteConfirmBoxMessage": "آیا از حذف این حساب شناور مطمئن هستید؟",
+ "floatAccountTypesFilter": {
+  "name": "عنوان"
+ },
+ "floatAccountTypesGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "fromCode": "از کد",
+  "toCode": "تا کد",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "floatAccountTypesModalSchema": {
+  "accountType": "",
+  "fromCode": "از کد",
+  "toCode": "تا کد"
+ },
+ "floatAccountTypeModal": {
+    "editTitle":"ویرایش نوع حساب شناور",
+    "addTitle":"ایجاد نوع حساب شناور جدید",
+    "name":"عنوان",
+    "fromCode":"از کد",
+    "untilCode":"تا کد",
+    "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "floatAccountTypeSchema":{
+    "untilCode":"بازه کد را مشخص کنید.",
+    "bigeruntilCode":"بازه کد معتبر نیست"
+ }
+}

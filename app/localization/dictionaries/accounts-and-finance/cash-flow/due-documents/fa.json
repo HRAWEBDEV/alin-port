@@ -1,0 +1,22 @@
+{
+ "title": "سررسید اسناد",
+ "totalSValue": "جمع مبلغ",
+ "dueDocsFilters": {
+  "docType": "نوع سند",
+  "toDate": "تا تاریخ",
+  "bank": "بانک",
+  "print": "چاپ",
+  "payableDocs": "اسناد پرداختنی",
+  "receivableDocs": "اسناد دریافتنی"
+ },
+ "dueDocsGrid": {
+  "row": "ردیف",
+  "dueDate": "تاریخ سررسید",
+  "checkSerialNo": "شماره چک",
+  "bank": "بانک",
+  "assignTo": "در وجه",
+  "assignor": "مشتری یا واگذار کننده",
+  "regard": "بابت",
+  "sValue": "مبلغ"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "title": "ظرفیت دوره ای",
+ "roomInventoryFiltersForm": {
+  "fromDate": "از تاریخ",
+  "endDate": "تا تاریخ",
+  "roomType": "نوع اتاق",
+  "search": "جستجو"
+ },
+ "roomInventoryFiltersFormValidation": {
+  "requiredDate": "تاریخ را وارد کنید",
+  "invalidEndDate": "تاریخ پایان قبل از تاریخ شروع است"
+ },
+ "roomInventoryGrid": {
+  "date": "تاریخ",
+  "total": "کل",
+  "capacity": "ظرفیت",
+  "occupied": "اشغال",
+  "noSale": "غیرقابل فروش",
+  "sale": "قابل فروش"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "title": "تراز شش ستونی",
+ "sixColumnsGrid": {
+  "row": "ردیف",
+  "headerCode": "کد سرفصل",
+  "accountHeaderName": "نام سرفصل حساب",
+  "balanceFirstPeriod": "مانده اول دوره",
+  "turnoverDuringCourse": "گردش طی دوره",
+  "balanceEndPeriod": "مانده پایان دوره",
+  "duringOfPeriod": "مانده طی دوره",
+  "detail": "جزییات",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "remained": "مانده"
+ },
+ "sixColumnsFilters": {
+  "owner": "سازمان",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "level": "سطح",
+  "fromCode": "از کد",
+  "toCode": "تا کد",
+  "center": "مرکز",
+  "fromDoc": "از سند",
+  "toDoc": "تا سند",
+  "definitiveDocs": "اسناد قطعی",
+  "normalDocs": "اسناد عادی",
+  "draftDocs": "اسناد پیش نویس",
+  "openning": "افتتاحیه",
+  "closing": "اختتامیه",
+  "closingNonePermentAccounts": "بستن حساب های غیر دایمی",
+  "adjustmentAndClassification": "تعدیل و طبقه بندی",
+  "endOfPeriod": "مانده پایان دوره",
+  "print": "چاپ",
+  "confirm": "تایید",
+  "search": "جستجو",
+  "generateExcellReport": "گزارش اکسل",
+  "standard": "استاندارد",
+  "accCode": "کد حساب"
+ },
+ "findCodeModal": {
+  "title": "جستجوی کد",
+  "search": "جستجو",
+  "row": "ردیف",
+  "code": "کد حساب",
+  "accName": "عنوان حساب",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "sixColumnsFooter": {
+  "totalDebtor": "جمع بدهکار",
+  "totalCreditor": "جمع بستانکار",
+  "remained": "مانده"
+ }
+}

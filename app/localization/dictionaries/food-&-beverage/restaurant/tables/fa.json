@@ -1,0 +1,39 @@
+{
+ "title": "میزها",
+ "cancelConfirmBoxMessage": "آیا از حذف این میز اطمینان دارید؟",
+ "deleteSuccessMessage": "میز مورد نظر حذف شد",
+ "editSuccessMessage": "میز با موفقیت ویرایش شد",
+ "addSuccessMessage": "میز با موفقیت ذخیره شد",
+ "gridTableInfo": {
+  "id": "شناسه",
+  "row": "ردیف",
+  "tableNo": "شماره میز ",
+  "salonName": "نام سالن",
+  "type": "نوع",
+  "VIP": "VIP",
+  "maxCapacity": "حداکثر ظرفیت",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "Modal": {
+  "addTitle": "افزودن",
+  "editTitle": "ویرایش ",
+  "name": "نام سالن ",
+  "salons": "سالن",
+  "tableNo": "شماره میز",
+  "maxCapacity": "حداکثر ظرفیت",
+  "VIP": "VIP",
+  "type": "نوع",
+  "sortNo": "اولویت نمایش",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "single": "تکی",
+  "group": "گروهی",
+  "fromTableNo": "از شماره میز",
+  "toTableNo": "تا شماره میز"
+ },
+ "TableFilters": {
+  "salon": "سالن"
+ }
+}

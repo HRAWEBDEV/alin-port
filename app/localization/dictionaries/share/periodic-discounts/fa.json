@@ -1,0 +1,77 @@
+{
+ "title": "تخفیفات دوره ای",
+ "deleteDiscountConfirmMessage": "آیا از حذف تخفیف اطمینان دارید؟",
+ "deleteDiscountRateConfirmMessage": "آیا از حذف این رکورد اطمینان دارید؟",
+ "deleteDiscountSuccessMessage": "تخفیف با موفقیت حذف شد",
+ "addDiscountSuccessMessage": "تخفیف با موفقیت ذخیره شد",
+ "updateDiscountSuccessMessage": "تخفیف با موفقیت ویرایش شد",
+ "updateDiscountRateSuccessMessage": "نرخ تخفیف با موفقیت ویرایش شد",
+ "addDiscountRateSuccessMessage": "نرخ تخفیف با موفقیت ذخیره شد",
+ "discountFilters": {
+  "current": "جاری",
+  "expired": "منقضی شده",
+  "deleted": "حذف شده",
+  "new": "جدید"
+ },
+ "discountItems": {
+  "id": "ردیف",
+  "new": "جدید",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "creationDate": "تاریخ ایجاد",
+  "deleteDate": "تاریخ حذف",
+  "actions": "عملیات",
+  "type": "نوع",
+  "edit": "اصلاح",
+  "remove": "حذف",
+  "detail": "نرخ ها"
+ },
+ "newDiscountModal": {
+  "addTitle": "افزودن تخفیف",
+  "editTitle": "ویرایش تخفیف",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newDiscountForm": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "discountType": "نوع تخفیف"
+ },
+ "newDiscountFormValidation": {
+  "requiredFromDate": "تاریخ را وارد نمایید",
+  "requiredUntilDate": "تاریخ را وارد نمایید",
+  "requiredDiscountTypes": "نوع تخفیف را وارد نمایید",
+  "invalidDate": "تاریخ پایان بعد از تاریخ شروع است"
+ },
+ "discountRateGrid": {
+  "id": "ردیف",
+  "roomType": "نوع اتاق",
+  "discountPercent": "درصد تخفیف",
+  "extraBed": "تخت اضافه",
+  "halfCharge": "نیم شارژ",
+  "daysOfTheWeek": "روزهای هفته",
+  "modification": "اصلاح",
+  "new": "جدید",
+  "delete": "حذف",
+  "actions": "عملیات"
+ },
+ "newDiscountRateModal": {
+  "addTitle": "افزودن نرخ تخفیف",
+  "editTitle": "ویرایش نرخ تخفیف",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newDiscountRateForm": {
+  "roomType": "نوع اتاق",
+  "priceType": "نوع قیمت",
+  "discountPercent": "درصد تخفیف",
+  "extraBed": "تخت اضافه",
+  "halfCharge": "نیم شارژ",
+  "all": "همه"
+ },
+ "newDiscountRateFormValidation": {
+  "requiredRoomType": "نوع اتاق را وارد کنید",
+  "requiredPriceType": "نوع قیمت را وارد کنید",
+  "requireDiscountPercent": "درصد تخفیف را وارد کنید"
+ }
+}

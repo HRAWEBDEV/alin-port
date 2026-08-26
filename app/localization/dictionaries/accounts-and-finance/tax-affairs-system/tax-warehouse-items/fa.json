@@ -1,0 +1,16 @@
+{
+ "title": "مواد و کالای انبار",
+ "emptyTaxCodeErrorMessage": "وارد کردن کد مالیاتی الزامی میباشد",
+ "warehouseFilters": {
+  "warehouse": "انبار",
+  "search": "جستجو"
+ },
+ "warehouseGrid": {
+  "headGroup": "سرگروه",
+  "group": "گروه",
+  "subGroup": "زیرگروه",
+  "item": "کالا",
+  "taxCode": "کد مالیاتی",
+  "noItemFound": "آیتمی یافت نشد"
+ }
+}

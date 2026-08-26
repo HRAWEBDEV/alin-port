@@ -1,0 +1,30 @@
+{
+ "title": "بازار ها",
+ "toggleMarketStatusMessage": "آیا از تغییر وضعیت بازار اطمینان دارید؟",
+ "deleteMarketStatusMessage": "آیا از حذف این بازار اطمینان دارید؟",
+ "classificationOfMarkets": "طبقه بندی بازار ها",
+ "all": "همه",
+ "enabled": "فعال",
+ "disabled": "غیرفعال",
+ "delete": "حذف",
+ "row": "ردیف",
+ "levelNo": "سطح",
+ "name": "عنوان",
+ "code": "کد",
+ "actions": "عملیات",
+ "changes": "ویرایش",
+ "active": "فعال",
+ "marketModal": {
+  "newMarket": "بازار جدید",
+  "editMarket": "اصلاح بازار",
+  "code": "کد",
+  "level": "سطح",
+  "first": "اول",
+  "second": "دوم",
+  "third": "سوم",
+  "levelOne": "سطح اول",
+  "levelTwo": "سطح دوم",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "title": "شارژ مواد و کالا",
+ "returnConsumeMessage": "آیا از برگشت این رکورد اطمینان دارید؟",
+ "deleteConsumeMessage": "آیا از حذف این رکورد اطمینان دارید؟",
+ "itemsChargeFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "consumeType": "نوع مصرف",
+  "room": "اتاق",
+  "search": "جستجو",
+  "current": "جاری",
+  "registered": "ثبت شده",
+  "print": "چاپ"
+ },
+ "itemsChargeGrid": {
+  "date": "تاریخ",
+  "itemCode": "کد کالا",
+  "itemName": "نام کالا",
+  "amount": "مقدار",
+  "scale": "واحد",
+  "consumeType": "نوع مصرف",
+  "room": "اتاق",
+  "maid": "خانه دار",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "return": "برگشت",
+  "delete": "حذف"
+ },
+ "newOrEditModal": {
+  "newTitle": "ثبت شارژ مواد و کالا",
+  "editTitle": "اصلاح شارژ مواد و کالا",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditForm": {
+  "itemName": "نام کالا",
+  "search": "جستجو",
+  "amount": "مقدار",
+  "scale": "واحد",
+  "consumeType": "نوع مصرف",
+  "room": "اتاق",
+  "maid": "خانه دار",
+  "comment": "توضیحات"
+ },
+ "findRoomModal": {
+  "title": "اتاق ها",
+  "search": "جستجو"
+ },
+ "findRoomGrid": {
+  "roomLabel": "شماره اتاق",
+  "roomTypeName": "نوع اتاق"
+ },
+ "findItemModal": {
+  "title": "لیست کالا ها",
+  "search": "جستجو"
+ },
+ "findItemGrid": {
+  "code": "کد",
+  "name": "عنوان"
+ },
+ "findMaidModal": {
+  "title": "لیست خانه دار ها"
+ },
+ "findMaidGrid": {
+  "name": "نام",
+  "lastName": "نام خانوادگی"
+ }
+}

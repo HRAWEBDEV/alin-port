@@ -1,0 +1,30 @@
+{
+ "title": "لیست موجودی",
+ "wrapperFilters": {
+  "searchItemName": "کالا",
+  "warehouse": "انبار",
+  "groupLead": "سرگروه",
+  "group": "گروه",
+  "subgroup": "زیرگروه",
+  "fiscalYear": "سال مالی",
+  "print": "چاپ",
+  "search": "جستجو",
+  "excel": "اکسل",
+  "inventoryState": "وضعیت موجودی",
+  "all": "همه",
+  "inStock": "کالاهای دارای موجودی",
+  "outOfStock": "کالا های فاقد موجودی"
+ },
+ "wrapperGrid": {
+  "goodsCode": "کد کالا",
+  "goodsName": "نام کالا",
+  "groupLead": "سرگروه",
+  "group": "گروه",
+  "subgroup": "زیرگروه",
+  "amount": "مقدار",
+  "unit": "واحد",
+  "sValue": "مبلغ",
+  "warehouseCard": "کارت انبار",
+  "totalValue": "جمع مبلغ"
+ }
+}

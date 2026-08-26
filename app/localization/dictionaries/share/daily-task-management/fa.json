@@ -1,0 +1,140 @@
+{
+ "title": "مدیریت وظایف روزانه خانه داری",
+ "addNewDailyTaskSuccessMessage": "لیست وظایف جدید با موفقیت اضافه شد",
+ "editRoomStateSuccessMessage": "وضعیت اتاق با موفقیت ویرایش شد",
+ "updateRoomOutOfOrder": "اتاق با موفقیت خارج از سرویس شد",
+ "removeMaidConfrimMessage": "آیا از حذف خانه دار اطمینان دارید؟",
+ "removeMaidSuccessMessage": "خانه دار با موفقیت حذف شد",
+ "addMaidSuccessMessage": "خانه دار با موفقیت تخصیص داده شد",
+ "closeDailyTaskConfirmMessage": "آیا از بستن وظایف روزانه اطمینان دارید؟",
+ "closeDailyTaskSuccessMessage": "وظایف روزانه با موفقیت بسته شد",
+ "removeDailyTaskConfirmMessage": "آیا از حذف وظایف روزانه اطمینان دارید؟",
+ "removeDailyTaskSuccessMessage": "وظایف روزانه با موفقیت حذف شد",
+ "addDailyTaskNoteSuccessMessage": "یادداشت با موفقیت اضافه شد",
+ "editDailyTaskNoteSuccessMessage": "یادداشت با موفقیت ویرایش شد",
+ "deleteDailyTaskNoteConfirmMessage": "آیا از حذف این یادداشت اطمینان دارید؟",
+ "deleteDailyTaskNoteSuccessMessage": "یادداشت با موفقیت حذف شد",
+ "dailyTaskFilters": {
+  "date": "تاریخ",
+  "shift": "نوبت",
+  "firstShift": "نوبت اول",
+  "secondShift": "نوبت دوم",
+  "thirdShift": "نوبت سوم",
+  "roomType": "نوع اتاق",
+  "houseMaid": "خانه دار",
+  "closeDailyTask": "بستن وظایف روزانه",
+  "removeDailyTask": "حذف وظایف روزانه",
+  "floor": "طبقه",
+  "actions": "عملیات",
+  "chooseMaid": "تخصیص خانه دار",
+  "removeMaid": "حذف خانه دار"
+ },
+ "newDailyTaskModal": {
+  "title": "افزودن لیست وظایف روزانه",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newDailyTaskForm": {
+  "date": "تاریخ",
+  "shift": "نوبت",
+  "firstShift": "نوبت اول",
+  "secondShift": "نوبت دوم",
+  "thirdShift": "نوبت سوم",
+  "replace": "جایگزین شود"
+ },
+ "newDailyTaskFormValidation": {
+  "requiredDate": "تاریخ را وارد کنید"
+ },
+ "editRoomStateModal": {
+  "title": "تغییر وضعیت اتاق در برنامه",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "editRoomStateModalForm": {
+  "withGuest": "مهمان دارد",
+  "readyToService": "آماده سرویس",
+  "waitForConfirm": "در انتظار تایید",
+  "waitForService": "در انتظار سرویس",
+  "outOfService": "خارج از سرویس"
+ },
+ "dailyTaskGrid": {
+  "roomNo": "شماره اتاق",
+  "reserve": "رزرو",
+  "system": "سیستم",
+  "housekeeping": "خانه داری",
+  "houseMaid": "خانه دار",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "note": "یادداشت",
+  "chooseMaid": "تخصیص خانه دار",
+  "removeMaid": "حذف خانه دار"
+ },
+ "dailyTaskGridHelp": {
+  "OCC": "اتاق اشغال",
+  "RDY": "آماده سرویس",
+  "WQC": "در انتظار تایید",
+  "OOS": "در انتظار سرویس",
+  "OOO": "خارج از سرویس",
+  "DND": "مزاحم نشوید",
+  "SPO": "بدون خواب",
+  "LLG": "کم توشه",
+  "NLG": "بدون توشه",
+  "HU": "غیرتجاری"
+ },
+ "dailyNoteModal": {
+  "title": "یادداشت های خانه داری",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newDailyNoteModal": {
+  "editTitle": "ویرایش یادداشت",
+  "addTitle": "افزودن یادداشت",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "dailyNoteForm": {
+  "comment": "یادداشت"
+ },
+ "dailyNoteFormValidation": {
+  "requiredComment": "یادداشت را وارد کنید"
+ },
+ "dailyNoteGrid": {
+  "userName": "نام کاربر",
+  "comment": "یادداشت",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "remove": "حذف"
+ },
+ "findMaidModal": {
+  "title": "انتخاب خانه دار",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findMaidGrid": {
+  "name": "نام",
+  "middleName": "نام میانی",
+  "lastName": "نام خانوادگی"
+ },
+ "updateRoomSystemInfoModal": {
+  "title": "تغییر وضعیت اتاق در سیستم",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "updateRoomSystemInfoForm": {
+  "hasGuest": "مهمان دارد",
+  "outOfService": "در انتظار سرویس",
+  "ready": "آماده سرویس",
+  "clean": "در انتظار تایید",
+  "outOfOrder": "خارج از سرویس",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "roomNo": "شماره اتاق",
+  "reason": "علت",
+  "description": "توضیحات"
+ },
+ "updateRoomSystemInfoFormValidation": {
+  "requiredDate": "تاریخ را وارد کنید",
+  "untilDateIsInvalid": "تاریخ پایان بعد از تاریخ شروع است",
+  "requiredReason": "علت را انتخاب کنید"
+ }
+}

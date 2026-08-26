@@ -1,0 +1,116 @@
+{
+ "title": "کاربران",
+ "addUserSuccessMessage": "کاربر با موفقیت ثبت شد",
+ "updateUserSuccessMessage": "کاربر با موفقیت ویرایش شد",
+ "activeUserSuccessMessage": "کاربر با موفقیت فعال شد",
+ "deactiveUserSuccessMessage": "کاربر با موفقیت غیرفعال شد",
+ "assignUserRoleSuccessMessage": "نقش کاربر با موفقیت ثبت شد",
+ "toggleUserStateMessage": "آیا از تغییر وضعیت کاربر اطمینان دارید؟",
+ "usersFilters": {
+  "department": "بخش سازمانی"
+ },
+ "usersGrid": {
+  "row": "ردیف",
+  "name": "نام",
+  "lastname": "نام خانوادگی",
+  "username": "نام کاربری",
+  "createdDateTime": "تاریخ و ساعت ایجاد",
+  "isActive": "فعال",
+  "actions": "عملیات",
+  "roles": "نقش ها",
+  "programs": "برنامه",
+  "accessRole": "دسترسی",
+  "edit": "ویرایش",
+  "active": "فعال",
+  "deactive": "غیرفعال",
+  "changePass": "تغییر کلمه عبور",
+  "maxDiscount": "سقف تخفیف و کسر از قیمت"
+ },
+ "newUserModal": {
+  "addTitle": "ایجاد کاربر",
+  "editTitle": "ویرایش کاربر",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newUserForm": {
+  "personID": "شخص",
+  "name": "نام",
+  "lastname": "نام خانوادگی",
+  "username": "نام کاربری",
+  "currentPassword": "رمز عبور فعلی",
+  "password": "رمز عبور",
+  "passwordConfirm": "تکرار کلمه عبور",
+  "active": "فعال",
+  "maxDiscount": "سقف تخفیف و کسر از قیمت"
+ },
+ "newUserFormValidation": {
+  "requiredPersonID": "کدشخص را وارد کنید",
+  "requiredUsername": "نام کاربری را وارد کنید",
+  "requiredPassword": "رمز عبور را وارد کنید",
+  "requiredCurrentPassword": "رمز عبور فعلی را وارد کنید",
+  "requiredPasswordConfirm": "تکرار رمز عبور را وارد کنید",
+  "incorrectPasswordConfirm": "تکرار رمز عبور اشتباه است",
+  "passwordPatternDescriptions": "حداقل 6 کاراکتر شامل حروف انگلیسی و اعداد و کاراکتر ویژه"
+ },
+ "userRoleModal": {
+  "title": "نقش های کاربر",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "userRoleGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "delete": "حذف"
+ },
+ "findUserRoleModal": {
+  "title": "انتخاب نقش",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findPersonModal": {
+  "title": "لیست اشخاص حقیقی",
+  "search": "جستجو",
+  "personType": "نوع",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findPersonGrid": {
+  "row": "ردیف",
+  "name": "نام",
+  "middleName": "نام میانی",
+  "lastname": "نام خانوادگی",
+  "fathername": "نام پدر",
+  "nationalCode": "کدملی",
+  "preview": "نمایش"
+ },
+ "userRoleAccessModal": {
+  "title": "دسترسی های کاربر"
+ },
+ "userRoleAccessAction": {
+  "actions": "عملیات",
+  "saveChanges": "ذخیره",
+  "search": "جستجو",
+  "reload": "بروزرسانی",
+  "collapseAll": "بستن همه",
+  "expandAll": "باز کردن همه"
+ },
+ "userRoleAccessGrid": {
+  "title": "عنوان",
+  "read": "مشاهده",
+  "new": "جدید",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "onlySelf": "محدود"
+ },
+ "userProgramsModal": {
+  "title": "برنامه های کاربر",
+  "addTitle": "لیست برنامه ها",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "userProgramsGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "remove": "حذف"
+ }
+}

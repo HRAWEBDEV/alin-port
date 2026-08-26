@@ -1,0 +1,33 @@
+{
+ "title": "Online Sales Channels",
+
+ "grid": {
+  "actions": "Actions",
+  "id": "ID",
+  "channelName": "Channel Name",
+  "channelType": "Channel Type",
+  "customerName": "Customer Name",
+  "permissionToBuyOnline": "Permission to buy online",
+  "edit": "Edit",
+  "permisions": "Permissions"
+ },
+ "modal": {
+  "findCustomerModal": {
+   "title": "Search",
+   "cancel": "Cancel",
+   "confirm": "Confirm",
+   "row": "Row",
+   "name": "Name"
+  },
+  "editSuccessMsg": "Successfully edited",
+  "createSuccessMsg": "Successfully created",
+  "title": "Online Sales Channels",
+  "id": "ID",
+  "salesChannelName": "Sales channel name",
+  "customerName": "Customer Name",
+  "permissionToBuyOnline": "Permission to buy online",
+  "accept": "Accept",
+  "cancel": "Cancel",
+  "customerNameErr": "Please Enter Customer Name"
+ }
+}

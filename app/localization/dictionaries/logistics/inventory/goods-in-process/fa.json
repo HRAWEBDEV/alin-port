@@ -1,0 +1,31 @@
+{
+ "title": "کالاهای در حال فرآوری",
+ "goodsInProcessGrid": {
+  "remittanceNumber": "شماره حواله",
+  "date": "تاریخ",
+  "productName": "نام کالا",
+  "unit": "واحد",
+  "amount": "مقدار",
+  "show": "نمایش",
+  "receipts": "رسیدها",
+  "actions": "عملیات",
+  "row": "ردیف"
+ },
+
+ "receiptsModal": {
+  "remittanceNumber": "شماره حواله",
+  "showDoc": "نمایش حواله",
+  "grid": {
+   "receiptNumber": "شماره رسید",
+   "row": "ردیف",
+   "date": "تاریخ",
+   "store": "انبار",
+   "show": "نمایش"
+  }
+ },
+ "goodsInProcessFilters": {
+  "remittanceNumber": "شماره حواله",
+  "productNameSearch": "جستجوی نام کالا"
+ },
+ "remittanceNumber": "شماره حواله"
+}

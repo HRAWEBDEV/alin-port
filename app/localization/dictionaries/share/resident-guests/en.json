@@ -1,0 +1,31 @@
+{
+ "title": "لیست مهمانان مقیم",
+ "filters": {
+  "date": "تاریخ",
+  "folio": "فولیو",
+  "reservationNumber": "شماره رزرو",
+  "group": "گروه",
+  "nationality": "ملیت",
+  "room": "اتاق",
+  "vipGuest": "مهمان ویژه",
+  "currentGuest": "مقیم جاری"
+ },
+ "grid": {
+  "roomNumber": "شماره اتاق",
+  "registrationNumber": "شماره پذیرش",
+  "firstName": "نام",
+  "middleName": "نام میانی",
+  "lastName": "نام خانوادگی",
+  "gender": "جنسیت",
+  "male": "مرد",
+  "female": "زن",
+  "nationality": "ملیت",
+  "nationalCode": "شناسه ملی",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "reservationNumber": "شماره رزرو",
+  "roomType": "نوع اتاق",
+  "customer": "مشتری",
+  "voucherNumber": "شماره واچر"
+ }
+}

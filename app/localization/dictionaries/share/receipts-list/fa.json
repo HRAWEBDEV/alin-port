@@ -1,0 +1,59 @@
+{
+ "title": "لیست رسید ها",
+ "deleteSnackbarMessage": "رسید با موفقیت حذف شد",
+ "deleteConfirmBoxMessage": "آیا از ابطال رسید اطمینان دارید؟",
+ "transferReceipt": "رسید انتقالی",
+ "wrapperFiltersAndGrid": {
+  "receiptType": "نوع رسید",
+  "date": "تاریخ",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "receiptNo": "شماره رسید",
+  "supplier": "تامین کننده",
+  "transfer": "انتقالی از انبار",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "edit": "اصلاح",
+  "canceled": "فقط ابطال شده",
+  "search": "جستجو",
+  "cancel": "ابطال",
+  "sentToAccounting": "ارسال شده"
+ },
+ "transferReceiptFilters": {
+  "receiptType": "نوع رسید",
+  "receiptNo": "شماره رسید",
+  "date": "تاریخ",
+  "remittanceNo": "شماره حواله مبدا",
+  "wareHouse": "نام انبار مبدا",
+  "quantity": "فقط مقداری",
+  "description": "توضیحات",
+  "totalValue": "جمع کل",
+  "excelReport": "گزارش اکسل",
+  "print": "چاپ"
+ },
+ "transferReceiptGrid": {
+  "goodsCode": "کد کالا",
+  "goodsName": "نام کالا",
+  "unit": "واحد",
+  "expiredDate": "تاریخ انقضا",
+  "amount": "تعداد / مقدار",
+  "unitPrice": "قیمت واحد",
+  "totalPrice": "قیمت کل"
+ },
+ "findSupplierModal": {
+  "title": "لیست تامین کنندگان",
+  "search": "جستجو"
+ },
+ "findSupplierGrid": {
+  "row": "ردیف",
+  "name": "نام"
+ },
+ "newReceiptModal": {
+  "title": "رسید جدید",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newReceiptForm": {
+  "receiptType": "نوع رسید"
+ }
+}

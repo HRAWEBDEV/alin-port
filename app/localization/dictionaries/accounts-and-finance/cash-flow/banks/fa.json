@@ -1,0 +1,129 @@
+{
+ "title": "بانک ها",
+ "bankName": "نام بانک",
+ "totalInventory": "جمع موجودی",
+ "deleteCheckBookConfirmMessage": "آیا از حذف دسته چک اطمینان دارید؟",
+ "banksGrid": {
+  "row": "ردیف",
+  "accountTitle": "عنوان حساب",
+  "bankName": "نام بانک",
+  "accountNo": "شماره حساب",
+  "branchName": "نام شعبه",
+  "inventory": "موجودی",
+  "actions": "عملیات",
+  "turnover": "گردش",
+  "check": "دسته چک",
+  "detail": "جزئیات",
+  "deposit": "واریز",
+  "harvest": "برداشت"
+ },
+ "bankAccountDetailsModal": {
+  "title": "نمایش اطلاعات حساب بانکی"
+ },
+ "bankAccountDetailsInfo": {
+  "accountTitle": "عنوان حساب",
+  "bankName": "نام بانک",
+  "accountNo": "شماره حساب",
+  "branchName": "نام شعبه",
+  "branchCode": "کد شعبه",
+  "uniqueNo": "شماره شبا",
+  "cardNo": "شماره کارت",
+  "merchentId": "شناسه تجاری",
+  "accCode": "کد حسابداری",
+  "accPersonOne": "حساب شناور 1",
+  "accPersonTwo": "حساب شناور 2",
+  "activeCheck": "دسته چک فعال",
+  "remainedSheet": "تعداد برگ باقیمانده"
+ },
+ "bankAccTurnoverModal": {
+  "title": "گردش حساب بانک"
+ },
+ "bankAccTurnoverFilters": {
+  "accountTitle": "عنوان حساب",
+  "accPersonOne": "حساب شناور 1",
+  "accPersonTwo": "حساب شناور 2",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "remained": "نقل از مانده",
+  "print": "چاپ"
+ },
+ "bankAccTurnoverGrid": {
+  "docNo": "شماره سند",
+  "date": "تاریخ",
+  "description": "شرح",
+  "refNo": "شماره عطف",
+  "refDate": "تارخ عطف",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار"
+ },
+ "bankAccTurnoverDetails": {
+  "remained": "مانده",
+  "totalDebtor": "جمع بدهکار",
+  "totalCreditor": "جمع بستانکار"
+ },
+ "checkBookModal": {
+  "title": "دسته چک ها"
+ },
+ "checkBookFilters": {
+  "accName": "نام حساب بانکی",
+  "checkBookState": "وضعیت دسته چک"
+ },
+ "checkBookGrid": {
+  "fromNo": "از شماره",
+  "toNo": "تا شماره",
+  "checkBookType": "نوع دسته چک",
+  "status": "وضعیت",
+  "issued": "صادر شده",
+  "notIssued": "صادر نشده",
+  "passed": "پاس شده",
+  "notPassed": "پاس نشده",
+  "canceled": "ابطال",
+  "actions": "عملیات",
+  "checkBooks": "چک ها",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "checkBookState": {
+  "title": "تغییر وضعیت دسته چک",
+  "currentState": "وضعیت فعلی",
+  "newState": "وضعیت جدید",
+  "newStateErrMessage": "وضعیت جدید را انتخاب کنید",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditCheckBookModal": {
+  "newTitle": "ایجاد دسته چک",
+  "editTitle": "اصلاح دسته چک",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditCheckBookForm": {
+  "fromNo": "از شماره",
+  "toNo": "تا شماره",
+  "checkBookType": "نوع دسته چک",
+  "pageCount": "تعداد برگ"
+ },
+ "newOrEditCheckBookFormValidation": {
+  "numberErrMessage": "شماره را وارد کنید",
+  "checkBookTypeErrMessage": "نوع دسته چک را انتخاب کنید"
+ },
+ "checkBookChecksModal": {
+  "title": "چک های دسته چک"
+ },
+ "checkBookChecksFilters": {
+  "accName": "نام حساب بانکی",
+  "checkBookState": "وضعیت چک",
+  "checkBookId": "شناسه دسته چک"
+ },
+ "checkBookChecksGrid": {
+  "checkBookNo": "شماره چک",
+  "uniqueIdentifier": "شناسه یکتا",
+  "issueDate": "تاریخ صدور",
+  "checkBookDate": "تاریخ چک",
+  "sValue": "مبلغ",
+  "checkBookPerson": "در وجه",
+  "cashType": "بابت",
+  "description": "توضیحات",
+  "status": "وضعیت"
+ }
+}

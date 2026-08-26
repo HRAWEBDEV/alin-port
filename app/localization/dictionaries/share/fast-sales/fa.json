@@ -1,0 +1,358 @@
+{
+ "title": "ثبت سفارش",
+ "setSystemPricingConfirm": "آیا تخفیف سیستمی اعمال شود؟",
+ "confirmSaveNewOrderMessage": "آیا تغییرات سفارش ذخیره شود؟",
+ "newOrderIsLock": "سفارش بسته است",
+ "savePersonSnackbar": "مشترک با موفقیت اضافه شد",
+ "updatePersonSnackbar": "مشترک با موفقیت ویرایش شد",
+ "savePersonErrorSnackbar": "انتخاب شخص الزامی است",
+ "completeOrderInfo": "اطلاعات مربوط به سفارش را کامل کنید",
+ "clearShoppingListConfirmMessage": "آیا از حذف سفارشات از سبد خرید اطمینان دارید؟",
+ "updateServiceDiscountRatesSuccessMessage": "نرخ های تخفیف و سرویس با موفقیت بروز شد",
+ "refereshOrderItemRatesAndPricesSuccessMessage": "نرخ ها و قیمت های سفارشات بروز شد",
+ "saveOrderSuccessMessage": "سفارش با موفقیت ذخیره شد",
+ "updateOrderSuccessMessage": "سفارش با موفقیت ویرایش شد",
+ "noOrderFoundWarning": "سفارشی انتخاب نشده است",
+ "newCashAddSuccessMessage": "دریافت و پرداخت جدید با موفقیت ذخیره شد",
+ "newCashEditSuccessMessage": "دریافت و پرداخت جدید با موفقیت ویرایش شد",
+ "newCashReturnCofirmMessage": "آیا از برگشت این پرداخت اطمینان دارید؟",
+ "newCashReturnSuccessMessage": "پرداخت با موفقیت برگشت داده شد",
+ "addItemProgramToOrder": "آیتم به لیست سفارشات اضافه شد",
+ "updateAllocatableTablesSuccessMessage": "شماره میزها با موفقیت بروز شد",
+ "orderCloseConfirmMessage": "آیا از بستن حساب اطمینان دارید؟",
+ "orderCloseSuccessMessage": "حساب با موفقیت بسته شد",
+ "sendToKitchenSuccessMessage": "سفارش با موفقیت به آشپزخانه ارسال شد",
+ "closeInvoiceWithRemainedConfirmMessage": "آیا از بستن حساب با مانده اطمینان دارید؟",
+ "orderSentToPcPosSuccessMessage": "سفارش با موفقیت به دستگاه کارت خوان ارسال شد",
+ "cancelOrderConfirmMessage": "آیا از ابطال این سفارش اطمینان دارید؟",
+ "saleInvoiceBaseInfo": {
+  "modalTitle": "اطلاعات سفارش",
+  "pickPerson": "انتخاب شخص",
+  "phoneNumber": "شماره همراه",
+  "personName": "نام",
+  "personLastName": "نام خانوادگی",
+  "title": "انتخاب آیتم",
+  "tableNo": "شماره میز",
+  "meal": "وعده غذایی",
+  "saleType": "نوع فروش",
+  "roomNo": "شماره اتاق",
+  "shareCode": "کداشتراک",
+  "employeeID": "شماره کارمندی",
+  "contractID": "منوی قراردادی",
+  "customerContract": "شماره قرارداد",
+  "customerCode": "کدمشتری",
+  "employeeCode": "کد کارمند",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "customerName": "نام مشتری",
+  "orderNo": "شماره سفارش",
+  "coponNo": "شماره بن",
+  "receiverNo": "پیشخدمت",
+  "guestCount": "تعداد مهمان",
+  "discountPercentage": "درصد تخفیف",
+  "fixedDiscount": "تخفیف ثابت",
+  "setDiscountRate": "اعمال تخفیف سیستمی",
+  "service": "سرویس",
+  "deliveryByAgent": "تحویل به پیک",
+  "newOrderType": "نوع",
+  "onTable": "شماره میز",
+  "sendToKitchen": "ارسال به آشپزخانه",
+  "printCash": "چاپ رسید صندوق",
+  "walletOtpCode": "کد تایید کیف پول"
+ },
+ "saleInvoiceBaseInfoValidation": {
+  "requiredOrderDate": "تاریخ را وارد کنید",
+  "requiredTableNo": "شماره میز را وارد کنید",
+  "requiredMeal": "وعده غذایی را وارد کنید",
+  "requiredSaleType": "نوع فروش را وارد کنید",
+  "requiredRoom": "اتاق را انتخاب کنید",
+  "requiredSubscriber": "مشترک را انتخاب کنید",
+  "requiredEmployee": "کارمند را انتخاب کنید"
+ },
+ "saleInvoiceItemFilters": {
+  "selectItem": "انتخاب منو"
+ },
+ "saleInvoiceItemGrid": {
+  "contractItem": "آیتم قراردادی",
+  "noItemFound": "آیتمی یافت نشد",
+  "search": "جستجو",
+  "selectItem": "انتخاب آیتم",
+  "code": "کد",
+  "name": "عنوان",
+  "amount": "تعداد",
+  "price": "قیمت",
+  "add": "افزودن"
+ },
+ "saleInvoiceItemPicker": {
+  "code": "کد",
+  "count": "تعداد",
+  "add": "اضافه کن"
+ },
+ "saleInvoiceItemDetail": {
+  "roundingPrice": "روندینگ",
+  "shippingCost": "هزینه ارسال",
+  "employeeTip": "کارکنان"
+ },
+ "saleInvoiceOrderGrid": {
+  "noEdit": "قابل ویرایش نمی باشد",
+  "duplicateItem": "تکرار آیتم",
+  "description": "توضیحات",
+  "shoppingList": "سبد خرید",
+  "code": "کد",
+  "name": "عنوان",
+  "amount": "تعداد",
+  "price": "قیمت",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "totalPrice": "جمع کل",
+  "tag": "برچسب",
+  "add": "افزودن",
+  "remove": "کم کردن",
+  "delte": "حذف کردن",
+  "close": "بستن"
+ },
+ "saleInvoiceOrderDetail": {
+  "totalPrice": "جمع",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "etc": "سایر",
+  "payment": "پرداخت",
+  "previewPayments": "پرداخت‌ها",
+  "remained": "مانده"
+ },
+ "actions": {
+  "return": "بازگشت",
+  "closeCash": "بستن حساب",
+  "sendToKitchen": "ارسال به آشپزخانه",
+  "print": "چاپ",
+  "remove": "ابطال"
+ },
+ "findCustomerModal": {
+  "title": "انتخاب مشتری",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findCustomerGrid": {
+  "search": "جستجو",
+  "customerCode": "کد مشتری",
+  "brand": "نام تجاری",
+  "customerType": "نوع مشتری",
+  "market": "بازار"
+ },
+ "findRoomModal": {
+  "title": "انتخاب اتاق",
+  "search": "جستجو",
+  "allGuests": "همه مهمانان"
+ },
+ "findRoomGrid": {
+  "roomLabel": "اتاق",
+  "guestFullName": "نام مهمان",
+  "customer": "مشتری",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج"
+ },
+ "findSubscriberModal": {
+  "title": "انتخاب مشترک",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findSubscriberFilters": {
+  "search": "جستجو"
+ },
+ "findSubscriberGrid": {
+  "name": "نام",
+  "code": "کد",
+  "preview": "نمایش"
+ },
+ "findWaiterModal": {
+  "title": "انتخاب گارسون",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findWaiterGrid": {
+  "name": "نام"
+ },
+ "findTagModal": {
+  "title": "انتخاب برچسب",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findTagGrid": {
+  "comment": "توضیحات"
+ },
+ "reservePaymentModal": {
+  "title": "پیش پرداخت",
+  "sumCashes": "جمع مبلغ"
+ },
+ "reservePaymentGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "amount": "مبلغ",
+  "currency": "نوع ارز",
+  "paymentType": "نوع پرداخت",
+  "payRefNo": "شماره عطف",
+  "payRefDate": "تاریخ عطف",
+  "description": "شرح",
+  "bank": "بانک",
+  "group": "گروه",
+  "guest": "مهمان",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "remove": "حذف",
+  "return": "برگشت",
+  "receipt": "رسید"
+ },
+ "reserveDepositModal": {
+  "addTitle": "دریافت و پرداخت جدید",
+  "editTitle": "ویرایش دریافت و پرداخت",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "reserveDeopositForm": {
+  "docType": "نوع سند",
+  "date": "تاریخ و ساعت",
+  "serialNo": "شماره سریال",
+  "price": "مبلغ",
+  "arz": "نوع ارز",
+  "payType": "نوع پرداخت",
+  "cashType": "بابت",
+  "payRefNo": "شماره رسید پرداخت",
+  "payDate": "تاریخ پرداخت",
+  "bankAccount": "حساب بانکی",
+  "customer": "مشتری",
+  "comment": "توضیحات"
+ },
+ "reserveDepositFormValidation": {
+  "requiredDocType": "نوع سند را انتخاب کنید",
+  "requiredPrice": "مبلغ را وارد کنید",
+  "requiredArz": "نوع ارز را انتخاب کنید",
+  "requiredPayType": "نوع پرداخت را انتخاب کنید",
+  "requiredCashType": "نوع بابت را انتخاب کنید",
+  "requiredPayRefNo": "شماره رسید پرداخت را وارد کنید",
+  "requiredBackAccount": "نوع حساب بانکی را انتخاب کنید",
+  "requiredCustomer": "مشتری را انتخاب کنید"
+ },
+ "saleInvoiceActions": {
+  "closeInvoice": "بستن حساب",
+  "sendToKitchen": "ثبت و ارسال",
+  "saveOrder": "ثبت سفارش",
+  "return": "بازگشت",
+  "comment": "توضیحات",
+  "defaultArz": "نوع ارز",
+  "previewKitchenOrderItems": "ارسالی به آشپزخانه",
+  "orderType": "نوع",
+  "print": "چاپ",
+  "bill": "صورتحساب",
+  "invoice": "پیش فاکتور",
+  "printInvoice": "صورتحساب",
+  "printBox": "رسید صندوق",
+  "actions": "عملیات",
+  "previewReceiptAndPay": "مشاهده رسید و پرداخت",
+  "remove": "ابطال سفارش",
+  "printBill": "چاپ صورتحساب",
+  "printEnglishBill": "چاپ صورتحساب انگلیسی"
+ },
+ "closeInvoiceModal": {
+  "title": "بستن حساب",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "closeInvoiceForm": {
+  "tableNo": "شماره میز",
+  "remained": "مانده حساب",
+  "customerName": "نام مشتری",
+  "roomNo": "شماره اتاق",
+  "quickPayment": "پرداخت سریع",
+  "payType": "نوع پرداخت",
+  "bank": "بانک",
+  "payRef": "شماره مرجع",
+  "pcPos": "کارتخوان",
+  "sendToPcPos": "ارسال به کارتخوان",
+  "toGetPayRefNoClickSendToPcPos": "برای پرداخت کلید ارسال به کارتخوان را بزنید",
+  "sendToKitchen": "ارسال به آشپزخانه",
+  "pay": "پرداخت"
+ },
+ "closeInvoiceFormValidation": {
+  "requiredPayType": "نوع پرداخت را انتخاب کنید",
+  "requiredBank": "نوع بانک را انتخاب کنید",
+  "requiredPcPos": "نوع کارتخوان را انتخاب کنید",
+  "requiredPayRef": "شماره مرجع را وارد کنید"
+ },
+ "previewKitchenOrderItemsModal": {
+  "title": "مشاهده اقلام ارسالی به آشپزخانه"
+ },
+ "previewKitchenOrderItemsGrid": {
+  "itemCode": "کد",
+  "name": "عنوان",
+  "amount": "تعداد"
+ },
+ "findOrderCenterModal": {
+  "title": "انتخاب مرکز سفارش",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findOrderCenterGrid": {
+  "name": "عنوان"
+ },
+ "findContractsModal": {
+  "title": "انتخاب منوی قراردادی",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findContractsGrid": {
+  "name": "عنوان"
+ },
+ "findCustomerContractModal": {
+  "title": "انتخاب قرارداد",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findCustomerContractGrid": {
+  "contractNo": "شماره قرارداد",
+  "customerName": "نام مشتری"
+ },
+ "findEmployeeModal": {
+  "title": "کارمندان",
+  "code": "کد",
+  "name": "نام",
+  "lastname": "نام خانوادگی"
+ },
+ "sendToKitchenModal": {
+  "title": "ارسال به آشپزخانه",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "sendToKitchenForm": {
+  "tableNo": "شماره میز",
+  "orderCenter": "مرکز سفارش"
+ },
+ "sendToKitchenFormValidation": {
+  "requiredOrderCenter": "مرکز سفارش را انتخاب کنید"
+ },
+ "orderPersonModal": {
+  "title": "جستجو یا ایجاد شخص",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "orderPerson": {
+  "noPersonFoundCompleteDate": "شخصی یافت نشد، اطلاعات را کامل کنید",
+  "phoneNumber": "شماره همراه",
+  "personName": "نام",
+  "personLastName": "نام خانوادگی",
+  "subscriber": "مشترک",
+  "address": "آدرس",
+  "search": "جستجو"
+ },
+ "addOTPModal": {
+  "title": "افزودن کد تایید کیف پول",
+  "add": "اضافه کن",
+  "walletOptCode": "کد تایید کیف پول",
+  "confirm": "بستن",
+  "edit": "ویرایش",
+  "addedCodes": "کدهای ثبت شده",
+  "duplicateOtpCode": "کد تایید تکراری است"
+ }
+}

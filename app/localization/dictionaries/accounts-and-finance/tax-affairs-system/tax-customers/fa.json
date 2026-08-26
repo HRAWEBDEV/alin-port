@@ -1,0 +1,76 @@
+{
+ "title": "لیست مشتریان",
+ "customerAddSuccessMessage": "مشتری با موفقیت اضافه شد",
+ "customerUpdateSuccessMessage": "مشتری با موفقیت ویرایش شد",
+ "customerActiveSuccessMessage": "مشتری با موفقیت فعال شد",
+ "customerDeactiveSuccessMessage": "مشتری با موفقیت غیرفعال شد",
+ "noCompanyOrPersonIsSelected": "شخص را انتخاب کنید",
+ "customerListFilters": {
+  "program": "برنامه",
+  "customerName": "نام مشتری",
+  "customerType": "نوع",
+  "market": "بازار",
+  "all": "همه",
+  "active": "فعال",
+  "disabled": "غیرفعال",
+  "state": "وضعیت"
+ },
+ "customerListGrid": {
+  "customerCode": "کد مشتری",
+  "brand": "نام تجاری",
+  "customerType": "نوع مشتری",
+  "market": "بازار",
+  "commissionRate": "درصد کمیسیون",
+  "nameOrLegalName": "نام حقیقی یا حقوقی",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "financeCode": "شناسه مالی",
+  "privatePerson": "شخص حقیقی",
+  "legalPerson": "شخص حقوقی",
+  "edit": "ویرایش",
+  "nationalCode": "شناسه ملی"
+ },
+ "findPersonModal": {
+  "title": "لیست اشخاص حقیقی",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findPersonGrid": {
+  "search": "جستجو",
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "fatherName": "نام پدر",
+  "nationalCode": "شناسه ملی",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "select": "انتخاب"
+ },
+ "findCompanyModal": {
+  "title": "لیست اشخاص حقوقی",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findCompanyGrid": {
+  "search": "جستجو",
+  "row": "ردیف",
+  "name": "نام",
+  "nationalCode": "شناسه ملی",
+  "show": "نمایش",
+  "select": "انتخاب"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findCustomerGrid": {
+  "customerCode": "کد مشتری",
+  "brand": "نام تجاری",
+  "customerType": "نوع مشتری",
+  "market": "بازار",
+  "commissionRate": "درصد کمیسیون",
+  "nameOrLegalName": "نام حقیقی یا حقوقی",
+  "select": "انتخاب"
+ }
+}

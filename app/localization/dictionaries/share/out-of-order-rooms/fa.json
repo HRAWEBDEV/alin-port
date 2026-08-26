@@ -1,0 +1,45 @@
+{
+ "title": "اتاق های خارج از سرویس",
+ "deleteOutOfOrderConfirmMessage": "آیا از حذف این اتاق اطمینان دارید؟",
+ "expireDateConfirmMessage": "آیا از اتمام قبل از موعد خارج از سرویسی اتاق اطمینان دارید؟",
+ "roomsOrNight": "اتاق / شب",
+ "outOfOrderFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "floor": "طبقه",
+  "roomType": "نوع اتاق",
+  "room": "اتاق"
+ },
+ "outOfOrderGrid": {
+  "roomNumber": "شماره اتاق",
+  "floor": "طبقه",
+  "roomType": "نوع اتاق",
+  "startDate": "از تاریخ",
+  "endDate": "تا تاریخ",
+  "reason": "علت",
+  "description": "توضیحات",
+  "recordDate": "تاریخ ثبت",
+  "user": "کاربر",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "expire": "توقف و اتمام"
+ },
+ "newOutOfOrderModal": {
+  "title": "خارج از سرویس",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newOufOfOrderForm": {
+  "roomNo": "شماره اتاق",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "reason": "علت",
+  "description": "توضیحات"
+ },
+ "newOufOfOrderFormValidation": {
+  "roomNoMessage": "شماره اتاق را انتخاب کنید",
+  "dateMessage": "تاریخ را وارد کنید",
+  "reasonMessage": "علت را انتخاب کنید"
+ }
+}

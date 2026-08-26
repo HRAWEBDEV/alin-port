@@ -1,0 +1,27 @@
+{
+ "title": "انواع مینی بار",
+ "addMinibarTypeSuccessMessage": "نوع مینی بار با موفقیت اضافه شد",
+ "edidMinibarTypeSuccessMessage": "نوع مینی بار با موفقیت ویرایش شد",
+ "deletdMinibarTypeSuccessMessage": "نوع مینی بار با موفقیت حذف شد",
+ "deletdMinibarTypeConfirm": "آیا از حذف نوع مینی بار اطمینان دارید؟",
+ "minbarTypeGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "price": "قیمت"
+ },
+ "minbarTypeModal": {
+  "addTitle": "افزودن نوع مینی بار",
+  "editTitle": "ویرایش نوع مینی بار",
+  "minbarTypeType": "نوع مینی بار",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "price": "قیمت"
+ },
+ "minbarTypeFormValidation": {
+  "requiredName": "عنوان را وارد کنید",
+  "requiredPrice": "قیمت را وارد کنید"
+ }
+}

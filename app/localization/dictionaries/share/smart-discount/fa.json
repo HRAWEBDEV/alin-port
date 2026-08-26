@@ -1,0 +1,114 @@
+{
+ "title": "تخفیفات هوشمند",
+ "roomTypeIsRequired": "نوع اتاق الزامی است",
+ "smartDiscountSaveSuccessMessage": "تخفیف با موفقیت ثبت شد",
+ "roomGroupUpdateSucceesMessage": "دسته بندی اتاق با موفقیت ویرایش شد",
+ "occupiedGroupUpdateSuccessMessage": "گروه بندی اتاق اشغال با موفقیت ویرایش شد",
+ "discountGroupUpdateSuccessMessage": "سطح بندی درصدی تخفیف با موفقیت ویرایش شد",
+ "losTypesUpdateSuccessMessage": "پله بندی شب اقامت با موفقیت ویرایش شد",
+ "groupActiveSuccessMessage": "گروه با موفقیت فعال شد",
+ "groupDeactiveSuccessMessage": "گروه با  موفقیت غیر فعال شد",
+ "discount": "Discount",
+ "los": "length of stay",
+ "smartDisocuntSetting": "تنظیمات اولیه",
+ "roomGroups": "Room Groups",
+ "roomGroupsCategory": "دسته بندی انواع اتاق",
+ "occupiedGroupsCategory": "گروه بندی تعداد اتاق های اشغال",
+ "discountGroupsCategory": "سطح بندی درصدی تخفیف",
+ "losTypesCategory": "پله بندی تعداد شب اقامت",
+ "roomGroupsGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "label": "برچسب",
+  "enable": "فعال",
+  "disable": "غیرفعال",
+  "actions": "عملیات",
+  "edit": "ویرایش"
+ },
+ "updateRoomGroupModal": {
+  "title": "دسته بندی انواع اتاق",
+  "name": "عنوان",
+  "label": "برچسب",
+  "roomType": "نوع اتاق",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "updateRoomGroupValidation": {
+  "requiredAlias": "برچسب را وارد کنید",
+  "requiredTitle": "عنوان را وارد کنید"
+ },
+ "updateOccupiedGroupModal": {
+  "title": "ویرایش گروه بندی تعداد اتاق های اشغال",
+  "name": "عنوان",
+  "label": "برچسب",
+  "fromOccupied": "از تعداد اتاق",
+  "untilOcuupied": "تا تعداد اتاق",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "updateOccupiedGroupValidation": {
+  "requiredAlias": "برچسب را وارد کنید",
+  "requiredTitle": "عنوان را وارد کنید",
+  "requiredOccupied": "تعداد را وارد کنید",
+  "invalidOccupied": "تعداد اشتباه است"
+ },
+ "updateDiscountGroupModal": {
+  "title": "سطح بندی درصد تخفیف",
+  "name": "عنوان",
+  "discountRate": "درصد تخفیف",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "updateDiscountGroupValidation": {
+  "requiredTitle": "عنوان را وارد کنید",
+  "requiredDiscountRate": "درصد را وارد کنید",
+  "invalidDiscountRate": "درصد اشتباه است"
+ },
+ "updateLosTypeModal": {
+  "title": "پله بندی تعداد شب اقامت",
+  "name": "عنوان",
+  "label": "برچسب",
+  "from": "از",
+  "to": "تا",
+  "discountRate": "درصد تخفیف",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "updateLosTypeValidation": {
+  "requiredTitle": "عنوان را وارد کنید",
+  "requiredAlias": "برچسب را وارد کنید",
+  "requiredNight": "تعداد را وارد کنید",
+  "invalidNight": "تعداد اشتباه است"
+ },
+ "occupiedGroupsGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "label": "برچسب",
+  "from": "از",
+  "to": "تا",
+  "enable": "فعال",
+  "disable": "غیرفعال",
+  "actions": "عملیات",
+  "edit": "ویرایش"
+ },
+ "discountGroupsGrid": {
+  "row": "ردیف",
+  "level": "سطوح تخفیف",
+  "discountRate": "درصد تخفیف",
+  "enable": "فعال",
+  "disable": "غیرفعال",
+  "actions": "عملیات",
+  "edit": "ویرایش"
+ },
+ "lostTypesGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "label": "برچسب",
+  "from": "از",
+  "to": "تا",
+  "enable": "فعال",
+  "disable": "غیرفعال",
+  "actions": "عملیات",
+  "edit": "ویرایش"
+ }
+}

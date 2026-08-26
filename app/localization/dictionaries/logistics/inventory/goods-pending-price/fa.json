@@ -1,0 +1,48 @@
+{
+ "title": "کالاهای در انتظار قیمت",
+ "requiredRoomInventoryFilters": "برای مشاهده ی کالاهای در انتظار قیمت فیلتر شماره رسید را پر کنید",
+ "transferReceipt": "رسید انتقالی",
+ "goodsPendingPriceGrid": {
+  "row": "ردیف",
+  "receiptNumber": "شماره رسید",
+  "receiptType": "نوع رسید",
+  "date": "تاریخ",
+  "productName": "نام کالا",
+  "unit": "واحد",
+  "amount": "مقدار",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "edit": "اصلاح"
+ },
+ "goodsPendingPriceFilters": {
+  "receiptNumber": "شماره رسید",
+  "productNameSearch": "جستجوی نام کالا"
+ },
+ "transferReceiptFilters": {
+  "receiptType": "نوع رسید",
+  "receiptNo": "شماره رسید",
+  "date": "تاریخ",
+  "remittanceNo": "شماره حواله مبدا",
+  "wareHouse": "نام انبار مبدا",
+  "quantity": "فقط مقداری",
+  "description": "توضیحات",
+  "totalValue": "جمع کل"
+ },
+ "transferReceiptGrid": {
+  "goodsCode": "کد کالا",
+  "goodsName": "نام کالا",
+  "unit": "واحد",
+  "expiredDate": "تاریخ انقضا",
+  "amount": "تعداد / مقدار",
+  "unitPrice": "قیمت واحد",
+  "totalPrice": "قیمت کل"
+ },
+ "findDocModal": {
+  "title": "جستجوی شماره رسید",
+  "row": "ردیف",
+  "docNumber": "شماره رسید",
+  "accept": "تایید",
+  "edit": "ویرایش",
+  "cancel": "انصراف"
+ }
+}

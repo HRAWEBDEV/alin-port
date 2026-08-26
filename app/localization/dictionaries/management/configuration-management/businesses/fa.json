@@ -1,0 +1,147 @@
+{
+ "title": "کسب و کارها",
+ "ownerUpdateSuccessMessage": "کسب و کار با موفقیت ویرایش شد",
+ "businessOwners": {
+  "row": "ردیف",
+  "name": "نام",
+  "type": "نوع",
+  "nationalCode": "شناسه ملی",
+  "postalCode": "کدپستی",
+  "telephone": "تلفن",
+  "fax": "فکس",
+  "email": "ایمیل",
+  "address": "آدرس",
+  "edit": "ویرایش",
+  "facility": "امکانات",
+  "gallery": "عکس ها",
+  "programs": "برنامه ها"
+ },
+ "newBusinessOwnerModal": {
+  "title": "کسب کار",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newBusinessOwnerForm": {
+  "ownerName": "نام کسب و کار",
+  "ownerType": "نوع",
+  "ownerGrade": "ستاره",
+  "ownerDegree": "درجه",
+  "nationalCode": "شناسه ملی",
+  "registerNo": "شماره ثبت",
+  "postalCode": "کدپستی",
+  "country": "کشور",
+  "county": "شهرستان",
+  "state": "استان",
+  "city": "شهر",
+  "email": "ایمیل",
+  "telephone": "تلفن",
+  "fax": "فکس",
+  "longitude": "طول جغرافیایی",
+  "latitude": "عرض جغرافیایی",
+  "websiteUrl": "وب سایت",
+  "address": "آدرس",
+  "legalInfo": "اطلاعات حقوقی",
+  "taxDetails": "اطلاعات مالیاتی",
+  "taxOwnerName": "نام حقوقی",
+  "legalPersonality": "نوع مالکیت",
+  "taxUniqueId": "شناسه یکتای مالیاتی",
+  "privateKey": "کلید خصوصی",
+  "privateKeyFile": "فایل کلید خصوصی",
+  "csrKey": "فایل امضای دیجیتال",
+  "csr": "امضای دیجیتال",
+  "moadianServiceTest": "تست اتصال",
+  "moadianServiceTestSnackbar": "تست اتصال به سامانه مودیان با موفقیت انجام شد",
+  "fileLimitMessage": "حداکثر حجم فایل می تواند ۵ مگابایت باشد.",
+  "personality": "حقیقی",
+  "legal": "حقوقی",
+  "floors": "تعداد طبقات",
+  "publicRules": "قوانین کلی ",
+  "description": "معرفی"
+ },
+ "newBusinessOwnerFormValidation": {
+  "incorrectUrl": "آدرس وب سایت اشتباه است",
+  "incorrectLongitude": "طول جغرافیا اشتباه است",
+  "incorrectLatitude": "عرض جغرافیا اشتباه است"
+ },
+ "facilyiesGrid": {
+  "row": "ردیف",
+  "select": "انتخاب",
+  "name": "عنوان"
+ },
+ "faciliesModal": {
+  "title": "امکانات هتل",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "galleryModal": {
+  "title": "",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "new": "جدید",
+  "mainImage": "عکس اصلی",
+  "logo": "لوگو",
+  "creatUrl": "ایجاد آدرس عکس",
+  "delete": "حذف",
+  "preview": "مشاهده گالری"
+ },
+ "uploadFileModal": {
+  "title": "آپلود عکس",
+  "confirm": "ارسال",
+  "cancel": "انصراف",
+  "dragFileHere": "عکس مورد نظر را داخل باکس بکشید و رها کنید.",
+  "upload": "انتخاب عکس",
+  "remove": "حذف",
+  "fileLimitMessage": "حداکثر حجم فایل می تواند ۵مگابایت باشد.",
+  "fileExtension": "فایل باید عکس باشد"
+ },
+ "previewGalleryModal": {
+  "title": "گالری ",
+  "confirm": "ارسال",
+  "cancel": "انصراف"
+ },
+ "programsModal": {
+  "title": "برنامه ها"
+ },
+ "programsFilters": {
+  "department": "بخش سازمانی",
+  "update": "به روزآوری"
+ },
+ "programsGrid": {
+  "programId": "شناسه برنامه",
+  "programName": "نام برنامه",
+  "sysType": "نوع سیستم",
+  "department": "بخش سازمانی",
+  "programType": "نوع برنامه",
+  "costCenterName": "نام مرکز هزینه",
+  "revenue": "مرکز درآمد",
+  "serviceRate": "نرخ سرویس",
+  "taxRate": "نرخ مالیات",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "edit": "اصلاح"
+ },
+ "programSettingModal": {
+  "title": "تنظیمات برنامه",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "programSettingForm": {
+  "title": "نام برنامه",
+  "costCenter": "مرکز هزینه",
+  "revenue": "مرکز درآمد",
+  "baseFolio": "به حساب اتاق",
+  "serviceRate": "درصد سرویس",
+  "taxRate": "درصد مالیات",
+  "telOne": "تلفن 1",
+  "telTwo": "تلفن 2",
+  "fax": "فکس",
+  "email": "ایمیل",
+  "address": "آدرس",
+  "accounting": "حسابداری",
+  "employee": "منابع انسانی",
+  "warehouse": "انبارداری",
+  "subWarehouse": "زیر انبار"
+ }
+}

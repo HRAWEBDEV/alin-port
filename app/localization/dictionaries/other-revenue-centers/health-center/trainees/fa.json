@@ -1,0 +1,50 @@
+{
+ "title": "کارآموزان",
+ "changeTraineeStateConfirmMessage": "آیا از تغییر وضعیت کارآموز اطمینان دارید؟",
+ "removeTraineeConfirmMessage": "آیا از حذف کارآموز اطمینان دارید؟",
+ "traineesFilters": {
+  "active": "فعال",
+  "disabled": "غیر فعال",
+  "deleted": "حذف شده",
+  "search": "جستجو"
+ },
+ "traineesGrid": {
+  "code": "کد",
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "gender": "جنسیت",
+  "nationalCode": "شناسه ملی",
+  "phoneNo": "شماره تماس",
+  "active": "فعال",
+  "deleted": "حذف شده",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "edit": "اصلاح",
+  "class": "کلاس",
+  "finance": "مالی",
+  "delete": "حذف",
+  "note": "یادداشت",
+  "disabled": "غیر فعال"
+ },
+ "paymentsModal": {
+  "title": "دریافت و پرداخت",
+  "sumValues": "جمع مبلغ"
+ },
+ "paymentsForm": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "print": "چاپ"
+ },
+ "paymentsGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "payType": "نوع پرداخت",
+  "payRefNo": "شماره عطف",
+  "payRefDate": "تاریخ عطف",
+  "classCode": "کد کلاس",
+  "receive": "دریافت",
+  "payment": "پرداخت",
+  "description": "شرح",
+  "comment": "توضیحات"
+ }
+}

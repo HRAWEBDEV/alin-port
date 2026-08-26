@@ -1,0 +1,39 @@
+{
+ "title": "انواع وام",
+ "toggleStateConfirmMessage": "آیا از تغییر وضعیت این نوع وام اطمینان دارید؟",
+ "deleteConfirmMessage": "آیا از حذف این نوع وام اطمینان دارید؟",
+ "loanTypeFilters": {
+  "active": "فعال",
+  "disabled": "غیرفعال",
+  "validationType": "نوع اعتبار سنجی",
+  "loanTypeName": "عنوان",
+  "conditionType": "شرط پرداخت",
+  "debtor": "بدهکار"
+ },
+ "loanTypeGrid": {
+  "row": "ردیف",
+  "loanTypeName": "عنوان",
+  "validationType": "نوع اعتبار سنجی",
+  "conditionType": "شرط پرداخت",
+  "loanValue": "مبلغ وام",
+  "payed": "پرداخت شده",
+  "remained": "مانده",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "active": "فعال",
+  "disabled": "غیرفعال",
+  "loans": "وام ها"
+ },
+ "newOrEditLoanTypeModal": {
+  "newTitle": "نوع وام جدید",
+  "editTitle": "اصلاح نوع وام",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditLoanTypeForm": {
+  "loanTypeName": "عنوان",
+  "validationType": "نوع اعتبار سنجی",
+  "conditionType": "شرط پرداخت"
+ }
+}

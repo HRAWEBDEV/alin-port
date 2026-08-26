@@ -1,0 +1,51 @@
+{
+ "title": "محدودیت روزانه فروش",
+ "saveSaleLimitErrorMessage": "انتخاب آیتم الزامی است",
+ "saveSaleLimitSnackbar": "آیتم با موفقیت اضافه شد",
+ "updateSaleLimitSnackbar": "آیتم با موفقیت اصلاح شد",
+ "deleteSaleLimitSnackbar": "آیتم با موفقیت حذف شد",
+ "deleteSaleLimitConfirmBoxMessage": "آیا از حذف این آیتم اطمینان دارید؟",
+ "saveSaleLimitDataSnackbar": "محدودیت با موفقیت اضافه شد",
+ "updateSaleLimitDataSnackbar": "محدودیت با موفقیت اصلاح شد",
+ "deleteSaleLimitDataSnackbar": "محدودیت با موفقیت حذف شد",
+ "deleteSaleLimitDataConfirmBoxMessage": "آیا از حذف این محدودیت اطمینان دارید؟",
+ "wrapperFilter": {
+  "group": "گروه"
+ },
+ "wrapperGrid": {
+  "date": "تاریخ",
+  "itemCode": "کد",
+  "itemName": "عنوان",
+  "itemGroupName": "گروه",
+  "amount": "تعداد کل",
+  "website": "وب سایت",
+  "onlineService": "سرویس آنلاین",
+  "actions": "عملیات",
+  "daily": "روزانه",
+  "delete": "حذف"
+ },
+ "findItemModal": {
+  "title": "آیتم های منو های فروش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findItemGrid": {
+  "row": "ردیف",
+  "name": "نام"
+ },
+ "dailyModal": {
+  "title": "محدودیت فروش روزانه",
+  "itemName": "نام آیتم",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newDailyModal": {
+  "title": "ایجاد محدودیت فروش روزانه",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newDailyFormValidation": {
+  "dateMessage": "تاریخ را وارد کنید",
+  "amountMessage": "تعداد کل را وارد کنید"
+ }
+}

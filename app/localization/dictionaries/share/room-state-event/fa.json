@@ -1,0 +1,29 @@
+{
+ "title": "رویداد وضعیت اتاق",
+ "roomStateEventFilters": {
+  "room": "اتاق",
+  "search": "جستجو",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "print": "چاپ"
+ },
+ "roomStateEventGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "roomLabel": "اتاق",
+  "eventType": "نوع رویداد",
+  "preState": "وضعیت قبلی",
+  "newState": "وضعیت جدید",
+  "user": "کاربر",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "findRoomModal": {
+  "title": "اتاق ها",
+  "search": "جستجو"
+ },
+ "findRoomGrid": {
+  "row": "ردیف",
+  "roomLabel": "شماره اتاق",
+  "roomTypeName": "نوع اتاق"
+ }
+}

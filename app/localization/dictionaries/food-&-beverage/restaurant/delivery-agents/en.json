@@ -1,0 +1,32 @@
+{
+ "title": "پیک ها",
+ "deliveryAgentsGrid": {
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "fatherName": "نام پدر",
+  "gender": "جنسیت",
+  "nationalCode": "کد ملی",
+  "mobileNo": "تلفن همراه",
+  "email": "ایمیل",
+  "address": "آدرس",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "findPersonModal": {
+  "title": "لیست اشخاص حقیقی",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findPersonGrid": {
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "fatherName": "نام پدر",
+  "nationalCode": "شناسه ملی",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "select": "انتخاب"
+ }
+}

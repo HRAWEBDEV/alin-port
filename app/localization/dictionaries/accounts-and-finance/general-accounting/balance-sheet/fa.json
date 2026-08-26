@@ -1,0 +1,28 @@
+{
+ "title": "تراز نامه",
+ "balanceSheetRights": "یادداشت‌های توضیحی همراه، جز‌ء لاینفک صورتهای مالی است.",
+ "balanceSheetFilters": {
+  "fiscalYear": "سال مالي",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "fromDocNo": "از سند",
+  "toDocNo": "تا سند",
+  "final": "اسناد قطعی",
+  "general": "اسناد عادی",
+  "draft": "اسناد پیش‌نویس",
+  "openingDocs": "افتتاحیه",
+  "closingDocs": "اختتامیه",
+  "closingNonPermanentDoc": "بستن حساب‌ها",
+  "adjustmentAndClassification": "طبقه‌بندی",
+  "search": "تایید"
+ },
+ "balanceReport": {
+  "notes": "یادداشت",
+  "currencyFormat": "ارقام به ریال",
+  "totalColumn": "جمع",
+  "totalDebt": "جمع بدهیها و حقوق صاحبان سهام",
+  "totalProperty": "جمع دارائیها",
+  "entezamiAccount": "حساب‌های انتظامی",
+  "entezamiAccountParty": "طرف حساب‌های انتظامی"
+ }
+}

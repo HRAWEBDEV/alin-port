@@ -1,0 +1,36 @@
+{
+ "docArchiveTitle": "آرشیو اصلاحات سند",
+ "docArchiveFilters": {
+  "logDateTime": "تاریخ و ساعت نسخه های قبل از ویرایش سند",
+  "docNo": "شماره سند",
+  "docDate": "تاریخ",
+  "docRef": "شماره مرجع",
+  "docType": "نوع سند",
+  "docAccountType": "ماهیت سند",
+  "docState": "وضعیت سند",
+  "totalAccount": "حساب کل",
+  "moeinAccount": "حساب معین",
+  "tafsiliAccount": "حساب تفصیلی",
+  "center": "مرکز",
+  "fOne": "شناور یک",
+  "fTwo": "شناور دو"
+ },
+ "docArchiveDetails": {
+  "docDescription": "توضحیات سند",
+  "totalDebtorValue": "جمع بدهکار",
+  "totalCreditorValue": "جمع بستانکار"
+ },
+ "docArchiveGrid": {
+  "row": "ردیف",
+  "accCode": "کدحساب",
+  "fOne": "شناور 1",
+  "fTwo": "شناور 2",
+  "articleDescription": "شرح آرتیکل",
+  "refNo": "شماره عطف",
+  "refDate": "تاریخ عطف",
+  "centerCode": "کد مرکز",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "progress": "گردش"
+ }
+}

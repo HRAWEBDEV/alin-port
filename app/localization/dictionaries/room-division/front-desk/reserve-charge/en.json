@@ -1,0 +1,47 @@
+{
+ "title": "شارژ رزرو",
+ "schema": {},
+ "filters": {
+  "checkinDate": "تاریخ ورود",
+  "reserveNo": "شماره رزرو",
+  "reserveType": "نوع رزرو",
+  "groupName": "نام گروه",
+  "roomType": "نوع اتاق",
+  "roomAllocation": "تخصیص اتاق"
+ },
+ "grid": {
+  "gridInfo": {
+   "reserveNo": "شماره رزرو",
+   "reservatore": "رزرو کننده",
+   "roomType": "نوع اتاق",
+   "checkinDate": "تاریخ ورود",
+   "checkoutDate": "تاریخ خروج",
+   "stayingTime": "مدت اقامت",
+   "guestNo": "تعداد مهمانان",
+   "groupName": "نام گروه",
+   "voucherNo": "شماره واچر",
+   "vipType": "نوع vip",
+   "roomNo": "شماره اتاق",
+   "charge": "شارژ",
+   "reserve": "رزرو"
+  },
+  "modal": {
+   "title": "شارژ رزرو اتاق",
+   "schema": {},
+   "filters": {
+    "guestCheckin": "ورود مهمان",
+    "noShowCharge": "شارژ در حالت No-Show",
+    "roomNumber": "شماره اتاق"
+   },
+   "grid": {
+    "gridInfo": {
+     "date": "تاریخ",
+     "roomNumber": "شماره اتاق",
+     "choose": "انتخاب"
+    }
+   },
+   "cancel": "انصراف",
+   "save": "ذخیره"
+  }
+ }
+}

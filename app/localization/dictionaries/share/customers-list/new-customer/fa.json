@@ -1,0 +1,65 @@
+{
+ "title": "مشتری جدید",
+ "createCustomerTitle": "ایجاد مشتری",
+ "newCustomerModal": {
+  "addTitle": "ایجاد مشتری",
+  "editTitle": "ویرایش مشتری",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newCustomerForm": {
+  "pickPerson": "انتخاب شخص",
+  "customerName": "نام تجاری مشتری",
+  "isBtoC": "خریدار نهایی",
+  "collateral": "فروش رهنی",
+  "freeCustomer": "مشتری آزاد",
+  "customerCode": "کد مشتری",
+  "commissionRate": "درصد کمیسیون",
+  "discountRate": "درصد تخفیف",
+  "market": "بازار",
+  "headMarket": "سرگروه بازار",
+  "subMarket": "زیرگروه بازار",
+  "description": "توضیحات",
+  "privatePerson": "شخص حقیقی",
+  "legalPerson": "شخص حقوقی",
+  "add": "جدید",
+  "search": "از لیست",
+  "edit": "ویرایش",
+  "creditLimit": "سقف اعتبار",
+  "noTax": "بدون مالیات",
+  "noService": "بدون سرویس"
+ },
+ "newCustomerLegalPersonForm": {
+  "companyName": "نام",
+  "nationalCode": "شناسه ملی",
+  "registerNo": "شماره ثبت",
+  "postalCode": "کدپستی",
+  "countryZone": "کشور",
+  "stateZone": "استان",
+  "countyZone": "شهرستان",
+  "cityZone": "شهر",
+  "tel": "تلفن",
+  "fax": "فکس",
+  "address": "آدرس"
+ },
+ "newCustomerPrivatePersonForm": {
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "middleName": "نام میانی",
+  "fatherName": "نام پدر",
+  "nationality": "ملیت",
+  "gender": "جنسیت",
+  "birthDate": "تاریخ تولد",
+  "nationalCode": "کدملی",
+  "mobileNo": "تلفن همراه",
+  "passportNo": "شماره گذرنامه",
+  "uniqueCode": "شناسه انحصاری",
+  "address": "آدرس",
+  "email": "ایمیل"
+ },
+ "newCustomerFormValidation": {
+  "requiredCustomerName": "نام مشتری را وارد کنید",
+  "requiredCustomerCode": "کد مشتری را وارد کنید",
+  "requiredMarket": "بازار را انتخاب کنید"
+ }
+}

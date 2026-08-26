@@ -1,0 +1,362 @@
+{
+ "title": "آرشیو فروش",
+ "openOrderSuccessMessage": "سفارش با موفقیت باز شد",
+ "noOrderFoundWarning": "سفارشی انتخاب نشده است",
+ "newCashReturnCofirmMessage": "آیا از برگشت این پرداخت اطمینان دارید؟",
+ "gridInfo": {
+  "orderDateTime": "تاریخ",
+  "time": "ساعت",
+  "orderNo": "شماره",
+  "billNo": "صورتحساب",
+  "orderTypeName": "نوع سفارش",
+  "saleTypeName": "نوع فروش",
+  "customerName": "نام مشتری",
+  "saleTimeName": "نوبت",
+  "tableID": "میز",
+  "roomID": "اتاق",
+  "payment": "مبلغ",
+  "cashPayment": "نقدی",
+  "creditPayment": "غیرنقدی",
+  "actions": "عملیات",
+  "openOrder": "باز کردن سفارش",
+  "order": "سفارش",
+  "invoice": "صورتحساب",
+  "comment": "توضیحات",
+  "print": "چاپ صندوق",
+  "printArchive": "چاپ",
+  "show": "نمایش",
+  "orderCenterPrint": "چاپ سفارشات مراکز"
+ },
+ "archiveFilter": {
+  "title": "فیلترهای سوابق",
+  "search": "جستجو",
+  "archiveFilter": "شماره صورتحساب",
+  "orderType": "نوع سفارش",
+  "saleType": "نوع فروش",
+  "saleTime": "نوبت فروش",
+  "orderState": "وضعیت سفارش",
+  "dateFrom": "از تاریخ",
+  "dateUntil": "تا تاریخ",
+  "customer": "مشتری",
+  "subscriber": "اشتراک",
+  "employee": "کارمند",
+  "filters": "نمایش فیلترها",
+  "removeFilters": "حذف تمامی فیلترها",
+  "room": "اتاق",
+  "contractNo": "شماره قرارداد",
+  "excelReport": "گزارش اکسل",
+  "print": "چاپ",
+  "contactInfo": "اطلاعات تماس"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "row": "ردیف",
+  "name": "نام مشتری"
+ },
+ "findSubscriberModal": {
+  "title": "لیست مشترکین",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "row": "ردیف",
+  "name": "نام"
+ },
+ "findEmployeeModal": {
+  "title": "کارمندان",
+  "code": "کد",
+  "name": "نام",
+  "lastname": "نام خانوادگی"
+ },
+ "findPaymentModal": {
+  "title": "لیست پرداختی ها",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "serial": "سریال",
+  "row": "ردیف",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "price": "مبلغ",
+  "arzName": "نوع ارز",
+  "paymentType": "نوع پرداخت",
+  "billNo": "شماره سند"
+ },
+ "newPaymentModal": {
+  "editTitle": "ویرایش پرداخت",
+  "addTitle": "افزودن پرداخت",
+  "cancel": "انصراف",
+  "serial": "سریال",
+  "confirm": "تایید",
+  "row": "ردیف",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "price": "مبلغ",
+  "arz": "نوع ارز",
+  "paymentType": "نوع پرداخت",
+  "cashType": "نوع پرداخت",
+  "bankAccount": "حساب بانکی",
+  "billNo": "شماره سند"
+ },
+ "showArchiveGrid": {
+  "code": "کد",
+  "title": "عنوان",
+  "count": "تعداد",
+  "price": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "totalPayment": "جمع کل",
+  "tag": "برچسب"
+ },
+ "ShowArchiveDetailModal": {
+  "title": "نمایش اطلاعات فروش"
+ },
+ "showArchiveDetailFooter": {
+  "lang": "زبان",
+  "printInvoice": "چاپ",
+  "editeInvoid": "ویرایش",
+  "nullifyInvoice": "ابطال",
+  "closeModal": "برگشت"
+ },
+ "showArchiveDetailBottomSide": {
+  "payableValue": "جمع کل",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "others": "سایر",
+  "sValue": "پرداخت",
+  "netBalance": "مانده",
+  "payment": "پرداخت"
+ },
+ "showArchiveDetailTopSide": {
+  "billID": "شماره صورتحساب",
+  "orderID": "شماره سفارش",
+  "customerName": "نام مشتری",
+  "bonNo": "شماره بن",
+  "persons": "تعداد مهمانان",
+  "waiterPersonFullName": "سفارش گیرنده",
+  "roundingValue": "مبلغ روندینگ",
+  "delivaryValue": "هزینه ارسال",
+  "tipValue": "انعام کارکنان"
+ },
+ "showArchiveDetailHeader": {
+  "tableID": "شماره میز",
+  "mealType": "وعده غذایی",
+  "saleType": "نوع فروش",
+  "roomID": "شماره اتاق",
+  "subscribeID": "کد اشتراک",
+  "employeeId": "کد کارمندی",
+  "contractId": "شماره قرارداد",
+  "customerId": "کد مشتری",
+  "date": "تاریخ",
+  "time": "ساعت"
+ },
+ "openOrderModal": {
+  "title": "باز کردن سفارش",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "openOrderForm": {
+  "selectTable": "میز",
+  "salon": "سالن"
+ },
+ "findOpenTablesModal": {
+  "title": "میزها",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findOpenTablesGrid": {
+  "table": "شماره میز"
+ },
+ "findRoomModal": {
+  "title": "اتاق ها",
+  "search": "جستجو"
+ },
+ "findRoomGrid": {
+  "row": "ردیف",
+  "roomLabel": "شماره اتاق",
+  "roomTypeName": "نوع اتاق"
+ },
+ "commentModal": {
+  "title": "توضیحات",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "showOrderModal": {
+  "title": "سفارشات بسته شده"
+ },
+ "showOrderInfo": {
+  "invoiceNo": "شماره صورتحساب",
+  "dateTime": "تاریخ و ساعت",
+  "orderNo": "شماره سفارش",
+  "bonNo": "شماره بن",
+  "saleType": "نوع فروش",
+  "orderType": "نوع سفارش",
+  "tableNo": "شماره میز",
+  "roomLabel": "شماره اتاق",
+  "subscriberCode": "کد اشتراک",
+  "employeeCode": "کد کارمند",
+  "customerCode": "کد مشتری",
+  "contractNo": "شماره قرارداد",
+  "customer": "نام مشتری",
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "phoneNo": "تلفن همراه",
+  "discountRate": "درصد تخفیف",
+  "rounding": "روندینگ",
+  "deliveryPrice": "هزینه ارسال",
+  "employeeTips": "انعام کارکنان",
+  "comment": "توضیحات"
+ },
+ "showOrderDetails": {
+  "total": "جمع",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "payable": "قابل پرداخت",
+  "payment": "پرداخت",
+  "remain": "مانده"
+ },
+ "showOrderGrid": {
+  "code": "کد",
+  "name": "عنوان",
+  "price": "قیمت",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع"
+ },
+ "roomOrderModal": {
+  "title": "سفارشات اتاق",
+  "edit": "اصلاح",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "roomOrderFilters": {
+  "bonNo": "شماره بن",
+  "roomNo": "شماره اتاق",
+  "customerName": "نام مشتری",
+  "guestCount": "تعداد مهمان",
+  "discountRate": "درصد تخفیف",
+  "roundingValue": "مبلغ روندینگ",
+  "service": "سرویس",
+  "comment": "توضیحات",
+  "totalSValue": "جمع کل",
+  "totalDiscount": "تخفیف",
+  "totalService": "سرویس",
+  "totalTax": "مالیات",
+  "totalValue": "مانده",
+  "deposit": "دریافت و پرداخت"
+ },
+ "roomOrderGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "price": "قیمت",
+  "count": "تعداد",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "totalValue": "جمع کل",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "date": "تاریخ",
+  "add": "افزایش",
+  "remove": "کاهش"
+ },
+ "newSaleItemItemFormValidation": {
+  "reqiredCustomer": "مشتری را انتخاب کنید"
+ },
+ "findSaleItemsModal": {
+  "title": "انتخاب آیتم های فروش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findSaleItemsGrid": {
+  "code": "کد",
+  "name": "عنوان",
+  "price": "قیمت"
+ },
+ "newSaleItemFilters": {
+  "program": "برنامه",
+  "name": "جستجو"
+ },
+ "newSaleItemItemModal": {
+  "title": "آیتم فروش جدید",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newSaleItemItemForm": {
+  "code": "کد",
+  "count": "تعداد",
+  "title": "عنوان",
+  "add": "افزودن",
+  "invalidCode": "کد نامعتبر",
+  "validCode": "کدمعتبر",
+  "date": "تاریخ",
+  "price": "قیمت",
+  "room": "اتاق"
+ },
+ "reservePaymentModal": {
+  "title": "دریافت و پرداخت",
+  "sumCashes": "جمع مبلغ"
+ },
+ "reservePaymentGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "amount": "مبلغ",
+  "currency": "نوع ارز",
+  "paymentType": "نوع پرداخت",
+  "payRefNo": "شماره عطف",
+  "payRefDate": "تاریخ عطف",
+  "description": "شرح",
+  "bank": "بانک",
+  "group": "گروه",
+  "guest": "مهمان",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "remove": "حذف",
+  "return": "برگشت",
+  "receipt": "رسید"
+ },
+ "reserveDepositModal": {
+  "addTitle": "دریافت و پرداخت جدید",
+  "editTitle": "ویرایش دریافت و پرداخت",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "reserveDeopositForm": {
+  "docType": "نوع سند",
+  "date": "تاریخ و ساعت",
+  "serialNo": "شماره سریال",
+  "price": "مبلغ",
+  "arz": "نوع ارز",
+  "payType": "نوع پرداخت",
+  "cashType": "بابت",
+  "payRefNo": "شماره رسید پرداخت",
+  "payDate": "تاریخ پرداخت",
+  "bankAccount": "حساب بانکی",
+  "customer": "مشتری",
+  "comment": "توضیحات"
+ },
+ "reserveDepositFormValidation": {
+  "requiredDocType": "نوع سند را انتخاب کنید",
+  "requiredPrice": "مبلغ را وارد کنید",
+  "requiredArz": "نوع ارز را انتخاب کنید",
+  "requiredPayType": "نوع پرداخت را انتخاب کنید",
+  "requiredCashType": "نوع بابت را انتخاب کنید",
+  "requiredPayRefNo": "شماره رسید پرداخت را وارد کنید",
+  "requiredBackAccount": "نوع حساب بانکی را انتخاب کنید",
+  "requiredCustomer": "مشتری را انتخاب کنید"
+ },
+ "findContractModal": {
+  "title": "لیست قرارداد ها"
+ },
+ "findContractGrid": {
+  "contractNo": "شماره قرارداد"
+ }
+}

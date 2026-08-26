@@ -1,0 +1,61 @@
+{
+ "title": "سرفصل های درآمدی",
+ "addRevenueItemSuccessMessage": "سرفصل درآمدی با موفقیت اضافه شد",
+ "updateRevenueItemSuccessMessage": "سرفصل درآمدی با موفقیت ویرایش شد",
+ "removeRevenueItemSuccessMessage": "سرفصل درآمدی با موفقیت حذف شد",
+ "confirmRevenueItemMessage": "آیا از حذف این سرفصل درآمدی اطمینان دارید؟",
+ "itemValidationMessage": "آیتم را انتخاب کنید",
+ "reveueItemsGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "has": "دارد",
+  "percentage": "درصد",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "remove": "حذف"
+ },
+ "newRevenueItemModal": {
+  "addTitle": "ایجاد سرفصل درآمدی",
+  "editTitle": "ویرایش سرفصل درآمدی",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newRevenueItemForm": {
+  "item": "آیتم",
+  "search": "جستجو",
+  "addItem": "افزودن آیتم",
+  "serviceRate": "درصد سرویس",
+  "taxRate": "درصد مالیات"
+ },
+ "findItemModal": {
+  "title": "لیست آیتم ها",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findItemGrid": {
+  "row": "ردیف",
+  "title": "عنوان"
+ },
+ "newItemModal": {
+  "addTitle": "افزودن آیتم",
+  "editeTitle": "ویرایش آیتم",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newItemForm": {
+  "name": "عنوان",
+  "itemCode": "کد",
+  "itemGroup": "نام منوی",
+  "price": "قیمت",
+  "arz": "نوع ارز",
+  "taxRate": "مالیات",
+  "serviceRate": "سرویس",
+  "revenueType": "نوع درآمد",
+  "system": "سیستم",
+  "itemType": "نوع آیتم",
+  "scale": "واحد اندازه گیری"
+ }
+}

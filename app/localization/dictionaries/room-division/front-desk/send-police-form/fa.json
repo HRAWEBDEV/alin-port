@@ -1,0 +1,44 @@
+{
+ "title": "ارسال به پلیس",
+ "troubleShootingSuccessMessage": "خطایابی با موفقیت انجام شد",
+ "sendSuccessMessage": "ارسال با موفقیت انجام شد",
+ "sendFilters": {
+  "lastDate": "آخرین تاریخ ارسال",
+  "date": "تاریخ",
+  "successSent": "ارسال شده است",
+  "failedSent": "ارسال نشده است",
+  "all": "همه",
+  "status": "وضعیت",
+  "automatedErrors": "فقط خطاهای ارسال خودکار"
+ },
+ "errorsGrid": {
+  "registerNo": "شماره پذیرش",
+  "roomNo": "شماره اتاق",
+  "errorDescription": "عنوان خطا",
+  "showRegister": "کارت پذیرش",
+  "showGuestCard": " اطلاعات مهمان",
+  "showError": "مشاهده خطا",
+  "sentDate": "تاریخ ارسال",
+  "actions": "عملیات",
+  "title": "لیست خطاهای ارسال پلیس فرم",
+  "guestLastname": "نام مهمان",
+  "guestName": "نام خانوادگی",
+  "edit": "اطلاعات مهمان"
+ },
+ "actions": {
+  "findError": "خطایابی",
+  "send": "ارسال",
+  "automaticSendErrors": "خطاهای ارسال خودکار"
+ },
+ "logGrid": {
+  "sendDateTimeOffset": "تاریخ اطلاعات",
+  "sendDateTime": "ساعت ارسال",
+  "userPersonName": "نام کاربر",
+  "comment": "توضیحات",
+  "isSentSuccess": "ارسال موفق",
+  "actions": "عملیات",
+  "noItemFound": "داده ای یافت نشد",
+  "info": "خطاها",
+  "send": "ارسال"
+ }
+}

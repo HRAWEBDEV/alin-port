@@ -1,0 +1,41 @@
+{
+ "title": "فروشندگان برتر",
+ "currentYear": "امسال",
+ "prevYear": "پارسال",
+ "month": "ماه",
+ "dashboardFilters": {
+  "preview": "نمایش",
+  "year": "سال",
+  "month": "ماه",
+  "marketLead": "سرگروه بازار",
+  "market": "بازار",
+  "marketSubGroup": "زیرگروه بازار",
+  "customer": "مشتری",
+  "reload": "بروزرسانی مجدد",
+  "confirmed": "محقق شده",
+  "waiting": "قابل انتظار",
+  "nowAndFuture": "حال و آینده"
+ },
+ "roomCount": {
+  "title": "تعداد اتاق"
+ },
+ "ADR": {
+  "title": "میانگین نرخ اتاق"
+ },
+ "revenue": {
+  "title": "درآمد"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام تجاری",
+  "customerTypeName": "نوع",
+  "name": "نام حقیقی یا حقوقی",
+  "show": "نمایش"
+ }
+}

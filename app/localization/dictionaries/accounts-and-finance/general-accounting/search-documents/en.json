@@ -1,0 +1,59 @@
+{
+ "title": "جستجودر اسناد",
+ "searchAccountsFilters": {
+  "accountCode": "کد حساب",
+  "floatAccountOne": "حساب شناور اول",
+  "floatAccountTwo": "حساب شناور دوم",
+  "articleDescription": "شرح آرتیکل",
+  "refNum": "شماره عطف",
+  "refDate": "تاریخ عطف",
+  "center": "مرکز",
+  "value": "مبلغ",
+  "print": "چاپ",
+  "search": "جستجو"
+ },
+ "searchAccountsGrid": {
+  "row": "ردیف",
+  "docNumber": "شماره سند",
+  "accountCode": "کد حساب",
+  "floatOne": "شناور اول",
+  "floatTwo": "شناور دوم",
+  "refNumber": "شماره عطف",
+  "refDate": "تاریخ عطف",
+  "centerCode": "کد مرکز",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "articleDescription": "شرح آرتیکل",
+  "edit": "ویرایش"
+ },
+ "articleDescriptionModal": {
+  "title": "شرح آرتیکل",
+  "articleDescription": "شرح آرتیکل"
+ },
+ "accountCodeModal": {
+  "title": "جستجوی کد حساب",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "search": "جستجو",
+  "accountCode": "کد حساب",
+  "row": "ردیف"
+ },
+ "floatAccountOne": {
+  "search": "جستجو",
+  "title": "جستجوی حساب شناور",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "floatAccount": "حساب شناور",
+  "row": "ردیف"
+ },
+ "floatAccountTwo": {
+  "search": "جستجو",
+  "title": "جستجوی حساب شناور",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "floatAccount": "حساب شناور",
+  "row": "ردیف"
+ }
+}

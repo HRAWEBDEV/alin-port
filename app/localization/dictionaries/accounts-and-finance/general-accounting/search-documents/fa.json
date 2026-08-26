@@ -1,0 +1,60 @@
+{
+ "title": "جستجو در اسناد",
+ "searchAccountsFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "fromDocNo": "از سند",
+  "toDocNo": "تا سند",
+  "accountCode": "کد حساب",
+  "floatAccountOne": "شناور 1",
+  "floatAccountTwo": "شناور 2",
+  "articleDescription": "شرح آرتیکل",
+  "refNum": "شماره عطف",
+  "refDate": "تاریخ عطف",
+  "center": "مرکز",
+  "fromSValue": "از مبلغ",
+  "toSValue": "تا مبلغ",
+  "sValueType": "نوع مبلغ",
+  "displayOrder": "ترتیب نمایش",
+  "docDescription": "شرح سند",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "docNumber": "شماره سند",
+  "debtorValue": "مبلغ بدهکار",
+  "creditorValue": "مبلغ بستانکار",
+  "print": "چاپ",
+  "confirm": "تایید",
+  "search": "جستجو",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "accCodeName": "عنوان حساب"
+ },
+ "searchAccountsGrid": {
+  "row": "ردیف",
+  "docNumber": "شماره سند",
+  "accountCode": "کد حساب",
+  "floatOne": "شناور 1",
+  "floatTwo": "شناور 2",
+  "refNumber": "شماره عطف",
+  "refDate": "تاریخ عطف",
+  "centerCode": "مرکز",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "show": "نمایش",
+  "articleDescription": "شرح آرتیکل",
+  "accCodeName": "عنوان حساب"
+ },
+ "accountCodeModal": {
+  "title": "لیست حساب ها",
+  "accountCode": "کد حساب",
+  "accName": "عنوان حساب",
+  "search": "جستجو"
+ },
+ "floatAccount": {
+  "title": "لیست حساب های شناور",
+  "personType": "نوع حساب",
+  "floatAccount": "نام حساب",
+  "search": "جستجو",
+  "code": "کد حساب"
+ }
+}

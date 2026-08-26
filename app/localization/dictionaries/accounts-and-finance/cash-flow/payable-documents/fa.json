@@ -1,0 +1,156 @@
+{
+ "title": "اسناد پرداختنی",
+ "returnCheckEventConfirmBoxMessage": "آیا از برگشت رویداد چک اطمینان دارید؟",
+ "docsFilters": {
+  "totalValue": "جمع کل",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "current": "جاری",
+  "notCurrent": "غیر جاری",
+  "checkState": "وضعیت چک",
+  "bankAcc": "حساب بانکی",
+  "supplier": "تامین کننده",
+  "checkSerialNo": "شماره چک",
+  "checkUniqueNo": "شناسه یکتای چک",
+  "sValue": "مبلغ",
+  "assignTo": "در وجه",
+  "regard": "بابت",
+  "print": "چاپ",
+  "title": "فیلتر های اسناد پرداختنی",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "search": "جستجو"
+ },
+ "docsGrid": {
+  "dueDate": "تاریخ سررسید",
+  "checkSerialNo": "شماره چک",
+  "checkUniqueNo": "شناسه یکتا",
+  "regard": "بابت",
+  "assignTo": "در وجه",
+  "checkState": "وضعیت",
+  "sValue": "مبلغ",
+  "actions": "عملیات",
+  "detail": "جزئیات",
+  "edit": "اصلاح",
+  "event": "رویداد",
+  "checkPrint": "چاپ چک",
+  "checkPaymentOrder": "دستور پرداخت"
+ },
+ "findSupplierModal": {
+  "title": "لیست تامین کنندگان",
+  "search": "جستجو"
+ },
+ "findSupplierGrid": {
+  "row": "ردیف",
+  "supplierName": "نام تامین کننده"
+ },
+ "newOrEditDocModal": {
+  "newTitle": "ایجاد سند پرداختنی",
+  "editTitle": "اصلاح سند پرداختنی",
+  "showTitle": "سند پرداختنی",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditDocForm": {
+  "dueDate": "تاریخ سررسید",
+  "checkSerialNo": "شماره چک",
+  "checkUniqueNo": "شناسه یکتا",
+  "bankAcc": "حساب بانکی",
+  "checkState": "وضعیت",
+  "sValue": "مبلغ",
+  "branchName": "نام شعبه",
+  "accNumber": "شماره حساب",
+  "assignor": "واگذار کننده",
+  "supplier": "تامین کننده",
+  "regard": "بابت",
+  "issueDate": "تاریخ صدور",
+  "comment": "توضیحات",
+  "nationalCode": "کد یا شناسه ملی",
+  "receiveCheck": "تحویل چک",
+  "article": "شرح آرتیکل",
+  "bedAccCode": "حساب بدهکار",
+  "besAccCode": "حساب بستانکار",
+  "accPersonOne": "شناور 1",
+  "accPersonTwo": "شناور 2",
+  "newDoc": "سند جدید صادر گردد",
+  "lastDoc": "به آخرین سند دریافت و پرداخت اضافه شود"
+ },
+ "checkEventsModal": {
+  "title": "رویداد های چک"
+ },
+ "checkEventsGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "event": "رویداد",
+  "comment": "توضیحات",
+  "userName": "نام کاربر",
+  "docNo": "شماره سند",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "doc": "سند",
+  "return": "برگشت"
+ },
+ "newOrEditCheckEventModal": {
+  "newTitle": "رویداد جدید چک",
+  "editTitle": "اصلاح رویداد چک",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditCheckEventForm": {
+  "eventType": "نوع رویداد",
+  "dateTime": "تاریخ و ساعت",
+  "comment": "شرح آرتیکل",
+  "bedAccCode": "حساب بدهکار",
+  "besAccCode": "حساب بستانکار",
+  "accPersonOne": "شناور 1",
+  "accPersonTwo": "شناور 2",
+  "newDoc": "سند جدید صادر گردد",
+  "lastDoc": "به آخرین سند دریافت و پرداخت اضافه شود"
+ },
+ "showDocModal": {
+  "title": "سند حسابداری"
+ },
+ "showDocInfo": {
+  "docNo": "شماره سند",
+  "docDate": "تاریخ سند",
+  "docType": "نوع سند"
+ },
+ "showDocDetails": {
+  "totalDebtor": "جمع بدهکار",
+  "totalCreditor": "جمع بستانکار"
+ },
+ "showDocGrid": {
+  "accCode": "کد حساب",
+  "accName": "نام حساب",
+  "floatOne": "شناور 1",
+  "floatTwo": "شناور 2",
+  "articleDetail": "شرح آرتیکل",
+  "refNo": "شماره عطف",
+  "refDate": "تاریخ عطف",
+  "center": "مرکز",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار"
+ },
+ "codesModal": {
+  "title": "کد",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "codesGrid": {
+  "code": "کدحساب",
+  "search": "جستجو",
+  "accountTitle": "عنوان حساب"
+ },
+ "personModal": {
+  "title": "اشخاص",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "personGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "search": "جستجو",
+  "personType": "نوع",
+  "code": "کد"
+ }
+}

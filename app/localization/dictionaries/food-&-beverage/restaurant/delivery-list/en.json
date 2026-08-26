@@ -1,0 +1,64 @@
+{
+ "title": "لیست تحویل",
+ "deliveryModal": {
+  "title": "ارسال و تحویل",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "deliveryFilters": {
+  "search": "جستجو",
+  "fromDate": "از تاریخ",
+  "subscriptionCode": "کد اشتراک",
+  "awaitingDelivery": "در انتظار ارسال",
+  "posted": "ارسال شده",
+  "delivered": "تحویل شده",
+  "returned": "برگشت داده شده"
+ },
+ "deliveryGrid": {
+  "date": "تاریخ",
+  "orderName": "سفارش",
+  "invoiceName": "صورتحساب",
+  "subscription": "اشتراک",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "referenceDate": "تاریخ و ساعت ارجاع",
+  "deliveryAgentName": "نام پیک",
+  "deliveryDate": "تاریخ و ساعت تحویل",
+  "actions": "عملیات",
+  "deliveryAgent": "پیک",
+  "show": "نمایش",
+  "delivery": "تحویل"
+ },
+ "deliveryForm": {
+  "deliveryDate": "تاریخ مراجعه",
+  "delivered": "تحویل شد",
+  "returned": "برگشت خورد",
+  "comment": "توضیحات"
+ },
+ "deliveryFormValidation": {
+  "dateErrorMessage": "تاریخ مراجعه را وارد کنید",
+  "commentErrorMessage": "توضیحات را وارد کنید"
+ },
+ "deliveryAgentsModal": {
+  "title": "انتخاب و تعیین پیک",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "deliveryAgentsGrid": {
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "attendanceDate": "تاریخ و ساعت حضور"
+ },
+ "findSubscriberModal": {
+  "title": "لیست مشترکین",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findSubscriberGrid": {
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی"
+ }
+}

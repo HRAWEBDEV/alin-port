@@ -1,0 +1,14 @@
+{
+ "title": "گروه بندی چاپ",
+ "row": "ردیف",
+ "name": "عنوان",
+ "printerAddress": "نام چاپگر",
+ "printCount": "تعداد نسخه چاپ",
+ "actions": "عملیات",
+ "edit": "اصلاح",
+ "delete": "حذف",
+ "modalTitle": "گروه چاپ",
+ "cancel": "انصراف",
+ "confirm": "تایید",
+ "deletePrintGroupMessage": "آیا از حذف گروه چاپ اطمینان دارید؟"
+}

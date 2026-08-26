@@ -1,0 +1,173 @@
+{
+ "title": "رک میزها",
+ "mergeWith": "ادغام شود با :",
+ "transferTableTo": "منتقل شود به :",
+ "noTablesFound": "میزی یافت نشد",
+ "allocateTabelSuccessMessage": "تخصیص سفارش با موفقیت انجام شد",
+ "updateTableStateTypeSuccessMessage": "وضعیت میز با موفقیت تغییر کرد",
+ "mergeTableSuccessMessage": "ادغام میز با موفقیت انجام شد",
+ "transferTableSuccessMessage": "انتقال میز با موفقیت انجام شد",
+ "rackFilters": {
+  "autoRefresh": "بروزرسانی خودکار",
+  "date": "تاریخ",
+  "saleTyoe": "نوع فروش",
+  "saleTime": "نوبت",
+  "salon": "سالن"
+ },
+ "rack": {
+  "newOrder": "سفارش جدید",
+  "changeTableState": "تغییر وضعیت میز",
+  "transferTable": "انتقال میز",
+  "mergeTable": "ادغام میز",
+  "orderDetail": "جزئیات سفارش",
+  "allocateOrder": "تخصیص سفارش",
+  "closeOrder": "بستن حساب",
+  "showOrdersList": "مشاهده سفارش"
+ },
+ "rackTools": {
+  "activeSelection": "حالت انتخاب فعال",
+  "rackHelp": "راهنمای رک",
+  "reload": "بروزرسانی مجدد",
+  "selectAll": "انتخاب همه",
+  "remove": "حذف",
+  "disableFilterList": "حذف تمامی فیلترها",
+  "deselectTables": "حذف میزهای انتخاب شده",
+  "changeSelectedTablesState": "تغییر وضعیت میزهای انتخاب شده",
+  "previewSales": "فروش عادی",
+  "previewFastSales": "فروش سریع",
+  "previewSendToKitchen": "ارسال به آشپزخانه",
+  "previewCashTurnover": "گردش صندوق",
+  "previewOpenOrder": "سفارشات باز",
+  "previewDailyLimit": "محدودیت فروش روزانه",
+  "previewCustomers": "مشتریان",
+  "previewCustomerAccount": "مانده حساب مشتریان",
+  "previewDeliveryList": "لیست ارسال",
+  "previewDeliveries": "صف نوبت پیک‌ها",
+  "previewClosedOrders": "سفارشات بسته شده",
+  "previewInvoices": "صورتحساب‌ها",
+  "previewSalesMenus": "منوهای فروش",
+  "previewContractMenus": "منوهای قراردادی",
+  "previewSubscribers": "مشترکین"
+ },
+ "rackHelp": {
+  "title": "راهنمای رک",
+  "outOfService": "خارج از سرویس",
+  "readyToService": "آماده سرویس",
+  "customer": "مشتری عادی",
+  "specialCustomer": "مشتری ویژه",
+  "guest": "مهمان اتاق",
+  "reservedTable": "میز رزرو شده",
+  "orderTimeState": "وضعیت",
+  "expiredTime": "انقضای تایم نرمال",
+  "normalTime": "تایم نرمال",
+  "VIP": "میز VIP",
+  "customerName": "مشتری",
+  "contractName": "قرارداد",
+  "guestName": "مهمان",
+  "saleTypeName": "نوع فروش",
+  "tableCapacity": "ظرفیت میز",
+  "roomLable": "شماره اتاق",
+  "tableOrders": "سفارش ها",
+  "tableHasMultiOrder": "بیشتر از یک سفارش دارد",
+  "printed": "پرینت شده"
+ },
+ "changeRoomStateKindModal": {
+  "title": "تغییر وضعیت اتاق",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "changeRoomStateKindGrid": {
+  "state": "وضعیت"
+ },
+ "changeRoomStateTypeModal": {
+  "title": "تغییر وضعیت ویژه اتاق",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "changeRoomStateTypeGrid": {
+  "state": "وضعیت"
+ },
+ "previewRoomStateModal": {
+  "title": "وضعیت اتاق",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "previewRoomStateGrid": {
+  "date": "تاریخ",
+  "room": "اتاق",
+  "roomStateGroup": "وضعیت اشغال",
+  "roomService": "وضعیت سرویس",
+  "specialRoomState": "وضعیت ویژه اتاق",
+  "checkingCheckoutState": "وضعیت چکین/چک اوت",
+  "customerGroup": "گروه مشتری"
+ },
+ "changeTableStateModal": {
+  "title": "تغییر وضعیت میز",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "changeTableStateGrid": {
+  "state": "وضعیت"
+ },
+ "transferTableModal": {
+  "title": "انتقال میز",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "transferTableForm": {
+  "table": "انتفال به میز"
+ },
+ "transferTableFormValidation": {
+  "requiredTable": "میز را انتخاب کنید"
+ },
+ "mergeTableModal": {
+  "title": "ادغام میز",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "mergeTableForm": {
+  "table": "ادغام با میز"
+ },
+ "mergeTableFormValidation": {
+  "requiredTable": "میز را انتخاب کنید"
+ },
+ "findTableModal": {
+  "title": "انتخاب میز",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findTableGrid": {
+  "tableNo": "شماره میز"
+ },
+ "orderDetail": {
+  "title": "نمایش اطلاعات سفارش"
+ },
+ "allocateTableModal": {
+  "title": "تخصیص سفارش",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "allocateTableForm": {
+  "orderNo": "شماره سفارش",
+  "tableNo": "شماره میز"
+ },
+ "allocateTableFormValidation": {
+  "requiredOrder": "سفارش را انتخاب کنید"
+ },
+ "findAllocatebleOrderModal": {
+  "title": "سفارشات قابل تخصیص",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findAllocatebleOrderGrid": {
+  "orderNo": "شماره سفارش",
+  "orderDate": "تاریخ سفارش",
+  "saleTime": "نوبت",
+  "saleType": "نوع",
+  "customerName": "مشتری",
+  "subscriberName": "مشترک"
+ },
+ "multiOrder": {
+  "title": "لیست سفارشات"
+ }
+}

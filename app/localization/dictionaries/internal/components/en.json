@@ -1,0 +1,60 @@
+{
+ "confirmBox": {
+  "confirm": "confirm",
+  "cancel": "cancel",
+  "title": "confirmation"
+ },
+ "MultiLanguageTextField": {
+  "persian": "persian",
+  "english": "english",
+  "turkish": "turkish",
+  "arabic": "arabic"
+ },
+ "FileTextField": {
+  "preview": "preview",
+  "chooseFile": "chooseFile",
+  "sizeLimitError": "file size less than "
+ },
+ "ProfileImagePicker": {
+  "preview": "preview",
+  "chooseFile": "chooseFile",
+  "sizeLimitError": "file size less than "
+ },
+ "ImageCarousel": {
+  "next": "next",
+  "prev": "prev",
+  "title": "preview"
+ },
+ "NoItemFound": {
+  "message": "no data found"
+ },
+ "BreadCrumb": {
+  "return": "return",
+  "reload": "reload"
+ },
+ "GridCustomToolbar": {
+  "new": "new",
+  "reload": "reload",
+  "delete": "delete"
+ },
+ "PanelNavigation": {
+  "search": "search",
+  "openNav": "open menu",
+  "closeNav": "close menu",
+  "nothingFound": "nothing found"
+ },
+ "PanelHeaderTools": {
+  "home": "home",
+  "changeLanguage": "change language",
+  "requests": "requests",
+  "quickAccess": "quickAccess",
+  "changeTheme": "change theme",
+  "noItemFound": "nothing found",
+  "phonebook": "phonebook"
+ },
+ "PanelHeaderProfile": {
+  "darkMode": "dark mode",
+  "setting": "setting",
+  "logOut": "log out"
+ }
+}

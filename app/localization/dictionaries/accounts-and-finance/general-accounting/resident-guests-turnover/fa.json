@@ -1,0 +1,26 @@
+{
+ "title": "گردش جاری مهمانان مقیم",
+ "datePeriodError": "تاریخ شروع باید از تاریخ پایان کوچکتر باشد",
+ "residentGuestsFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "print": "چاپ ",
+  "summery": "خلاصه",
+  "detail": "مشروح",
+  "fulldetail": "خیلی مشروح"
+ },
+ "residentGuestsGrid": {
+  "noItemFound": "آیتمی یافت نشد",
+  "row": "ردیف",
+  "name": "شرح",
+  "turnover": "گردش حساب",
+  "remain": "مانده",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار"
+ },
+ "residentGuestsDetails": {
+  "remained": "مانده",
+  "totalDebtor": "جمع بدهکار",
+  "totalCreditor": "جمع بستانکار"
+ }
+}

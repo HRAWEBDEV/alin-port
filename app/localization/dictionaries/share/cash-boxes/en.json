@@ -1,0 +1,66 @@
+{
+ "title": "صندوق ها",
+ "programName": "نام زیرسیستم",
+ "saveSnackbarMessage": "با موفقیت اضافه شد",
+ "updateSnackbarMessage": "با موفقیت ویرایش شد",
+ "deleteSnackbarMessage": "با موفقیت حذف شد",
+ "deleteConfirmBoxMessage": "آیا از حذف این صندوق اطمینان دارید؟",
+ "gridInfo": {
+  "cashName": "نام صندوق",
+  "programName": "نام برنامه",
+  "start": "شروع",
+  "end": "پایان",
+  "accCodeId": "کد حساب",
+  "accPersonId1": "شخص اول",
+  "accPersonId2": "شخص دوم",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "cashier": "صندوقدار",
+  "shift1": "شیفت 1",
+  "shift2": "شیفت 2",
+  "shift3": "شیفت 3",
+  "shift4": "شیفت 4",
+  "accounting": "حسابداری"
+ },
+ "newOrEditModal": {
+  "editCash": "اصلاح صندوق",
+  "newCash": "ایجاد صندوق",
+  "schema": {
+   "programNameMessage": "نام زیرسیستم را انتخاب کنید",
+   "titleMessage": "عنوان را وارد کنید",
+   "timeMessage": "ساعت را وارد کنید",
+   "invalidTimeMessage": "ساعت پایان بعد از ساعت شروع باشد"
+  },
+  "form": {
+   "cashName": "نام صندوق",
+   "programName": "نام زیرسیستم",
+   "accCodeId": "کد حساب",
+   "accPersonId1": "شخص اول",
+   "accPersonId2": "شخص دوم",
+   "shifts": {
+    "shift1": "شیفت اول",
+    "shift2": "شیفت دوم",
+    "shift3": "شیفت سوم",
+    "shift4": "شیفت چهارم",
+    "startTime": "ساعت شروع",
+    "endTime": "ساعت پایان"
+   }
+  },
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "cashiersModal": {
+  "title": "انتخاب صندوقدار",
+  "selectedCashierErrorMessage": "انتخاب حداقل یک صندوقدار الزامی است",
+  "saveCashBoxCashiersMessage": "با موفقیت ذخیره شد",
+  "grid": {
+   "gridInfo": {
+    "row": "ردیف",
+    "cashierName": "نام صندوقدار"
+   }
+  },
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

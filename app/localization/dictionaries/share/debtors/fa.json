@@ -1,0 +1,25 @@
+{
+ "title": "بدهکاران",
+ "totalRemained": "جمع مانده",
+ "debtorsFilters": {
+  "program": "زیرسیستم",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "customer": "مشتری",
+  "search": "سرچ",
+  "print": "چاپ"
+ },
+ "debtorsGrid": {
+  "customerCode": "کد مشتری",
+  "customerName": "مشتری",
+  "accRemained": "مانده حساب"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "code": "کد",
+  "customerName": "مشتری"
+ }
+}

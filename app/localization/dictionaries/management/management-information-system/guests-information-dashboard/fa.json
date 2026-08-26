@@ -1,0 +1,22 @@
+{
+ "title": "اطلاعات مهمان",
+ "viewMore": "مشاهده بیشتر",
+ "search": "جستجو",
+ "noItemFound": "اطلاعاتی یافت نشد",
+ "guestsFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ"
+ },
+ "reload": "بروزرسانی مجدد",
+ "ageGroups": "گروه‌های سنی",
+ "guestsGender": "جنسیت مهمان",
+ "totalGuests": "تعداد کل مهمان",
+ "domesticGuest": "مهمان ایرانی",
+ "foreignGuest": "مهمان غیر‌ایرانی",
+ "bedOccupancyRate": "درصد اشغال تخت",
+ "newGuests": "مهمان جدید",
+ "loyalGuests": "مهمان وفادار",
+ "guestsCountry": "مبدا مهمانان ایرانی",
+ "guestsNationality": "ملیت مهمانان غیرایرانی",
+ "guestsMonthlyCount": "تعداد مهمان در هرماه"
+}

@@ -1,0 +1,45 @@
+{
+ "title": "سفارشات مراکز",
+ "cancelOrderConfirmMessage": "آیا از ابطال این سفارش اطمینان دارید؟",
+ "banquetOrderFilters": {
+  "title": "فیلترهای سفارش",
+  "search": "جستجو",
+  "program": "نام مرکز",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "customer": "مشتری",
+  "removeFilters": "حذف تمامی فیلترها",
+  "filters": "نمایش فیلترها",
+  "current": "جاری",
+  "archive": "بایگانی"
+ },
+ "banquetOrderGrid": {
+  "date": "تاریخ",
+  "orderNo": "شماره",
+  "dailyNo": "سریال روزانه",
+  "orderType": "نوع",
+  "saleType": "نوع فروش",
+  "customerName": "نام مشتری",
+  "saleTime": "نوبت",
+  "tableNo": "میز",
+  "payable": "مبلغ",
+  "payment": "نقدی",
+  "actions": "عملیات",
+  "preview": "نمایش",
+  "totalValue": "غیرنقدی",
+  "cancel": "ابطال",
+  "orderCenterPrint": "چاپ سفارشات مراکز",
+  "name": "نام و نام خانوادگی"
+ },
+ "findCustomerModal": {
+  "title": "انتخاب مشتری",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findCustomerGrid": {
+  "customerCode": "کد مشتری",
+  "brand": "نام تجاری",
+  "customerType": "نوع مشتری",
+  "market": "بازار"
+ }
+}

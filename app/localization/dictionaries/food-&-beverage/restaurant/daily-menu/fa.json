@@ -1,0 +1,77 @@
+{
+ "title": "منوی روزانه",
+ "cancelConfirmBoxMessage": "آیا از حذف منوی روزانه مطمئن هستید؟",
+ "cancelRecipteConfirmBoxMessage": "آیا از حذف مشتری مطمئن هستید؟",
+ "newDailyMenuModal": {
+  "date": "تاریخ",
+  "itemMenu": "عنوان غذا",
+  "price": "قیمت",
+  "itemComment": "توضیحات",
+  "cancel": "برگشت",
+  "confirm": "تایید",
+  "editTitle": "ویرایش منوی روزانه",
+  "addTitle": "ایجاد منوی روزانه جدید"
+ },
+ "findItemProgramModal": {
+  "row": "ردیف",
+  "itemName": "نام آیتم فروش",
+  "title": "لیست آیتم های فروش",
+  "cancel": "برگشت",
+  "confirm": "تایید",
+  "search": "جستجو"
+ },
+ "dailyMenuGrid": {
+  "date": "تاریخ",
+  "itemCode": "کد",
+  "name": "عنوان",
+  "price": "قیمت",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "limit": "محدودیت",
+  "delete": "حذف"
+ },
+ "findCustomerGrids": {
+  "row": "ردیف",
+  "title": "لیست مشتریان",
+  "customerName": "نام مشتری",
+  "search": "جستجو"
+ },
+ "limitModal": {
+  "title": "مشتریان مجاز",
+  "customerCode": "کد مشتری",
+  "customerName": "نام مشتری",
+  "maxCount": "حداکثر",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "newlimitModal": {
+  "addTitle": "ایجادمشتری مجاز جدید",
+  "editTitle": "ویرایش  مشتری مجاز",
+  "customer": "مشتری",
+  "maxCount": "حداکثر",
+  "cancel": "برگشت",
+  "confirm": "تایید"
+ },
+ "dailyMenuFilters": {
+  "date": "تاریخ"
+ },
+ "findDailyMenuCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findDailyMenuCustomerGrid": {
+  "customerCode": "کد مشتری",
+  "brand": "نام تجاری",
+  "customerType": "نوع مشتری",
+  "market": "بازار",
+  "commissionRate": "درصد کمیسیون",
+  "nameOrLegalName": "نام حقیقی یا حقوقی",
+  "select": "انتخاب",
+  "show": "نمایش",
+  "fullName": "نام و نام خانوادگی"
+ }
+}

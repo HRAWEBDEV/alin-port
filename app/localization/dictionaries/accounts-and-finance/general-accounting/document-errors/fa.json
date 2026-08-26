@@ -1,0 +1,37 @@
+{
+ "title": "خطاهای اسناد",
+ "checkSuccessMessage": "بررسی مجدد خطاهای اسناد با موفقیت انجام شد",
+ "documentErrorsFilter": {
+  "checkErrors": "بررسی مجدد خطا",
+  "errorType": "نوع خطا",
+  "year": "سال مالی"
+ },
+ "documentErrorsGrid": {
+  "row": "ردیف",
+  "docNo": "شماره سند",
+  "errorTypeName": "عنوان خطا",
+  "showInfo": "مشاهده",
+  "date": "تاریخ سند"
+ },
+ "newDocumentErrorsModal": {
+  "modalTitle": "بررسی مجدد خطاهای اسناد",
+  "docType": "نوع سند",
+  "docNature": "ماهیت سند",
+  "docState": "وضعیت سند",
+  "fromCode": "از سند",
+  "toCode": "تا سند",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "progress": "انجام شده"
+ },
+ "errorCheckSchema": {
+  "fromCode": "شماره را وارد کنید",
+  "toCode": " شماره را وارد کنید",
+  "docStateInvalid": "وضعیت سند انتخابی اشتباه است",
+  "docState": "وضعیت سند را انتخاب نمایید",
+  "docNatureInvalid": "ماهیت سند انتخابی اشتباه است",
+  "docNature": "ماهیت سند را انتخاب نمایید",
+  "docType": "نوع سند را انتخاب نمایید",
+  "docTypeInValid": "نوع سند انتخابی اشتباه است"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "title": "چک لیست وظایف روزانه",
+ "editSuccessMessage": "یادداشت با موفقیت ویرایش شد",
+ "addSuccessMessage": "یادداشت با موفقیت ثبت شد",
+ "deleteSuccessMessage": "یادداشت با موفقیت حذف شد",
+ "cancelConfirmBoxMessage": "آیا از حذف این یادداشت اطمینان دارید؟",
+ "checkListFilter": {
+  "maid": "خانه دار",
+  "date": "تاریخ",
+  "firstTurn": "نوبت اول",
+  "secondTurn": "نوبت دوم",
+  "thirdTurn": "نوبت سوم",
+  "roomType": "نوع اتاق"
+ },
+ "gridInfo": {
+  "roomNo": "شماره اتاق",
+  "maidOccupied": "اشغال",
+  "maidReady": "آماده سرویس",
+  "maidClean": "نظافت شده",
+  "maidOutOfService": "نیاز به سرویس",
+  "maidOutOfOrder": "خارج از سرویس",
+  "maidHouseUse": "مزاحم نشوید",
+  "dnd": "غیرتجاری",
+  "sleptOut": "بدون خواب",
+  "lightLuggage": "کم توشه",
+  "noLuggage": "بی توشه",
+  "actions": "عملیات",
+  "onNote": "یادداشت"
+ },
+ "gridInfoNoteList": {
+  "row": "ردیف",
+  "name": "نام ",
+  "lastName": "نام خانوادگی ",
+  "comment": "یادداشت",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "dailyListModal": {
+  "title": "یادداشت های روزانه"
+ },
+ "Modal": {
+  "editTitle": "ویرایش یادداشت",
+  "addTitle": "افزودن یادداشت",
+  "comment": "یادداشت",
+  "cancel": "برگشت",
+  "confirm": "تایید"
+ }
+}

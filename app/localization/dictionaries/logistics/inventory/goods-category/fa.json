@@ -1,0 +1,75 @@
+{
+ "title": "گروه بندی مواد و کالاها",
+ "addGroupSuccessMessage": "گروه با موفقیت اضافه شد",
+ "editGroupSuccessMessage": "گروه با موفقیت ویرایش شد",
+ "removeGroupSuccessMessage": "گروه با موفقیت حذف شد",
+ "removeGroupCofirmMessage": "آیا از حذف این آیتم اطمینان دارید؟",
+ "defaultCategoriesMessage": "آیا از ایجاد گروه بندی پیشفرض کالاها اطمینان دارید؟",
+ "actions": {
+  "search": "جستجو",
+  "preview": "نمایش از",
+  "addLead": "افزودن سرگروه",
+  "addGroup": "افزودن گروه",
+  "addSub": "افزودن زیرگروه",
+  "actions": "عملیات",
+  "reload": "بروزرسانی",
+  "expandAll": "بازکردن همه",
+  "collapseAll": "بستن همه",
+  "defaultInsertion": "گروه بندی پیشفرض"
+ },
+ "goodsGrid": {
+  "lead": "سرگروه",
+  "group": "گروه",
+  "sub": "زیرگروه",
+  "code": "کد",
+  "title": "عنوان",
+  "addSubGategory": "افزودن زیرمجموعه",
+  "edit": "ویرایش",
+  "remove": "حذف",
+  "addGood": "افزودن کالا"
+ },
+ "leadModal": {
+  "addTitle": "افزودن سرگروه",
+  "editTitle": "ویرایش سرگروه",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "leadForm": {
+  "code": "کد",
+  "title": "عنوان"
+ },
+ "groupModal": {
+  "addTitle": "افزودن گروه",
+  "editTitle": "ویرایش گروه",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "groupForm": {
+  "lead": "سرگروه",
+  "title": "عنوان",
+  "leadCode": "کد سرگروه",
+  "code": "کد"
+ },
+ "subModal": {
+  "addTitle": "افزودن زیرگروه",
+  "editTitle": "ویرایش زیرگروه",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "subForm": {
+  "lead": "سرگروه",
+  "title": "عنوان",
+  "group": "گروه",
+  "leadCode": "کد سرگروه",
+  "groupCode": "کد گروه",
+  "code": "کد"
+ },
+ "formValidation": {
+  "requiredLead": "سرگروه را انتخاب کنید",
+  "requiredGroup": "گروه را انتخاب کنید",
+  "requiredTitle": "عنوان را وارد کنید",
+  "requiredCode": "کد صحیح نمی باشد",
+  "validCodeRange": "تعداد ارقام مجاز کد: ",
+  "noLeadingZeroCode": "با رقم صفر شروع نشود"
+ }
+}

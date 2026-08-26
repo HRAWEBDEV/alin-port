@@ -1,0 +1,59 @@
+{
+ "title": "آمار اشغال",
+ "currentYear": "امسال",
+ "prevYear": "پارسال",
+ "month": "ماه",
+ "dashboardFilters": {
+  "year": "سال",
+  "marketLead": "سرگروه بازار",
+  "market": "بازار",
+  "marketSubGroup": "زیرگروه بازار",
+  "customer": "مشتری",
+  "reload": "بروزرسانی مجدد",
+  "preview": "نمایش",
+  "confirmed": "محقق شده",
+  "waiting": "قابل انتظار",
+  "nowAndFuture": "حال و آینده"
+ },
+ "occupancyRate": {
+  "title": "درصد اشغال",
+  "enTitle": "occupancy rate",
+  "yearlyRevenueAverage": "میانگین سالیانه",
+  "prevMonth": "ماه قبل",
+  "nextMonth": "ماه بعد"
+ },
+ "ADR": {
+  "title": "میانگین نرخ اتاق",
+  "enTitle": "ADR"
+ },
+ "roomRevenue": {
+  "title": "درآمد اتاق",
+  "enTitle": "Room Revenue"
+ },
+ "bookingType": {
+  "title": "نوع رزرو برحسب درصد",
+  "enTitle": "booking type",
+  "walkin": "واکین",
+  "telephone": "تلفن",
+  "website": "وب‌‌سایت",
+  "webService": "وب سرویس",
+  "other": "سایر"
+ },
+ "occupiedRooms": {
+  "title": "اتاق اشغال",
+  "enTitle": "occupied rooms"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام تجاری",
+  "customerTypeName": "نوع",
+  "name": "نام حقیقی یا حقوقی",
+  "show": "نمایش"
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "title": "رزرو های ورودی",
+ "cancel": "بازگشت",
+ "reserveChargeConfirmBoxMessage": "آیا نسبت به شارژ رزرو اطمینان دارید؟",
+ "noShowConfirmBoxMessage": "آیا از نوشو کردن اتاق اطمینان دارید؟",
+ "completeRoomAllocationWarning": "به همه ی روزها اتاق تخصیص داده نشده است",
+ "removeRoomAllocationConfirm": "آیا از حذف اتاق اطمینان دارید؟",
+ "changeRoomConfirmBoxMsgPartOne": "اتاق رزرو شده از نوع",
+ "changeRoomConfirmBoxMsgPartTwo": "می باشد آیا نسبت به شارژ آن در اتاق",
+ "changeRoomConfirmBoxMsgPartThree": "اطمینان دارید ؟",
+ "groupChargeConfirmMessage": "آیا از انجام عملیات شارژ گروهی اطمینان دارید؟",
+ "reservesFilters": {
+  "arrivalDate": "تاریخ ورود",
+  "customerName": "نام مشتری",
+  "search": "جستجو",
+  "roomType": "نوع اتاق",
+  "withRoomNo": "با شماره اتاق",
+  "withoutRoomNo": "بی شماره اتاق",
+  "notCharged": "شارژ نشده",
+  "charged": "شارژ شده",
+  "noShow": "No-Show",
+  "canceled": "ابطال شده",
+  "print": "چاپ",
+  "groupCharge": "شارژ گروهی"
+ },
+ "reservesGrid": {
+  "reserveNo": "شماره رزرو",
+  "roomLabel": "اتاق",
+  "folioNo": "شماره پذیرش",
+  "roomType": "نوع اتاق",
+  "customerName": "نام مشتری",
+  "reservatore": "رزرو کننده",
+  "noShow": "No-Show",
+  "canceled": "ابطال شده",
+  "actions": "عملیات",
+  "roomAllocated": "تخصیص اتاق",
+  "reserveCharge": "شارژ رزرو",
+  "reserveCancelation": "لغو رزرو",
+  "previewReserve": "رزرو",
+  "nights": "مدت",
+  "comment": "توضیحات",
+  "earlyCheckin": "نیم شارژ ورود",
+  "lateCheckout": "نیم شارژ خروج",
+  "extraBedCount": "تخت اضافه"
+ },
+ "reservesDetails": {
+  "withRoomNo": "با شماره اتاق",
+  "withoutRoomNo": "بی شماره اتاق",
+  "notCharged": "شارژ نشده",
+  "charged": "شارژ شده",
+  "noShow": "No-Show",
+  "canceled": "ابطال شده",
+  "notChargedFromDaysGone": "شارژ نشده از روزهای قبل",
+  "totalArrivalReserves": "جمع رزروهای ورودی",
+  "totalReservesAndResidents": "جمع ورودی و مقیم"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "code": "کد",
+  "customerName": "نام تجاری"
+ },
+ "noShowModal": {
+  "title": "نوشو کردن اتاق های یک رزرو",
+  "reserveNo": "شماره رزرو",
+  "customerName": "نام مشتری"
+ },
+ "noShowGrid": {
+  "date": "تاریخ",
+  "guestName": "نام مهمان",
+  "roomType": "نوع اتاق",
+  "roomPrice": "قیمت اتاق",
+  "changeState": "تغییر وضعیت"
+ },
+ "editPriceModal": {
+  "title": "اصلاح قیمت اتاق",
+  "roomPrice": "قیمت اتاق",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "roomAllocationModal": {
+  "title": "تخصیص اتاق",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "roomAllocationForm": {
+  "reserveNo": "شماره رزرو",
+  "checkinDate": "تاریخ ورود",
+  "nights": "تعداد شب اقامت",
+  "reserveRoomType": "نوع اتاق رزرو شده",
+  "roomType": "نوع اتاق",
+  "roomLabel": "شماره اتاق"
+ },
+ "roomAllocationGrid": {
+  "date": "تاریخ",
+  "roomNo": "شماره اتاق"
+ },
+ "findRoomModal": {
+  "title": "انتخاب اتاق",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ }
+}

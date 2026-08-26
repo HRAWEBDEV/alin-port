@@ -1,0 +1,39 @@
+{
+ "sections": {
+  "baseInfo": "Base info",
+  "personalInfo": "Personal info",
+  "employmentInfo": "Employment info",
+  "jobInfo": "Job & insurance info",
+  "bankInfo": "Bank info",
+  "militaryEducation": "Military & education",
+  "contactInfo": "Contact info"
+ },
+ "required": "This field is required",
+ "hr": {
+  "lengthHint": "Should be {n} digits"
+ },
+ "dependents": {
+  "title": "Dependents list",
+  "guardianName": "Guardian name",
+  "personnelCode": "Personnel code",
+  "filtersTitle": "Filters",
+  "filters": "Filters",
+  "removeFilters": "Remove filters",
+  "excel": "Excel",
+  "pdf": "PDF",
+  "dependentStatus": "Dependency status",
+  "relation": "Relation",
+  "gender": "Gender",
+  "nationalCode": "National code",
+  "firstName": "First name",
+  "lastName": "Last name",
+  "birthDate": "Birth date",
+  "status": "Status",
+  "changeStatus": "Change status",
+  "addTitle": "Add dependent",
+  "editTitle": "Edit dependent",
+  "nationalOrUniversalCode": "National / universal code",
+  "underSponsorship": "Under sponsorship",
+  "outOfSponsorship": "Out of sponsorship"
+ }
+}

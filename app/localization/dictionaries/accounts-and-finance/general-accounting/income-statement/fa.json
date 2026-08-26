@@ -1,0 +1,30 @@
+{
+ "title": "صورت سود و زیان",
+ "incomeStatementFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "accLevel": "سطح حساب",
+  "kLevel": "کل",
+  "mLevel": "معین",
+  "tLevel": "تفصیلی",
+  "numbers": "ارقام",
+  "rial": "ریال",
+  "thousandRials": "هزار ریال",
+  "millionRials": "میلیون ریال",
+  "final": "اسناد قطعی",
+  "general": "اسناد عادی",
+  "draft": "اسناد پیش‌نویس",
+  "openingDocs": "افتتاحیه",
+  "closingDocs": "اختتامیه",
+  "closingNonPermanentDoc": "بستن حساب‌ها",
+  "adjustmentAndClassification": "طبقه‌بندی",
+  "print": "چاپ",
+  "search": "تایید"
+ },
+ "incomeStatementReport": {
+  "company": "شرکت",
+  "specialStocks": "سهامی خاص",
+  "note": "یادداشت",
+  "year": "سال"
+ }
+}

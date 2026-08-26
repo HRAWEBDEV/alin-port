@@ -1,0 +1,94 @@
+{
+ "title": "انبارگردانی",
+ "editRecountSuccessMessage": "انبارگردانی با موفقیت ویرایش شد",
+ "addRecountSuccessMessage": "انبارگردانی با موفقیت ثبت شد",
+ "deleteRecountConfirmBoxMessage": "آیا از حذف این انبارگردانی اطمینان دارید؟",
+ "deleteRecountSuccessMessage": "انبارگردانی با موفقیت حذف شد",
+ "cancelDeleteRecountSuccessMessage": "با توجه به بسته بودن این انبارگردانی، شما مجوز حذف آن را ندارید",
+ "updateRecountItemConfirmBoxMessage": "آیا از ثبت تغییرات این کالا اطمینان دارید؟",
+ "deleteRecountItemConfirmBoxMessage": "آیا از حذف این کالا در انبارگردانی اطمینان اطمینان دارید؟",
+ "updateRecountItemSuccessMessage": "تغییرات با مووفقیت ثبت شد",
+ "cancelUpdateRecountItemSuccessMessage": "با توجه به بسته بودن این انبارگردانی، شما مجوز تغییرات  را ندارید",
+ "deleteRecountItemSuccessMessage": "حذف با موفقیت ثبت شد",
+ "cancelDeleteRecountItemSuccessMessage": "با توجه به بسته بودن این انبارگردانی، شما مجوز حذف  را ندارید",
+ "errorUpdateRecountItemMessage": "لطفا مقدار تایید شده را انتخاب نمایید",
+ "closeRecountConfirmBoxMessage": "آیا از بستن این انبارگردانی اطمینان دارید؟",
+ "closeRecountSuccessMessage": "انبارگردانی با موفقیت بسته شد",
+ "cancelCloseRecountMessage": "انبارگردانی قبلا بسته شده است",
+ "errorselectedConfrimMessege": "مقدار انتخابی تایید شده وجود ندارد",
+ "warehouseHandlingFilter": {
+  "warehouse": "عنوان انبارگردانی",
+  "headGroup": "سرگروه کالا",
+  "goods": "کد گروه کالا",
+  "sumitbtn": "ثبت کسورات و پایان انبارگردانی",
+  "closedTooltip": "انبارگردانی بسته می باشدو شما اجازه ثبت و تغییر ندارید",
+  "excel": "اکسل",
+  "print": "چاپ"
+ },
+ "findGoodsGrid": {
+  "code": "کد کالا",
+  "name": "نام",
+  "activeInventory": "میزان موجودی",
+  "itemScaleName": "واحد"
+ },
+ "findGoodsModal": {
+  "title": "لیست کالا ها",
+  "confirm": "تایید",
+  "cancel": "برگشت"
+ },
+ "findListModal": {
+  "title": "لیست انبارگردانی",
+  "confirm": "تایید",
+  "cancel": "برگشت"
+ },
+ "findListGrid": {
+  "row": "ردیف",
+  "name": "نام",
+  "actions": "عملیات ",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "state": "بسته شده"
+ },
+ "warehouseModalSchema": {
+  "requiredHeadGroup": "سرگروه را انتخاب کنید",
+  "warehouse": "انباری برای ذخیره انتخاب نشده است",
+  "name": "عنوان را وارد کنید"
+ },
+ "findHeadGroupGrid": {
+  "row": "ردیف",
+  "name": "نام"
+ },
+ "findHeadGroupModal": {
+  "title": "لیست سرگروه ها",
+  "confirm": "تایید",
+  "cancel": "برگشت"
+ },
+ "warehouseHandlingModal": {
+  "editTitle": "ویرایش انبارگردانی",
+  "addTitle": "انبارگردانی جدید",
+  "warehouse": "انبار",
+  "headGroup": "سرگروه کالا",
+  "all": "همه",
+  "selective": "سرگروه ها",
+  "name": "عنوان",
+  "cancel": "برگشت",
+  "confirm": "تایید"
+ },
+ "warehouseHanlingGrid": {
+  "code": "کد کالا",
+  "itemName": "نام کالا",
+  "amount": "مقدار",
+  "scale": "واحد",
+  "firstCounting": "شمارش اول",
+  "secondCounting": "شمارش دوم",
+  "thirdCounting": "شمارش سوم",
+  "verified": "تایید شده",
+  "actions": "عملیات ",
+  "edit": "تایید",
+  "delete": "حذف"
+ },
+ "recountListFilters": {
+  "all": "همه",
+  "active": "انبارگردانی باز"
+ }
+}

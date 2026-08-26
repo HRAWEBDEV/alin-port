@@ -1,0 +1,22 @@
+{
+ "title": "درآمد خانه داری و مینی بار",
+ "revenueFilters": {
+  "date": "تاریخ",
+  "room": "اتاق",
+  "revenueType": "نوع درآمد",
+  "summaryReport": "خلاصه",
+  "detailedReport": "مشروح"
+ },
+ "revenueGrid": {
+  "date": "تاریخ",
+  "roomNo": "شماره اتاق",
+  "registerNo": "شماره پذیرش",
+  "title": "عنوان",
+  "amount": "تعداد",
+  "price": "قیمت",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع"
+ }
+}

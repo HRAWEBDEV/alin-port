@@ -1,0 +1,12 @@
+{
+ "cancelOrderModal": {
+  "cancelOrder": "لغو سفارش",
+  "orderNo": "شماره سفارش",
+  "orderDate": "تاریخ سفارش",
+  "saleType": "نوع فروش",
+  "sValue": "مبلغ",
+  "cancelOrderReason": "علت لغو سفارش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

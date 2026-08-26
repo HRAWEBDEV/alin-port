@@ -1,0 +1,29 @@
+{
+ "title": "Accounting Vault Control",
+ "filters": {
+  "date": "Date",
+  "subSystem": "Sub System",
+  "payType": "Payment Type",
+  "cashier": "Cashier",
+  "print": "Print",
+  "excel": "Excel",
+  "reload": "Reload"
+ },
+ "vaultControlGrid": {
+  "noItemFound": "No item found",
+  "time": "Time",
+  "description": "Description",
+  "payType": "Payment Type",
+  "refNo": "Reference No",
+  "refDate": "Reference Date",
+  "bankName": "Bank Name",
+  "receive": "Receive",
+  "payment": "Payment"
+ },
+ "details": {
+  "totalCount": "Total Count",
+  "totalReceive": "Total Receive",
+  "totalPayment": "Total Payment",
+  "remained": "Balance"
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "title": "فروش گارانتی",
+ "deleteReserveGuestMessage": "آیا از حذف مهمان رزرو اطمینان دارید؟",
+ "guaranteedSaleFilters": {
+  "fromDate": "از تاریخ",
+  "customer": "مشتری",
+  "reserveNo": "شماره رزرو",
+  "roomType": "نوع اتاق",
+  "roomNo": "شماره اتاق",
+  "newReserve": "رزرو جدید",
+  "issueInvoice": "صدور صورتحساب"
+ },
+ "guaranteedSaleGrid": {
+  "reserveNo": "شماره رزرو",
+  "customer": "مشتری",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "roomType": "نوع اتاق",
+  "roomNo": "شماره اتاق",
+  "actions": "عملیات",
+  "reserve": "رزرو",
+  "attendance": "اعلام حضور",
+  "occuipiedTable": "جدول اشغال",
+  "registered": "پذیرش شده",
+  "invoice": "صورتحساب"
+ },
+ "guaranteedSaleFoliosModal": {
+  "title": "پذیرش های رزرو گارانتی"
+ },
+ "guaranteedSaleFoliosFilters": {
+  "reserveNo": "شماره رزرو",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "customer": "مشتری",
+  "roomType": "نوع اتاق",
+  "roomNo": "شماره اتاق",
+  "print": "چاپ"
+ },
+ "guaranteedSaleFoliosGrid": {
+  "folioNo": "شماره پذیرش",
+  "name": "نام و نام خانوادگی",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "amount": "تعداد",
+  "actions": "عملیات",
+  "folio": "فولیو",
+  "invoice": "صورتحساب"
+ },
+ "guaranteedSaleGuestsModal": {
+  "title": "اعلام حضور مهمانان رزرو گارانتی"
+ },
+ "guaranteedSaleGuestsFilters": {
+  "reserveNo": "شماره رزرو",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "customer": "مشتری",
+  "roomType": "نوع اتاق",
+  "roomNo": "شماره اتاق"
+ },
+ "guaranteedSaleGuestsGrid": {
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "checkinDate": "تاریخ ورود",
+  "nights": "مدت اقامت",
+  "amount": "تعداد",
+  "nationalCode": "کد ملی",
+  "phoneNo": "شماره تماس",
+  "attendanceDate": "تاریخ اعلام",
+  "invalidNights": "خروج مهمان باید در بازه رزرو باشد",
+  "invalidDateRange": "بازه انتخابی اعلام حضور شده است",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "guestModal": {
+  "newTitle": "ثبت اعلام حضور مهمان",
+  "editTitle": "اصلاح اعلام حضور مهمان",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "occuipiedTableModal": {
+  "title": "جدول اشغال رزرو گارانتی",
+  "year": "سال",
+  "month": "ماه"
+ },
+ "occuipiedDayInfo": {
+  "guestFullName": "مهمان",
+  "stayDays": "مدت اقامت",
+  "contactNo": "شماره تماس",
+  "arrivalDateTimeOffset": "تاریخ ورود"
+ }
+}

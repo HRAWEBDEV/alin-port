@@ -1,0 +1,41 @@
+{
+ "title": "گردش مالی روزانه",
+ "guestAccountFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "print": "چاپ"
+ },
+ "guestAccountGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "partialValue": "جز",
+  "mValue": "معین",
+  "kValue": "کل",
+  "actions": "عملیات",
+  "costCenter": "مراکز",
+  "detail": "جزئیات"
+ },
+ "accountCentersModal": {
+  "title": "ریز گردش زیر حساب های جاری مهمان مقیم به تفکیک مراکز",
+  "print": "چاپ"
+ },
+ "accountCentersGrid": {
+  "row": "ردیف",
+  "centerName": "نام مرکز",
+  "sValue": "مبلغ",
+  "detail": "جزئیات"
+ },
+ "accountDetialModal": {
+  "title": "ریز گردش زیر حساب های جاری مهمان مقیم",
+  "print": "چاپ",
+  "totalValue": "جمع کل"
+ },
+ "accountDetialGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "folioNo": "شماره پذیرش",
+  "roomLabel": "شماره اتاق",
+  "centerName": "نام مرکز",
+  "sValue": "مبلغ"
+ }
+}

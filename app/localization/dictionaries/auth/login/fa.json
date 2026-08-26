@@ -1,0 +1,11 @@
+{
+ "title": "ورود",
+ "username": "نام کاربری",
+ "password": "رمز عبور",
+ "confirm": "ورود",
+ "forgotPassword": "فراموشی رمز عبور",
+ "validation": {
+  "requiredUsername": "نام کاربری را وارد کنید",
+  "requiredPassword": "رمز عبور را وارد کنید"
+ }
+}

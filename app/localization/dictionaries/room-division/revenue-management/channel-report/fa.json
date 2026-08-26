@@ -1,0 +1,36 @@
+{
+ "title": "کانال های فروش",
+ "channelFilters": {
+  "channelName": "کانال فروش",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "customer": "مشتری",
+  "search": "جستجو",
+  "roomType": "نوع اتاق",
+  "saleRate": "نرخ فروش",
+  "boardRate": "نرخ برد",
+  "print": "چاپ"
+ },
+ "channelGrid": {
+  "customer": "مشتری",
+  "roomType": "نوع اتاق",
+  "roomsCount": "تعداد اتاق",
+  "saleValue": "مبلغ فروش",
+  "commissionRate": "درصد کارمزد",
+  "commissionValue": "مبلغ کارمزد",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "channelDetails": {
+  "totalCount": "جمع تعداد",
+  "totalSValue": "جمع مبلغ",
+  "totalCommission": "جمع کارمزد"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "مشتری"
+ }
+}

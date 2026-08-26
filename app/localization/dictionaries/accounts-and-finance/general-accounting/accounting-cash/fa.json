@@ -1,0 +1,29 @@
+{
+ "title": "کنترل صندوق در حسابداری",
+ "filters": {
+  "date": "تاریخ",
+  "subSystem": "نام زیر سیستم",
+  "payType": "نوع پرداخت",
+  "cashier": "صندوقدار",
+  "print": "چاپ",
+  "excel": "اکسل",
+  "reload": "بارگذاری مجدد"
+ },
+ "vaultControlGrid": {
+  "noItemFound": "موردی یافت نشد",
+  "time": "ساعت",
+  "description": "شرح",
+  "payType": "نوع پرداخت",
+  "refNo": "شماره عطف",
+  "refDate": "تاریخ عطف",
+  "bankName": "نام بانک",
+  "receive": "دریافت",
+  "payment": "پرداخت"
+ },
+ "details": {
+  "totalCount": "جمع تعداد",
+  "totalReceive": "جمع دریافت",
+  "totalPayment": "جمع پرداخت",
+  "remained": "مانده"
+ }
+}

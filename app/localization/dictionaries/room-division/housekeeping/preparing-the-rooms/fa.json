@@ -1,0 +1,36 @@
+{
+ "title": "آماده سازی اتاق ها",
+ "roomsFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "roomType": "نوع اتاق",
+  "room": "اتاق",
+  "maid": "خانه دار",
+  "search": "جستجو",
+  "roomsCount": "تعداد اتاق",
+  "summary": "خلاصه"
+ },
+ "roomsGrid": {
+  "row": "ردیف",
+  "date": "تاریخ",
+  "roomLabel": "شماره اتاق",
+  "roomType": "نوع اتاق",
+  "maidName": "نام خانه دار",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "findMaidModal": {
+  "title": "لیست خانه دار ها"
+ },
+ "findMaidGrid": {
+  "name": "نام",
+  "lastName": "نام خانوادگی"
+ },
+ "summaryModal": {
+  "title": "خلاصه گزارش آماده سازی اتاق ها"
+ },
+ "summaryGrid": {
+  "row": "ردیف",
+  "maidName": "نام خانه دار",
+  "roomsCount": "تعداد اتاق"
+ }
+}

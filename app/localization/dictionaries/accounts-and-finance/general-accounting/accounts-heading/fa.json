@@ -1,0 +1,31 @@
+{
+ "title": "سرفصل های مالی",
+ "accountsHeadingGrid": {
+  "row": "ردیف",
+  "accountCode": "کد حساب",
+  "title": "عنوان",
+  "always": "دائمی",
+  "nature": "ماهیت",
+  "type": "نوع",
+  "refNum": "شماره عطف",
+  "refDate": "تاریخ عطف",
+  "floatOne": "شناور 1",
+  "floatTwo": "شناور 2",
+  "specialCode": "کد ویژه",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "accountsHeadingFilters": {
+  "fiscalYear": "سال مالی",
+  "templateTitle": "عنوان الگو",
+  "level": "سطح",
+  "search": "جستجو",
+  "print": "چاپ",
+  "excel": "گزارش اکسل",
+  "detailSection": {
+   "group": "گروه",
+   "full": "کل",
+   "moein": "معین",
+   "tafsily": "تفصیلی"
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "title": "لیست موجودی",
+ "wrapperFilters": {
+  "searchItemName": "جستجوی نام کالا",
+  "warehouse": "انبار",
+  "groupLead": "سرگروه",
+  "group": "گروه",
+  "subgroup": "زیرگروه",
+  "fiscalYear": "سال مالی",
+  "print": "چاپ",
+  "excel": "اکسل",
+  "inventoryState": "وضعیت موجودی",
+  "all": "همه",
+  "inStock": "کالاهای دارای موجودی",
+  "outOfStock": "کالا های فاقد موجودی"
+ },
+ "wrapperGrid": {
+  "goodsCode": "کد کالا",
+  "goodsName": "نام کالا",
+  "brand": "برند",
+  "model": "مدل",
+  "color": "رنگ",
+  "size": "سایز",
+  "amount": "تعداد",
+  "unit": "واحد",
+  "lastPurchaseRate": "آخرین قیمت خرید",
+  "averageRate": "قیمت میانگین",
+  "sValue": "مبلغ کل",
+  "salePrice": "قیمت فروش",
+  "taxRate": "نرخ مالیات",
+  "price": "قیمت"
+ },
+ "editPriceModal": {
+  "title": "اصلاح قیمت فروش",
+  "salePrice": "قیمت فروش",
+  "taxRate": "نرخ مالیات",
+  "serviceRate": "نرخ سرویس",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

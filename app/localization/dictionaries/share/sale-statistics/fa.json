@@ -1,0 +1,73 @@
+{
+ "title": "گزارش آماری",
+ "reportFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "detailed": "مشروح",
+  "summary": "خلاصه",
+  "saleType": "نوع فروش",
+  "saleTime": "وعده فروش",
+  "saleMenu": "منوی فروش",
+  "customer": "مشتری",
+  "itemCode": "کد آیتم فروش",
+  "contract": "شماره قرارداد",
+  "excelReport": "اکسل",
+  "print": "چاپ",
+  "search": "جستجو",
+  "title": "فیلتر های گزارش آماری",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "program": "مرکز درآمد"
+ },
+ "reportGrid": {
+  "groupName": "نام گروه",
+  "menuName": "عنوان منوی فروش",
+  "row": "ردیف",
+  "code": "کد",
+  "name": "نام",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "totalValue": "جمع کل",
+  "detail": "جزيیات"
+ },
+ "reportDetail": {
+  "sValue": "جمع فروش",
+  "discount": "تخفیف",
+  "netValue": "خالص فروش",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "totalValue": "جمع کل"
+ },
+ "findSubscriberModal": {
+  "title": "لیست مشترکین",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findSubscriberGrid": {
+  "row": "ردیف",
+  "name": "نام و نام خانوادگی"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام تجاری"
+ },
+ "findItemModal": {
+  "title": "لیست آیتم های فروش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findItemGrid": {
+  "code": "کد",
+  "name": "عنوان"
+ }
+}

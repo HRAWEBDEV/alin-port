@@ -1,0 +1,27 @@
+{
+ "title": "مکان های ورزشی",
+
+ "sportVenuesGrid": {
+  "id": "شناسه",
+  "name": "نام",
+  "type": "نوع",
+  "maxCapacity": "حداکثر ظرفیت",
+  "comment": "توضیحات",
+  "edit": "ویرایش",
+  "createSuccessMsg": "با موفقیت ایجاد شد",
+  "editSuccessMsg": "با موفقیت اصلاح شد"
+ },
+ "sportVenuesModal": {
+  "newVenues": "مکان ورزشی جدید",
+  "editVenues": "ویرایش مکان ورزشی",
+  "name": "نام",
+  "type": "نوع",
+  "capacity": "ظرفیت",
+  "comment": "توصیحات",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "nameErrMsg": "نام را وارد نمایید",
+  "typeErrMsg": "نوع را مشخص کنید",
+  "capacityErrMsg": "ظرفیت را مشخص کنید"
+ }
+}

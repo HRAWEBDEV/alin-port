@@ -1,0 +1,44 @@
+{
+ "title": "دریافت و پرداخت",
+ "receiveAnPaymentFilter": {
+  "fromDate": "از تارریخ",
+  "untilDate": "تا تاریخ",
+  "program": "زیرسیستم",
+  "arz": "ارز",
+  "payType": "نوع پرداخت",
+  "customer": "مشتری",
+  "cashType": "بابت",
+  "casher": "صندوقدار",
+  "generateExcellReport": "خروجی اکسل",
+  "print": "چاپ",
+  "title": "فیلتر ها",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "bank": "بانک",
+  "search": "جستجو",
+  "summaryPrint": "چاپ خلاصه",
+  "salesStatistics": "آمار فروش"
+ },
+ "gridInfo": {
+  "date": "تاریخ",
+  "refrenceTypeName": "نوع سند",
+  "accCode": "شماره سند",
+  "roomLabel": "اتاق",
+  "cashierName": "صندوقدار",
+  "comment": "شرح",
+  "cashTypeName": "بابت",
+  "payRefNo": "عطف",
+  "payRefDate": "تاریخ عطف",
+  "payTypeName": "نوع",
+  "svalue": "مبلغ",
+  "noItemFound": "آیتمی یافت نشد",
+  "bankName": "بانک"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "row": "ردیف",
+  "name": "نام مشتری"
+ }
+}

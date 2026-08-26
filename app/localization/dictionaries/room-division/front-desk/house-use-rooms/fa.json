@@ -1,0 +1,36 @@
+{
+ "title": "اتاق های غیر تجاری",
+ "grid": {
+  "editHouseUseRoomSnackbarMessage": "با موفقیت ویرایش شد",
+  "newHouseUseRoomSnackbarMessage": "با موفقیت اضافه شد",
+  "removeHouseUseRoomSnackbarMessage": "با موفقیت حذف شد",
+  "confirmBoxMessage": "آیا از حذف اتاق اطمینان دارید؟",
+  "gridInfo": {
+   "roomNo": "شماره اتاق",
+   "fromDate": "از تاریخ",
+   "untilDate": "تا تاریخ",
+   "registerNo": "شماره پذیرش",
+   "description": "توضیحات",
+   "actions": "عملیات",
+   "edit": "اصلاح",
+   "delete": "حذف"
+  },
+  "modal": {
+   "newTitle": "تعریف اتاق کارکنان و مدیریت",
+   "editTitle": "اصلاح اتاق کارکنان و مدیریت",
+   "schema": {
+    "roomNumberMessage": "شماره اتاق را انتخاب کنید",
+    "fromDateMessage": "تاریخ شروع را وارد کنید",
+    "untilDateMessage": "تاریخ پایان باید بعد از تاریخ شروع باشد"
+   },
+   "form": {
+    "roomNo": "شماره اتاق",
+    "fromDate": "از تاریخ",
+    "untilDate": "تا تاریخ",
+    "description": "توضیحات"
+   },
+   "cancel": "انصراف",
+   "confirm": "تایید"
+  }
+ }
+}

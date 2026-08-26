@@ -1,0 +1,58 @@
+{
+ "title": "لیست اعلام هشدار",
+ "deleteConfrimMessage": "آیا از حذف این آیتم اطمینان دارید؟",
+ "blacListFilters": {
+  "search": "جستجو"
+ },
+ "blackListGrid": {
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "fatherName": "نام پدر",
+  "nationality": "ملیت",
+  "nationalCode": "کدملی",
+  "cardNo": "شماره شناسنامه",
+  "passportNo": "شماره گذرنامه",
+  "applicantName": "اعلام شده از سوی",
+  "actions": "عملیات",
+  "delete": "حذف",
+  "edit": "ویرایش"
+ },
+ "newBlackFilters": {
+  "search": "جستجو"
+ },
+ "newBlackModal": {
+  "addTitle": "افزودن افراد در لیست سیاه",
+  "editTitle": "ویرایش افراد در لیست سیاه",
+  "previewTitle": "اطلاعات فرد در لیست سیاه",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newBlackForm": {
+  "firstName": "نام",
+  "middleName": "نام میانی",
+  "lastName": "نام خانوادگی",
+  "gender": "جنسیت",
+  "age": "سن",
+  "fatherName": "نام پدر",
+  "nationality": "ملیت",
+  "nationalCode": "کدملی",
+  "cardNo": "شماره شناسنامه",
+  "passportNo": "شماره گذرنامه",
+  "unCode": "کدفراگیر",
+  "description": "شرح علت",
+  "posted": "ارسال شده",
+  "applicantName": "اعلام کننده",
+  "craetedDateTime": "تارخ و ساعت ثبت",
+  "expireDate": "تاریخ انقضا",
+  "forPublish": "اعلام به دیگران",
+  "deleted": "حذف شود",
+  "deletedName": "حذف کننده",
+  "deletedDateTime": "تاریخ و ساعت حذف"
+ },
+ "newBlackFormValidation": {
+  "requiredFirstName": "نام را وارد کنید",
+  "requiredLastName": "نام خانوادگی را وارد کنید",
+  "requiredGender": "جنسیت را وارد کنید",
+  "requiredDescription": "توضیحات را وارد کنید"
+ }
+}

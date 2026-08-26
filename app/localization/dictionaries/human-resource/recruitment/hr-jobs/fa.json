@@ -1,0 +1,45 @@
+{
+ "title": " مشاغل ",
+ "cancelConfirmBoxMessage": "آیا از حذف این شغل مطمئن هستید؟",
+ "stateConfirmBoxMessage": "آیا از تغییر وضعیت این شغل مطمئن هستید؟",
+ "jobGrid": {
+  "department": "محل خدمت",
+  "costCenter": "مرکز هزینه",
+  "row": "ردیف",
+  "name": "عنوان",
+  "insuranceCode": "شماره بیمه",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "active": "فعال",
+  "deactive": "غیرفعال",
+  "employees": "کارمندان"
+ },
+ "jobFilter": {
+  "department": "محل خدمت",
+  "costCenter": "مرکز هزینه"
+ },
+
+ "newJobForm": {
+  "department": "محل خدمت",
+  "costCenter": "مرکز هزینه",
+  "sortNo": "اولویت نمایش",
+
+  "addTitle": "ایجاد طبقه شغلی جدید",
+  "description": "توضیحات",
+  "name": "عنوان",
+  "insuranceCode": "شماره بیمه"
+ },
+ "newJobModal": {
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "editTitle": "ویرایش شغل",
+  "addTitle": "ایجاد  شغل جدید"
+ },
+ "newJobFormValidation": {},
+ "employeesItemModal": { "title": "کارمندان" },
+ "employeeGrid": {
+  "row": "ردیف",
+  "personName": "نام"
+ }
+}

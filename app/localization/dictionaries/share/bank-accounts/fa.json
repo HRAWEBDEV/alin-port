@@ -1,0 +1,87 @@
+{
+ "title": "حساب های بانکی",
+ "bankName": "بانک",
+ "editSnackbarMessage": "با موفقیت ویرایش شد",
+ "saveSnackbarMessage": "با موفقیت اضافه شد",
+ "deleteSnackbarMessage": "با موفقیت حذف شد",
+ "pcposModalTitle": "پایانه فروش بانکی",
+ "pcposNameErrorMessage": "عنوان را وارد کنید",
+ "deleteBankAccMessage": "آیا از حذف حساب بانکی اطمینان دارید؟",
+ "deletePcPosConfirmBoxMessage": "آیا از حذف پایانه فروش بانکی اطمینان دارید؟",
+ "gridInfo": {
+  "row": "ردیف",
+  "accountTitle": "عنوان حساب",
+  "bankName": "نام بانک",
+  "accountNo": "شماره حساب",
+  "branchName": "نام شعبه",
+  "branchCode": "کد شعبه",
+  "uniqueNo": "شماره شبا",
+  "cardNo": "شماره کارت",
+  "accountOwnerName": "نام صاحب حساب",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "pcpos": "پایانه فروش بانکی",
+  "merchentID": "شناسه تجاری",
+  "programs": "برنامه ها",
+  "delete": "حذف"
+ },
+ "modal": {
+  "newTitle": "ایجاد حساب بانکی",
+  "editTitle": "اصلاح حساب بانکی",
+  "schema": {
+   "accountTitleMessage": "عنوان حساب را وارد کنید",
+   "bankNameMessage": "نام بانک را انتخاب کنید",
+   "accountNoMessage": "شماره حساب را وارد کنید",
+   "branchNameMessage": "نام شعبه را وارد کنید"
+  },
+  "form": {
+   "accountTitle": "عنوان حساب",
+   "accountOwnerName": "نام صاحب حساب",
+   "bankName": "نام بانک",
+   "accountNo": "شماره حساب",
+   "branchName": "نام شعبه",
+   "branchCode": "کد شعبه",
+   "uniqueNo": "شماره شبا",
+   "cardNo": "شماره کارت",
+   "merchentID": "شناسه تجاری"
+  },
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "pcposGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "address": "آدرس",
+  "terminal": "ترمینال",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "koiskName": "نام کیوسک",
+  "programName": "نام برنامه"
+ },
+ "newOrEditPcPos": {
+  "newTitle": "ایجاد پایانه فروش بانکی",
+  "editTitle": "اصلاح پایانه فروش بانکی",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditPcPosForm": {
+  "caption": "عنوان",
+  "address": "آدرس",
+  "terminal": "پورت",
+  "provider": "سرویس دهنده",
+  "pcPosType": "نوع کارتخوان",
+  "webKiosk": "وب کیوسک",
+  "default": "پیش فرض",
+  "program": "برنامه",
+  "koisk": "کیوسک"
+ },
+ "programsModal": {
+  "title": "برنامه ها"
+ },
+ "programsGrid": {
+  "row": "ردیف",
+  "programName": "نام برنامه",
+  "active": "فعال"
+ }
+}

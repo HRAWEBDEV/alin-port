@@ -1,0 +1,20 @@
+{
+ "title": "فراموشی رمز عبور",
+ "sendCode": "ارسال کد",
+ "phoneNo": "شماره همراه",
+ "otpCode": "کد ارسالی",
+ "password": "رمز عبور",
+ "confirmPassword": "تکرار رمز عبور",
+ "changePhoneNo": "تغییر شماره همراه",
+ "confirm": "تایید",
+ "validation": {
+  "requiredPhone": "شماره همراه را وارد کنید",
+  "requiredPassword": "رمز عبور را وارد کنید",
+  "incorrectEmail": "ایمیل اشتباه است",
+  "incorrectPhoneNumber": "شماره همراه را به صورت صحیح وارد کنید",
+  "requiredPasswordConfirm": "تکرار رمز عبور را وارد کنید",
+  "incorrectPasswordConfirm": "تکرار رمز عبور اشتباه است",
+  "passwordPatternDescriptions": "حداقل 6 کاراکتر شامل حروف انگلیسی و اعداد و کاراکتر ویژه",
+  "requiredOTPCode": "کد ارسال شده را وارد کنید"
+ }
+}

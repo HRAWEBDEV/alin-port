@@ -1,0 +1,50 @@
+{
+ "title": "پیام و یادداشت",
+ "noteMessageFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "messageType": "نوع پیام",
+  "roomType": "نوع اتاق",
+  "room": "شماره اتاق",
+  "type": "نوع",
+  "typeCombo": {
+   "active": "فعال",
+   "disabled": "غیرفعال",
+   "deleted": "حذف شده"
+  }
+ },
+ "noteMessageGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "messageFrom": "پیام دهنده",
+  "room": "اتاق",
+  "registerNo": "شماره پذیرش",
+  "messageType": "نوع پیام",
+  "message": "پیام",
+  "deactivator": "غیر فعال کننده",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "remove": "حذف",
+  "disabled": "غیرفعال",
+  "active": "فعال",
+  "deleteNoteMessageConfirmation": "آیا از حذف این یادداشت اطمینان دارید؟"
+ },
+ "newNoteMessageModal": {
+  "newNoteUpdateSuccessMessage": "یادداشت با موفقیت ویرایش شد",
+  "newNoteAddedSuccessMessage": "یادداشت با موفقیت اضافه شد",
+  "addTitle": "افزودن یادداشت",
+  "editTitle": "ویرایش یادداشت",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newNoteMessageForm": {
+  "roomNo": "شماره اتاق",
+  "messageType": "درجه اهمیت",
+  "message": "پیام"
+ },
+ "newNoteMessageValidation": {
+  "roomNoErrorMessage": "شماره اتاق را انتخاب کنید",
+  "messageTypeError": "درجه اهمیت را انتخاب کنید",
+  "messageError": "پیام را وارد کنید"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "title": "شخص جدید",
+ "createPersonTitle": "ایجاد شخص حقیقی",
+ "personInfoUpdateSuccessMessage": "شخص با موفقیت ویرایش شد",
+ "personInfoSaveSuccessMessage": "شخص با موفقیت اضافه شد",
+ "personInformationModal": {
+  "addTitle": "افزودن شخص",
+  "editTitle": "ویرایش شخص",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "personInformationForm": {
+  "name": "نام",
+  "middleName": "نام میانی",
+  "lastname": "نام خانوادگی",
+  "fathername": "نام پدر",
+  "nationality": "ملیت",
+  "gender": "جنسیت",
+  "birthDate": "تاریخ تولد",
+  "nationalCode": "کدملی",
+  "mobileNo": "تلفن همراه",
+  "email": "ایمیل",
+  "address": "آدرس",
+  "passportNo": "شماره گذرنامه",
+  "uniqueCode": "شناسه انحصاری",
+  "subscriberCode": "کد مشترک"
+ },
+ "personInformationFormValidation": {
+  "requiredName": "نام را وارد کنید",
+  "requiredLastname": "نام خانوادگی را وارد کنید",
+  "requiredNationalityCode": "کدملی را وارد کنید",
+  "requiredMobileNo": "تلفن همراه را وارد کنید",
+  "requiredSubscriberCode": "کد مشترک را وارد کنید",
+  "incorrectEmail": "آدرس ایمیل اشتباه است",
+  "requiredCredential": "یکی از اطلاعات کدملی یا تلفن همراه یا شماره گذرنامه باید وارد شود",
+  "incorrectNationalCode": "کدملی اشتباه است",
+  "incorrectPhoneNo": "تلفن همراه اشتباه است",
+  "incorrectPassportNo": "شماره گذرنامه اشتباه است"
+ }
+}

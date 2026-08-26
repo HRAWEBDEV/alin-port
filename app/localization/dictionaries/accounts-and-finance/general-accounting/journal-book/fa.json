@@ -1,0 +1,37 @@
+{
+ "title": "دفتر روزنامه",
+ "journalBookFilter": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "docType": "نوع",
+  "order": "ترتیب",
+  "center": "مرکز",
+  "definite": "قطعی",
+  "lableCheckBox": "نوع سند",
+  "normal": "عادی",
+  "draft": "پیش نویس",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "print": "چاپ",
+  "excel": "اکسل"
+ },
+ "journalBookFiltersSchema": {
+  "requiredDateTime": "تاریخ را انتخاب کنید",
+  "requiredDocType": "نوع را انتخاب کنید",
+  "requiredOrderType": "ترتیب را انتخاب کنید"
+ },
+ "journalBookGrid": {
+  "docNo": "شماره سند",
+  "date": "تاریخ",
+  "codeHeading": "کد سرفصل",
+  "description": "شرح",
+  "refrence": "عطف",
+  "debite": "بدهکار",
+  "credit": "بستانکار",
+  "showInfo": "سند"
+ },
+ "orderTypes": {
+  "standard": "استاندارد",
+  "enterInfo": "ورود اطلاعات"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "title": "لیست حواله ها",
+ "deleteSnackbarMessage": "حواله با موفقیت حذف شد",
+ "deleteConfirmBoxMessage": "آیا از ابطال حواله اطمینان دارید؟",
+ "wrapperFiltersAndGrid": {
+  "remittancesType": "نوع حواله",
+  "date": "تاریخ",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "remittancesNo": "شماره حواله",
+  "costCenter": "مرکز هزینه",
+  "transfer": "انتقالی به انبار",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "edit": "اصلاح",
+  "canceled": "فقط ابطال شده",
+  "cancel": "ابطال",
+  "sentToAccounting": "ارسال شده"
+ },
+ "newRemittanceModal": {
+  "title": "ثبت حواله جدید",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newRemittanceForm": {
+  "remittanceType": "نوع حواله"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "title": "طرح های عضویت",
+ "deletePlanConfirmMessage": "آیا از حذف این طرح اطمینان دارید؟",
+ "plansFilters": {
+  "memberShipType": "نوع عضویت"
+ },
+ "plansGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "memberShipType": "نوع عضویت",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "remove": "حذف"
+ },
+ "newMemberShipModal": {
+  "addTitle": "ایجاد طرح عضویت",
+  "editTitle": "ویرایش طرح عضویت",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newMemberShipForm": {
+  "name": "عنوان",
+  "memberShipType": "نوع عضویت",
+  "monthlyPrice": "قیمت ماهانه",
+  "threeMonthPrice": "درصد تخفیف سه ماهه",
+  "sixMonthPrice": "درصد تخفیف شش ماهه",
+  "yearlyPrice": "درصد تخفیف سالانه"
+ },
+ "newMemberShipFormValidation": {
+  "requiredName": "عنوان را وارد کنید",
+  "requiredMemberShipType": "نوع عضویت را انتخاب کنید"
+ },
+ "newMemberShipLocations": {
+  "sportLocations": "مکان های ورزشی",
+  "discountPercentage": "درصد تخفیف",
+  "monthlyTurn": "نوبت در ماه",
+  "count": "تعداد"
+ },
+ "newMemberShipCenters": {
+  "costCenters": "مراکز فروش",
+  "dicountPercentage": "درصد تخفیف"
+ }
+}

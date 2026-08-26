@@ -1,0 +1,21 @@
+{
+    "title": "Markets",
+    "classificationOfMarkets": "Classification of markets",
+    "all": "all",
+    "enabled": "enabled",
+    "disabled": "disabled",
+    "row": "row",
+    "levelNo": "level",
+    "name": "name",
+    "code": "code",
+    "changes": "changes",
+    "marketModal": {
+        "editMarket": "Edit market",
+        "code": "code",
+        "disabled": "disabled",
+        "persian": "persian",
+        "arabic": "arabic",
+        "english": "english",
+        "turkish": "turkish"
+    }
+}

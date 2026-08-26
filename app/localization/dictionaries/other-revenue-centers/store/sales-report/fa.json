@@ -1,0 +1,47 @@
+{
+ "title": "گزارش فروش فروشگاه",
+ "reportFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "detailed": "مشروح",
+  "summary": "خلاصه",
+  "customer": "مشتری",
+  "excelReport": "اکسل",
+  "print": "چاپ",
+  "title": "فیلتر های گزارش فروش",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "search": "جستجو"
+ },
+ "reportGrid": {
+  "date": "تاریخ",
+  "invoiceNo": "شماره صورتحساب",
+  "customer": "مشتری",
+  "title": "عنوان",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "totalValue": "جمع کل",
+  "detail": "جزيیات"
+ },
+ "reportDetail": {
+  "sValue": "جمع فروش",
+  "discount": "تخفیف",
+  "netValue": "خالص فروش",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "totalValue": "جمع کل"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام تجاری"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "title": "تقویم فصل های فروش",
+ "filters": {
+  "demandTypes": {
+   "normal": "عادی",
+   "high": "پرتقاضا",
+   "low": "کم‌تقاضا"
+  },
+  "yearSelector": {
+   "title": "سال",
+   "currentYearTitle": "سال جاری"
+  }
+ },
+ "editSelector": {
+  "edit": "ویرایش",
+  "editMode": "حالت ویرایش",
+  "isEditing": "در حال ویرایش",
+  "cancel": "لغو",
+  "save": "ذخیره",
+  "isSaving": "در حال ذخیره",
+  "numDaysSelected": "روز انتخاب شده",
+  "zeroDaysSelected": "هیچ روزی انتخاب نشده",
+  "noDaySelectedMsg": "حداقل یک روز باید انتخاب شود.",
+  "noDemandTypeSelectedMsg": "نوع تقاضا را مشخص کنید:"
+ }
+}

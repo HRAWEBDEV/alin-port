@@ -1,0 +1,38 @@
+{
+ "title": "حساب های بانکی",
+ "bankName": "نام بانک",
+ "editBankAccountMessage": "با موفقیت ویرایش شد",
+ "newBankAccountMessage": "با موفقیت اضافه شد",
+ "gridInfo": {
+  "row": "ردیف",
+  "accountTitle": "عنوان حساب",
+  "bankName": "نام بانک",
+  "accountNo": "شماره حساب",
+  "branchName": "نام شعبه",
+  "branchCode": "کد شعبه",
+  "uniqueNo": "شماره شبا",
+  "cardNo": "شماره کارت",
+  "edit": "اصلاح"
+ },
+ "modal": {
+  "newTitle": "ایجاد حساب بانکی",
+  "editTitle": "اصلاح حساب بانکی",
+  "schema": {
+   "accountTitleMessage": "عنوان حساب را وارد کنید",
+   "bankNameMessage": "نام بانک را انتخاب کنید",
+   "accountNoMessage": "شماره حساب را وارد کنید",
+   "branchNameMessage": "نام شعبه را وارد کنید"
+  },
+  "form": {
+   "accountTitle": "عنوان حساب",
+   "bankName": "نام بانک",
+   "accountNo": "شماره حساب",
+   "branchName": "نام شعبه",
+   "branchCode": "کد شعبه",
+   "uniqueNo": "شماره شبا",
+   "cardNo": "شماره کارت"
+  },
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

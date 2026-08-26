@@ -1,0 +1,79 @@
+{
+ "title": "پیشفرض های قرارداد",
+ "saveSelectedCustomerErrorMessage": "انتخاب مشتری الزامی است",
+ "customerAddSuccessMessage": "مشتری با موفقیت اضافه شد",
+ "customerUpdateSuccessMessage": "مشتری با موفقیت ویرایش شد",
+ "noCompanyOrPersonIsSelected": "شخص را انتخاب کنید",
+ "saveOrUpdateItemProgramSnackbarMessage": "با موفقیت ذخیره شد",
+ "itemsTitle": "آیتم های فروش",
+ "centersTitle": "مراکز فروش",
+ "wrapperGrid": {
+  "customerCode": "کد مشتری",
+  "customerName": "نام تجاری",
+  "marketName": "بازار",
+  "contract": "قرارداد"
+ },
+ "wrapperFilters": {
+  "market": "بازار",
+  "search": "جستجو"
+ },
+ "contractModal": {
+  "title": "پیشفرض های قرارداد",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "defaultContractsFilters": {
+  "customerName": "نام تجاری",
+  "commissionRate": "درصد کارمزد",
+  "contractTypes": "تیپ های قراردادی"
+ },
+ "contractSaleItemsAndCentersGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "select": "انتخاب"
+ },
+ "findPersonModal": {
+  "title": "لیست اشخاص حقیقی",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findPersonGrid": {
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "fatherName": "نام پدر",
+  "nationalCode": "شناسه ملی",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "select": "انتخاب"
+ },
+ "findCompanyModal": {
+  "title": "لیست اشخاص حقوقی",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findCompanyGrid": {
+  "row": "ردیف",
+  "name": "نام",
+  "nationalCode": "شناسه ملی",
+  "show": "نمایش",
+  "select": "انتخاب"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findCustomerGrid": {
+  "customerCode": "کد مشتری",
+  "brand": "نام تجاری",
+  "customerType": "نوع مشتری",
+  "market": "بازار",
+  "commissionRate": "درصد کمیسیون",
+  "nameOrLegalName": "نام حقیقی یا حقوقی",
+  "select": "انتخاب",
+  "show": "نمایش",
+  "fullName": "نام و نام خانوادگی"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "title": "تراز مالی",
+ "balanceFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "print": "چاپ خلاصه",
+  "detail": "مشروح"
+ },
+ "balanceDetails": {
+  "turnoverDebtor": "گردش بدهکار",
+  "turnoverCreditor": "گردش بستانکار",
+  "remainDebtor": "مانده بدهکار",
+  "remainCreditor": "مانده بستانکار"
+ },
+ "balanceGrid": {
+  "noItemFound": "آیتمی یافت نشد",
+  "row": "ردیف",
+  "name": "عنوان",
+  "turnover": "گردش",
+  "remain": "مانده",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار"
+ }
+}

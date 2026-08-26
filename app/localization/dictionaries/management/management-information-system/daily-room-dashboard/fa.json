@@ -1,0 +1,15 @@
+{
+ "title": "آمار فروش روزانه اتاق",
+ "dashboardFilters": {
+  "year": "سال",
+  "month": "ماه",
+  "preview": "نمایش",
+  "confirmed": "محقق شده",
+  "waiting": "قابل انتظار",
+  "noSales": "بدون فروش",
+  "nowAndFuture": "حال و آینده"
+ },
+ "dashboardGrid": {
+  "roomTypeName": "نام اتاق"
+ }
+}

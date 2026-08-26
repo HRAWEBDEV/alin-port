@@ -1,0 +1,33 @@
+{
+ "title": "گزارش حساب",
+ "salesAccountFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "customer": "مشتری",
+  "search": "جستجو",
+  "print": "چاپ"
+ },
+ "salesAccountGrid": {
+  "date": "تاریخ",
+  "invoice": "صورتحساب",
+  "folio": "فولیو",
+  "guestName": "نام مهمان",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "sValue": "مبلغ",
+  "unsettled": "تسویه نشده",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "salesAccountDetails": {
+  "totalValue": "جمع کل",
+  "totalUnsettledValue": "جمع تسویه نشده"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "code": "کد",
+  "customerName": "نام مشتری"
+ }
+}

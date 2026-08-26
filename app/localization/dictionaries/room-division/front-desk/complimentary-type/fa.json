@@ -1,0 +1,18 @@
+{
+ "title": "انواع اتاق رایگان",
+ "deleteRoomConfirmMessage": "آیا از حذف اتاق رایگان اطمینان دارید؟",
+ "roomGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "newOrEditRoom": {
+  "newTitle": "ایجاد اتاق رایگان",
+  "editTitle": "اصلاح اتاق رایگان",
+  "name": "عنوان",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

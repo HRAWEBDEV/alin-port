@@ -1,0 +1,102 @@
+{
+ "title": "کیف پول بن ورودی",
+ "sendOTPMessage": "آیا از ارسال کد تایید مجدد این مهمان مطمئن هستید؟",
+ "walletGatesGrid": {
+  "dateTimeDate": "تاریخ",
+  "mobileNo": "شماره همراه",
+  "otpCode": "کد تایید",
+  "usedValue": "اعتبار مصرف شده",
+  "unUsedValue": "اعتبار مصرف نشده",
+  "dateTime": "ساعت",
+  "noItemFound": ""
+ },
+ "walletGatesFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "phoneNo": "شماره همراه",
+  "otpCode": "کد تایید"
+ },
+ "walletGatesDetails": {
+  "totalUsedValue": "جمع اعتبار مصرف شده",
+  "totalUnUsedValue": "جمع مانده مصرف نشده",
+  "totalValue": "جمع کل"
+ },
+ "walletGateOrders": {
+  "title": "ریز مصرف کیف پول بن ورودی",
+  "date": "تاریخ",
+  "mobileNo": "شماره همراه",
+  "otpCode": "کد تایید",
+  "dateTime": "ساعت",
+  "programName": "نام مرکز",
+  "orderNo": "شماره سفارش",
+  "payment": "مبلغ",
+  "actions": " عملیات",
+  "showOrderItems": "مشاهده جزئیات سفارش"
+ },
+ "showOrderModal": {
+  "title": "جزئیات سفارش",
+  "print": "چاپ",
+  "word": "فایل ورد (Word)"
+ },
+ "showOrderInfo": {
+  "invoiceNo": "شماره صورتحساب",
+  "dateTime": "تاریخ و ساعت",
+  "orderNo": "شماره سفارش",
+  "bonNo": "شماره بن",
+  "saleType": "نوع فروش",
+  "orderType": "نوع سفارش",
+  "tableNo": "شماره میز",
+  "roomLabel": "شماره اتاق",
+  "subscriberCode": "کد اشتراک",
+  "employeeCode": "کد کارمند",
+  "customerCode": "کد مشتری",
+  "contractNo": "شماره قرارداد",
+  "customer": "نام مشتری",
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "phoneNo": "تلفن همراه",
+  "discountRate": "درصد تخفیف",
+  "rounding": "روندینگ",
+  "deliveryPrice": "هزینه ارسال",
+  "employeeTips": "انعام کارکنان",
+  "comment": "توضیحات"
+ },
+ "showOrderDetails": {
+  "total": "جمع",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "payable": "قابل پرداخت",
+  "payment": "پرداخت",
+  "remain": "مانده"
+ },
+ "showOrderGrid": {
+  "code": "کد",
+  "name": "عنوان",
+  "price": "قیمت",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع"
+ },
+ "manualWalletGateCharge": {
+  "addButton": "شارژ دستی کیف پول",
+  "modalTitle": "شارژ دستی کیف پول",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "required": "این فیلد الزامی است",
+  "invalid": "مقدار نامعتبر است",
+  "mobileNoLength": "شماره همراه باید ۱۱ رقم باشد"
+ },
+ "manualWalletGateChargeForm": {
+  "date": "تاریخ",
+  "mobileNo": "شماره همراه",
+  "persons": "تعداد",
+  "price": "قیمت",
+  "sValue": "مبلغ",
+  "pcPos": "کارتخوان",
+  "posReferenceNo": "شماره پیگیری کارتخوان"
+ }
+}

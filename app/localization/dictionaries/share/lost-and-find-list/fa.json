@@ -1,0 +1,72 @@
+{
+ "title": "اشیای مفقودی یا پیدا شده",
+ "archive": "بایگانی",
+ "lostAndFindEventsModalTitle": "رویداد های شی مفقودی یا پیدا شده",
+ "deleteLostAndFindConfirmBoxMessage": "آیا از حذف شی اطمینان دارید؟",
+ "deleteLostAndFindEventConfirmBoxMessage": "آیا از حذف رویداد شی اطمینان دارید؟",
+ "deliverToOwnerConfirmMessage": "آیا از انجام عملیات تحویل به مالک اطمینان دارید؟",
+ "wrapperGrid": {
+  "row": "ردیف",
+  "type": "نوع",
+  "description": "شرح",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "event": "رویداد",
+  "show": "نمایش",
+  "deliverToOwner": "تحویل به مالک"
+ },
+ "findPersonModal": {
+  "title": "لیست اشخاص حقیقی",
+  "search": "جستجو",
+  "personType": "نوع"
+ },
+ "findPersonGrid": {
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "fatherName": "نام پدر",
+  "nationalCode": "شناسه ملی",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "select": "انتخاب"
+ },
+ "newOrEditLostAndFindModal": {
+  "readTitle": "شی گم شده یا پیدا شده",
+  "newTitle": "شی گم شده یا پیدا شده جدید",
+  "editTitle": "اصلاح شی گم شده یا پیدا شده",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditLostAndFindForm": {
+  "type": "نوع",
+  "personCode": "شخص",
+  "search": "جستجو",
+  "ownerName": "نام مالک",
+  "lastName": "نام خانوادگی مالک",
+  "folioNo": "شماره پذیرش",
+  "roomNo": "شماره اتاق",
+  "description": "شرح",
+  "comment": "توضیحات"
+ },
+ "newOrEditValidation": {
+  "typeError": "نوع را انتخاب کنید",
+  "descriptionError": "شرح را وارد کنید",
+  "requiredCredential": "یکی از اطلاعات نام و نام خانوادگی مالک یا شخص باید وارد شود"
+ },
+ "lostAndFindEventsGrid": {
+  "eventType": "نوع رویداد",
+  "person": "ثبت کننده",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "newOrEditLostAndFindEventModal": {
+  "newTitle": "رویداد جدید شی مفقودی یا پیدا شده",
+  "editTitle": "اصلاح رویداد شی مفقودی یا پیدا شده",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

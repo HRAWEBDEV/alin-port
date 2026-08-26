@@ -1,0 +1,39 @@
+{
+ "title": "گردش پیش دریافت رزرو",
+ "prepaidTurnoverFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "customer": "مشتری",
+  "reserveNo": "شماره رزرو",
+  "folioNo": "شماره پذیرش",
+  "fromRemained": "نقل از مانده",
+  "title": "فیلتر های گزارش",
+  "print": "چاپ",
+  "excel": "اکسل",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها"
+ },
+ "prepaidTurnoverGrid": {
+  "date": "تاریخ",
+  "reserveNo": "شماره رزرو",
+  "folioNo": "شماره پذیرش",
+  "reservatore": "رزرو کننده",
+  "description": "شرح",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "reserve": "رزرو"
+ },
+ "prepaidTurnoverDetails": {
+  "remained": "مانده",
+  "totalDebtor": "جمع بدهکار",
+  "totalCreditor": "جمع بستانکار"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام مشتری"
+ }
+}

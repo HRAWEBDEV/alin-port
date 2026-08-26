@@ -1,0 +1,26 @@
+{
+ "title": "تعریف انواع مهمان",
+ "addGuestTypeSuccessMessage": "نوع مهمان با موفقیت اضافه شد",
+ "updateGuestTypeSuccessMessage": "نوع مهمان با موفقیت ویرایش شد",
+ "deleteGuestTypeSuccessMessage": "نوع مهمان با موفقیت حذف شد",
+ "deleteGuestTypeConfirmMessage": "آیا از حذف این نوع مهمان اطمینان دارید؟",
+ "guestTypeDefinitionGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "remove": "حذف"
+ },
+ "newGuestTypeModal": {
+  "addTitle": "ایجاد نوع مهمان",
+  "editTitle": "ویرایش نوع مهمان",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newGuestTypeForm": {
+  "title": "عنوان"
+ },
+ "newGuestTypeFormValidation": {
+  "requiredTitle": "عنوان را وارد کنید"
+ }
+}

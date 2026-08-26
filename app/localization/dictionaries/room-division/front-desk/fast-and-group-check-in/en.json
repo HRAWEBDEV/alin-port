@@ -1,0 +1,41 @@
+{
+ "title": "پذیرش سریع و گروهی",
+ "form": {
+  "reserveNo": "شماره رزرو",
+  "search": "جستجو",
+  "roomNo": "شماره اتاق",
+  "registerNo": "شماره پذیرش",
+  "checkinDateTime": "تاریخ و ساعت ورود",
+  "guestType": "نوع مهمان",
+  "stayTime": "مدت اقامت",
+  "customerName": "نام مشتری",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "nationality": "ملیت",
+  "nationalCode": "کد ملی",
+  "passportNo": "شماره گذرنامه",
+  "sourceZone": "مبدا",
+  "targetZone": "مقصد",
+  "travelReason": "دلیل سفر",
+  "gender": "جنسیت",
+  "reservePrice": "قیمت رزرو",
+  "boardPrice": "قیمت برد",
+  "boardType": "نوع برد",
+  "priceType": "نوع قیمت",
+  "dailyPrice": "قیمت روزانه",
+  "confirm": "تایید"
+ },
+ "grid": {
+  "deleteSnackbarMessage": "با موفقیت حذف شد",
+  "deleteConfirmMessage": "آیا از حذف این رکورد اطمینان دارید؟",
+  "gridInfo": {
+   "row": "ردیف",
+   "firstName": "نام",
+   "lastName": "نام خانوادگی",
+   "roomNo": "شماره اتاق",
+   "type": "نوع",
+   "group": "گروه",
+   "delete": "حذف"
+  }
+ }
+}

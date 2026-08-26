@@ -1,0 +1,115 @@
+{
+ "title": "تامین کننده ها",
+ "addSupplierSuccessMessage": "تامین کننده با موفقیت اضافه شد",
+ "editSupplierSuccessMessage": "تامین کننده با موفقیت ویرایش شد",
+ "noPersonIsSelected": "شخصی انتخاب نشده است",
+ "activeSupplierConfirmMessage": "آیا از فعال کردن تامین کننده اطمینان دارید؟",
+ "activeSupplierSuccessMessage": "تامین کننده با موفقیت فعال شد",
+ "deactiveSupplierConfirmMessage": "آیا از غیرفعال کردن تامین کننده اطمینان دارید؟",
+ "deactiveSupplierSuccessMessage": "تامین کننده با موفقیت غیر فعال شد",
+ "suppliersGrid": {
+  "supplierCode": "کد تامین کننده",
+  "brandName": "نام تجاری",
+  "privateOrLegalName": "نام حقیقی یا حقوقی",
+  "supplierFinanceCode": "شناسه مالی",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "active": "فعال",
+  "deactive": "غیرفعال",
+  "type": "نوع",
+  "nationalCode": "شناسه ملی"
+ },
+ "findSupplierModal": {
+  "title": "لیست تامین کنندگان",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findSupplierGrid": {
+  "brandName": "نام تجاری",
+  "type": "نوع",
+  "legalName": "نام حقوقی",
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "private": "حقیقی",
+  "legal": "حقوقی",
+  "preview": "نمایش"
+ },
+ "newSupplierModal": {
+  "addTitle": "ایجاد تامین کننده",
+  "editTitle": "ویرایش تامین کننده",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newSupplierForm": {
+  "type": "نوع",
+  "supplierName": "نام تجاری تامین کننده",
+  "supplierCode": "کد تامین کننده",
+  "description": "توضیحات",
+  "privatePerson": "شخص حقیقی",
+  "legalPerson": "شخص حقوقی",
+  "fromList": "از لیست",
+  "new": "جدید"
+ },
+ "newSupplierLegalPersonForm": {
+  "companyName": "نام",
+  "nationalCode": "شناسه ملی",
+  "registerNo": "شماره ثبت",
+  "postalCode": "کدپستی",
+  "countryZone": "کشور",
+  "stateZone": "استان",
+  "countyZone": "شهرستان",
+  "cityZone": "شهر",
+  "tel": "تلفن",
+  "fax": "فکس",
+  "address": "آدرس"
+ },
+ "newSupplierPrivatePersonForm": {
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "middleName": "نام میانی",
+  "fatherName": "نام پدر",
+  "nationality": "ملیت",
+  "gender": "جنسیت",
+  "birthDate": "تاریخ تولد",
+  "nationalCode": "کدملی",
+  "mobileNo": "تلفن همراه",
+  "passportNo": "شماره گذرنامه",
+  "uniqueCode": "شناسه انحصاری",
+  "address": "آدرس",
+  "email": "ایمیل"
+ },
+ "newSupplierFormValidation": {
+  "requiredSupplierName": "نام مشتری را وارد کنید",
+  "requiredSupplierCode": "کد مشتری را وارد کنید",
+  "requiredMarket": "بازار را انتخاب کنید"
+ },
+ "findPersonModal": {
+  "title": "لیست اشخاص حقیقی",
+  "search": "جستجو",
+  "personType": "نوع"
+ },
+ "findPersonGrid": {
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "fatherName": "نام پدر",
+  "nationalCode": "شناسه ملی",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "select": "انتخاب"
+ },
+ "findCompanyModal": {
+  "title": "لیست اشخاص حقوقی",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findCompanyGrid": {
+  "row": "ردیف",
+  "name": "نام",
+  "nationalCode": "شناسه ملی",
+  "show": "نمایش",
+  "select": "انتخاب"
+ }
+}

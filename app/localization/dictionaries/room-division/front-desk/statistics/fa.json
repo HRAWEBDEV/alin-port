@@ -1,0 +1,28 @@
+{
+ "title": "گزارشات آماری",
+ "statisticsFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ"
+ },
+ "statisticsGrid": {
+  "roomLabel": "اتاق",
+  "guestName": "مهمان",
+  "customerName": "گروه",
+  "arrivalDate": "ورود",
+  "departureDate": "خروج",
+  "accommodation": "اقامت",
+  "restaurant": "رستوران",
+  "coffee": "کافی شاپ",
+  "laundry": "خشکشویی",
+  "minibar": "مینی بار",
+  "hall": "تالار",
+  "sports": "مجموعه ورزشی",
+  "entertainments": "تفریحات",
+  "telCenter": "تلفن خانه",
+  "taxi": "تاکسی",
+  "parking": "پارکینگ",
+  "penalty": "جریمه",
+  "other": "سایر",
+  "sumValue": "جمع"
+ }
+}

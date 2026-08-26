@@ -1,0 +1,17 @@
+{
+ "title": "آیتم های درآمدی",
+ "revenueFilters": {
+  "program": "زیر سیستم",
+  "search": "جستجو",
+  "revenueMenu": "منوی درآمدی",
+  "revenueItems": "آیتم های درآمدی"
+ },
+ "revenueGrid": {
+  "id": "شناسه",
+  "group": "گروه",
+  "itemOrService": "کالا یا خدمت",
+  "taxCode": "کد مالیاتی مشمول",
+  "noTaxCode": "کد مالیاتی غیرمشمول",
+  "noItemFound": "آیتمی یافت نشد"
+ }
+}

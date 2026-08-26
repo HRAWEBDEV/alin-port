@@ -1,0 +1,24 @@
+{
+ "title": "Daily Room Sales Report",
+ "dailyRoomSalesFilters": {
+  "roomType": "Room Type",
+  "date": "Date",
+  "print": "Print"
+ },
+ "dailyRoomSalesGrid": {
+  "noItemFound": "No item found",
+  "room": "Room",
+  "saleType": "Sale Type",
+  "customerName": "Customer Name",
+  "commissionPercent": "Commission %",
+  "roomRate": "Room Rate",
+  "discountPercent": "Discount %",
+  "roomSaleRate": "Room Sale Rate",
+  "extraBedRate": "Extra Bed Rate",
+  "extraBedDiscountPercent": "Discount %",
+  "extraBedSaleRate": "Extra Bed Sale Rate",
+  "extraBed": "Extra Bed",
+  "halfBoard": "Half Board",
+  "totalPrice": "Total Price"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "title": "اصلاحات درآمد",
+ "revenueFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "folioNo": "شماره فولیو",
+  "customer": "مشتری",
+  "print": "چاپ"
+ },
+ "revenueGrid": {
+  "date": "تاریخ",
+  "roomNo": "شماره اتاق",
+  "folioNo": "شماره پذیرش",
+  "guestName": "نام مهمان",
+  "groupName": "نام گروه",
+  "revenueName": "نام درآمد",
+  "decrease": "کاهش",
+  "increase": "افزایش",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "revenueDetails": {
+  "totalChange": "جمع تغییرات",
+  "totalDecrease": "جمع کاهش",
+  "totalIncrease": "جمع افزایش"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "row": "ردیف",
+  "name": "نام مشتری"
+ }
+}

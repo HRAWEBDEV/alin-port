@@ -1,0 +1,148 @@
+{
+ "title": "طرح های فروش",
+ "ratePlanUpdateSuccessMessage": "طرح فروش با موفقیت ویرایش شد",
+ "ratePlanAddSuccessMessage": "طرح فروش با موفقیت اضافه شد",
+ "ratePlanDeleteSuccessMessage": "طرح فروش با موفقیت حذف شد",
+ "ratePlanDeleteConfirmMessage": "آیا از حذف این طرح فروش اطمینان دارید؟",
+ "ratePlanRateAddSuccessMessage": "نرخ طرح فروش با موفقیت اضافه شد",
+ "ratePlanRateEditSuccessMessage": "نرخ طرح فروش با موفقیت ویرایش شد",
+ "ratePlanRateDeleteSuccessMessage": "نرخ طرح فروش بار موفقیت حذف شد",
+ "ratePlanRateDeleteConfirmMessage": "آیا از حذف این نرخ طرح فروش اطمینان دارید؟",
+ "ratePlanChannelDeleteConfrimMessage": "آیا از حذف این کانال طرح فروش اطمینان دارید؟",
+ "ratePlanChannelDeleteSuccessMessage": "کانال طرح فروش با موفقیت حذف شد",
+ "ratePlanChannelAddSuccessMessage": "کانال طرح فروش با موفقیت ذخیره شد",
+ "noRatePlanRateFound": "نرخ طرح فروش تعریف نشده است",
+ "noRatePlanChannelsFound": "کانال‌ طرح فروش تعریف نشده است",
+ "ratePlanFilters": {
+  "status": "وضعیت",
+  "current": "جاری",
+  "expired": "منقضی شده",
+  "deleted": "حذف شده",
+  "ratePlanType": "نوع فروش",
+  "incentiveType": "نوع مشوق",
+  "arzType": "نوع ارز"
+ },
+ "ratePlanGrid": {
+  "row": "ردیف",
+  "ratePlanName": "نام طرح فروش",
+  "ratePlanType": "نوع طرح فروش",
+  "reserveDate": "تاریخ رزرو",
+  "arrivalDate": "تاریخ ورود",
+  "incentiveType": "نوع مشوق",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "createdAt": "تاریخ ایجاد",
+  "deletedAt": "تاریخ حذف",
+  "actions": "عملیات",
+  "remove": "حذف",
+  "edit": "اصلاح",
+  "ratePlanRate": "ثبت نرخ طرح فروش",
+  "ratePlanChanel": "ثبت کانال طرح فروش"
+ },
+ "newRatePlanModal": {
+  "addTitle": "افزودن طرح فروش",
+  "editTitle": "ویرایش طرح فروش",
+  "ratePlanInfo": "اطلاعات طرح فروش",
+  "ratePlanRates": "نرخ طرح فروش",
+  "ratePlanChannels": "کانال‌ طرح فروش",
+  "confirm": "ذخیره",
+  "cancel": "انصراف"
+ },
+ "newRatePlanForm": {
+  "arrivalDate": "تاریخ ورود",
+  "minNights": "حداقل شب",
+  "reserveDate": "تاریخ رزرو",
+  "ratePlanDays": "روزهای طرح فروش",
+  "limitedMenu": "منوی غذای محدود",
+  "withLunch": "نهار دارد",
+  "comment": "توضیحات",
+  "nonRefundable": "غیرقابل لغو",
+  "refundable": "قابل لغو",
+  "cancelPolicy": "شرایط لغو",
+  "noDiscount": "تخفیف ندارد",
+  "discountRate": "تخفیف درصدی",
+  "fixDiscount": "تخفیف ثابت",
+  "withDinner": "شام دارد",
+  "lunchPrice": "قیمت نهار",
+  "dinnerPrice": "قیمت شام",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "ratePlanName": "نام طرح فروش",
+  "ratePlanType": "نوع طرح فروش",
+  "incentiveType": "نوع مشوق",
+  "arzType": "نوع ارز",
+  "noBreakfast": "بدون صبحانه",
+  "freeChargeMinibar": "مینی بار رایگان",
+  "commissionRate": "درصد کمیسیون"
+ },
+ "newRatePlanFormValidation": {
+  "requiredDate": "تاریخ را وارد کنید",
+  "invalidDate": "تاریخ پایان بعد از تاریخ شروع است",
+  "requiredMinNights": "حداقل شب را وارد کنید",
+  "requiredRatePlanName": "نام طرح را وارد کنید",
+  "requiredRatePlanType": "نوع طرح را انتخاب کنید",
+  "requiredIncentiveType": "نوع مشوق را انتخاب کنید",
+  "requiredArzType": "نوع ارز را انتخاب کنید",
+  "requiredPrice": "قیمت را وارد کنید",
+  "invalidPrice": "قیمت اشتباه است",
+  "requiredCancelationPolicy": "شرایط لغو را انتخاب کنید",
+  "requiredDiscount": "تخفیف را وارد کنید",
+  "invalidDiscount": "تخفیف اشتباه است",
+  "invalidRate": "درصد اشتباه است"
+ },
+ "ratePlanRateModal": {
+  "title": "نرخ طرح فروش"
+ },
+ "ratePlanRateGrid": {
+  "weekDaysRate": "نرخ روزهای هفته",
+  "roomType": "نوع اتاق",
+  "roomRate": "نرخ اتاق",
+  "extraBedRate": "نرخ تخت اضافه",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "remove": "حذف"
+ },
+ "newRatePlanRateModal": {
+  "addTitle": "افزودن نرخ طرح فروش",
+  "editTitle": "ویرایش نرخ طرح فروش",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newRatePlanRateForm": {
+  "roomType": "نوع اتاق",
+  "roomRate": "قیمت اتاق",
+  "extraBedRate": "نرخ تخت اضافه",
+  "rateType": "نوع قیمت",
+  "board": "برد",
+  "min": "حداقل",
+  "max": "حداکثر"
+ },
+ "newRatePlanRateFormValidation": {
+  "requiredRoomType": "نوع اتاق را انتخاب کنید",
+  "requiredRoomRate": "قیمت اتاق را وارد کنید",
+  "requiredExtraBedRate": "قیمت تخت اضافه را وارد کنید",
+  "invalidRate": "نرخ اشتباه است"
+ },
+ "ratePlanChannelGrid": {
+  "channel": "کانال",
+  "channelType": "نوع",
+  "commissionRate": "کمیسیون",
+  "remove": "حذف"
+ },
+ "ratePlanChannelModal": {
+  "title": "کانال های فروش"
+ },
+ "findChannelModal": {
+  "title": "انتخاب کانال",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findChannelForm": {
+  "market": "بازار",
+  "customer": "مشتری"
+ },
+ "findChannelGrid": {
+  "name": "عنوان",
+  "commissionRate": "کمیسیون"
+ }
+}

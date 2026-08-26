@@ -1,0 +1,18 @@
+{
+ "title": "خانه دار ها",
+ "saveNewMaidErrorMessage": "انتخاب خانه دار الزامی است",
+ "saveNewMaidSnackbarMessage": "خانه دار با موفقیت اضافه شد",
+ "removeMaidConfirmBoxMessage": "آیا از حذف خانه دار اطمینان دارید؟",
+ "removeMaidSnackbarMessage": "خانه دار با موفقیت حذف شد",
+ "maidsGrid": {
+  "row": "ردیف",
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "delete": "حذف"
+ },
+ "findMaidModal": {
+  "title": "لیست کاربران خانه داری",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

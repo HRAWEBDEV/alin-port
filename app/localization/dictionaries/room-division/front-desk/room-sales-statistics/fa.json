@@ -1,0 +1,82 @@
+{
+ "title": "آمار فروش اتاق",
+ "roomSalesStatisticsFilter": {
+  "fromDate": "از تاریخ",
+  "untileDate": "تا تاریخ",
+  "customer": "مشتری",
+  "print": "چاپ",
+  "daily": "روزانه",
+  "waiting": "حال و آینده",
+  "withBreakfast": "با صبحانه",
+  "withoutBreakfast": "بدون صبحانه",
+  "withoutTax": "بدون مالیات"
+ },
+ "roomSaleReportDetails": {
+  "totalSalableRooms": "تعداد اتاق قابل فروش",
+  "totalSoldRooms": "تعداد اتاق فروخته شده",
+  "sValueIncome": "خالص درآمد",
+  "aVRTotalSale": "میانگین نرخ فروش",
+  "totalOccupiedRate": "درصد اشغال"
+ },
+ "roomSaleStatisticsGrid": {
+  "row": "ردیف",
+  "salableRooms": "قابل فروش",
+  "soldRooms": "فروخته شده",
+  "roomTypeName": "نوع اتاق",
+  "value": "مبلغ",
+  "adrValue": "میانگین قیمت (ADR)",
+  "occupiedRate": "درصد اشغال"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "row": "ردیف",
+  "name": "نام مشتری"
+ },
+ "dailySalesReportModal": {
+  "title": "آمار فروش روزانه اتاق"
+ },
+ "dailySalesReportFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "customer": "مشتری",
+  "withBreakfast": "با صبحانه",
+  "noBreakfast": "بدون صبحانه",
+  "print": "چاپ",
+  "waiting": "حال و آینده",
+  "withoutTax": "بدون مالیات"
+ },
+ "dailySalesReportGrid": {
+  "date": "تاریخ",
+  "roomType": "نوع اتاق",
+  "amount": "تعداد",
+  "guestCount": "مهمان",
+  "sValue": "مبلغ",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "dailySalesReportDetails": {
+  "totalNight": "جمع اتاق شب",
+  "totalValue": "جمع مبلغ"
+ },
+ "detailsModal": {
+  "title": "گزارش فروش اتاق",
+  "print": "چاپ",
+  "totalSold": "تعداد اتاق فروخته شده",
+  "totalSValue": "جمع کل"
+ },
+ "detailsGrid": {
+  "row": "ردیف",
+  "date": "تاریخ",
+  "roomType": "نوع اتاق",
+  "room": "اتاق",
+  "folioNo": "شماره پذیرش",
+  "invoiceNo": "شماره صورتحساب",
+  "customer": "مشتری",
+  "guestName": "نام مهمان",
+  "roomValue": "اتاق",
+  "bedValue": "تخت اضافه",
+  "halfChargeValue": "نیم شارژ",
+  "otherValue": "سایر"
+ }
+}

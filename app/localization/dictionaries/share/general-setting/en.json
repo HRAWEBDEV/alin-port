@@ -1,0 +1,14 @@
+{
+ "title": "تنظیمات عمومی",
+ "filters": {
+  "sysType": "نوع سیستم",
+  "programName": "نام برنامه"
+ },
+ "grid": {
+  "gridInfo": {
+   "row": "ردیف",
+   "title": "عنوان",
+   "value": "مقدار"
+  }
+ }
+}

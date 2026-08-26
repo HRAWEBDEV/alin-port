@@ -1,0 +1,95 @@
+{
+ "title": "فروش بلیط",
+ "totalAmount": "جمع تعداد",
+ "totalSValue": "جمع مبلغ",
+ "deleteTicketConfirmBoxMessage": "آیا از ابطال بلیط اطمینان دارید؟",
+ "ticketFilters": {
+  "dateType": "نوع تاریخ",
+  "saleDate": "تاریخ فروش",
+  "validDate": "تاریخ اعتبار",
+  "date": "تاریخ",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "venue": "مکان",
+  "print": "چاپ",
+  "valid": "معتبر",
+  "used": "مصرف شده",
+  "ticketNo": "شماره بلیط",
+  "count": "تعداد"
+ },
+ "ticketGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "venue": "مکان",
+  "venueSans": "سانس",
+  "fromTicketNo": "از شماره بلیط",
+  "toTicketNo": "تا شماره بلیط",
+  "customer": "مشتری",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "details": "جزئیات",
+  "cancel": "ابطال"
+ },
+ "newOrEditTicketModal": {
+  "insertTitle": "بلیط جدید",
+  "showTitle": "بلیط",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditTicketForm": {
+  "date": "تاریخ",
+  "cash": "نقدی",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "to": "الی",
+  "ticketType": "نوع بلیط",
+  "ticketNo": "شماره بلیط",
+  "fromNo": "از شماره",
+  "toNo": "تا شماره",
+  "sValue": "مبلغ کل",
+  "noCash": "غیرنقدی",
+  "customer": "مشتری",
+  "search": "جستجو",
+  "venue": "نام مکان یا سرویس",
+  "venueSans": "سانس",
+  "venueSansTime": "زمان سانس",
+  "discountRate": "درصد تخفیف",
+  "amount": "تعداد",
+  "payType": "نوع پرداخت",
+  "bank": "بانک",
+  "pcPos": "کارتخوان",
+  "sendToPcPos": "ارسال به کارتخوان",
+  "payRefNo": "شماره مرجع",
+  "dayOfWeek": "روز هفته"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام تجاری"
+ },
+ "findMemberModal": {
+  "title": "لیست عضویت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findMemberGrid": {
+  "code": "کد",
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "membershipPlanName": "طرح عضویت"
+ },
+ "ticketDetails": {
+  "title": "جزئیات بلیط",
+  "ticketNo": "شماره بلیط",
+  "venue": "مکان ورزشی",
+  "expireDate": "تاریخ انقضا",
+  "usedDate": "تاریخ استفاده شده",
+  "cancelled": "ابطال شده",
+  "cancel": "ابطال"
+ }
+}

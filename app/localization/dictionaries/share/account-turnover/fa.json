@@ -1,0 +1,60 @@
+{
+ "title": "گردش حساب",
+ "filters": {
+  "search": "جستجو",
+  "customer": "مشتری",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "folioNo": "شماره فولیو",
+  "invoiceNo": "شماره صورتحساب",
+  "fromBanlance": "نقل از مانده",
+  "invoices": "صورتحساب ها",
+  "payments": "پرداخت ها",
+  "cashInvoices": "صورتحساب های نقدی",
+  "print": "چاپ",
+  "excelReport": "گزارش اکسل"
+ },
+ "grid": {
+  "row": "ردیف",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "invoiceNo": "شماره صورتحساب",
+  "folioNo": "شماره فولیو",
+  "reserveNo": "شماره رزرو",
+  "comment": "شرح",
+  "docNo": "شماره سند",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "remained": "مانده",
+  "show": "نمایش"
+ },
+ "details": {
+  "totalDebtor": "جمع بدهکار",
+  "totalCreditor": "جمع بستانکار",
+  "remained": "مانده"
+ },
+ "findCustomerModal": {
+  "title": "لیست اشخاص حقوقی",
+  "legalName": "نام حقوقی",
+  "nationalId": "شناسه ملی",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findFolioModal": {
+  "title": "لیست فولیو",
+  "search": "جستجو"
+ },
+ "findFolioGrid": {
+  "row": "ردیف",
+  "folioNo": "شماره پذیرش",
+  "folioName": "نام"
+ },
+ "findInvoiceModal": {
+  "title": "لیست صورتحساب",
+  "search": "جستجو"
+ },
+ "findInvoiceGrid": {
+  "invoiceNo": "شماره صورتحساب",
+  "customer": "مشتری"
+ }
+}

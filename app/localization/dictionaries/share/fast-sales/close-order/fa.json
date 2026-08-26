@@ -1,0 +1,29 @@
+{
+ "closeInvoiceWithRemainedConfirmMessage": "آیا از بستن حساب با مانده اطمینان دارید؟",
+ "closeInvoiceModal": {
+  "title": "بستن حساب",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "closeInvoiceForm": {
+  "orderNo": "شماره سفارش",
+  "tableNo": "شماره میز",
+  "remained": "مانده حساب",
+  "quickPayment": "پرداخت سریع",
+  "payType": "نوع پرداخت",
+  "bank": "بانک",
+  "payRef": "شماره مرجع",
+  "pcPos": "کارتخوان",
+  "sendToPcPos": "ارسال به کارتخوان",
+  "toGetPayRefNoClickSendToPcPos": "برای پرداخت کلید ارسال به کارتخوان را بزنید",
+  "sendToKitchen": "ارسال به آشپزخانه",
+  "pay": "پرداخت",
+  "printCashbox": "چاپ رسید صندوق"
+ },
+ "closeInvoiceFormValidation": {
+  "requiredPayType": "نوع پرداخت را انتخاب کنید",
+  "requiredBank": "نوع بانک را انتخاب کنید",
+  "requiredPcPos": "نوع کارتخوان را انتخاب کنید",
+  "requiredPayRef": "شماره مرجع را وارد کنید"
+ }
+}

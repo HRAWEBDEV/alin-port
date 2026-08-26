@@ -1,0 +1,22 @@
+{
+ "title": "سوابق تسویه ها",
+ "total": "جمع",
+ "settlementFilters": {
+  "customer": "مشتری",
+  "program": "نام زیرسیستم",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "cash": "تسویه نقدی",
+  "prePayment": "تسویه از محل پیش دریافت",
+  "cost": "تسویه به حساب هزینه"
+ },
+ "settlementGrid": {
+  "date": "تاریخ",
+  "invoiceNo": "شماره صورتحساب",
+  "folioNo": "شماره پذیرش",
+  "guestName": "نام مهمان",
+  "customerName": "نام مشتری",
+  "sValue": "مبلغ",
+  "invoice": "صورتحساب"
+ }
+}

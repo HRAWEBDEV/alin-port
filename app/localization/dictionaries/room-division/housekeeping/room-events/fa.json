@@ -1,0 +1,45 @@
+{
+ "title": "رویدادهای اتاق",
+ "deleteRoomEventMessage": "آیا از حذف این رویداد اطمینان دارید؟",
+ "eventsFilters": {
+  "room": "اتاق",
+  "date": "تاریخ",
+  "eventType": "نوع رویداد",
+  "search": "جستجو",
+  "done": "انجام شده",
+  "doable": "قابل انجام",
+  "print": "چاپ"
+ },
+ "eventsGrid": {
+  "date": "تاریخ",
+  "room": "اتاق",
+  "eventName": "عنوان رویداد",
+  "comment": "توضیحات",
+  "userName": "نام کاربر",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "register": "ثبت"
+ },
+ "newOrEditRoomEventModal": {
+  "title": "رویداد اتاق",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditRoomEventForm": {
+  "dateTime": "تاریخ و ساعت",
+  "userName": "نام کاربر",
+  "roomLabel": "شماره اتاق",
+  "eventType": "نوع رویداد",
+  "search": "جستجو",
+  "comment": "توضیحات"
+ },
+ "findEventTypeModal": {
+  "title": "رویدادهای اتاق",
+  "search": "جستجو"
+ },
+ "findEventTypeGrid": {
+  "row": "ردیف",
+  "name": "عنوان"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "title": "مشتریان آنلاین",
+ "editSuccessMsg": "با موفقیت ویرایش شد",
+ "cancelConfirmBoxMessage": "آیا از حذف این مشتری مطمئن هستید",
+ "apiCustomersGrid": {
+  "sellerCode": "کد مشتری",
+  "sellerName": "نام کانال فروش",
+  "marketName": "نام بازار",
+  "pmsCustomerName": "نام مشتری",
+  "edit": "اصلاح",
+  "editSuccessMsg": "با موفقیت ویرایش شد",
+  "delete": "حذف",
+  "actions": "عملیات"
+ },
+ "apiCustomersModal": {
+  "title": "مجوز خرید آنلاین",
+  "cancellationLicense": "تایید",
+  "cancel": "انصراف",
+  "customerName": "نام مشتری",
+  "market": "بازار",
+  "marketerr": "لطفا بازار راانتخاب نمایید",
+  "customerNameErr": " مشتری راانتخاب نمایید",
+  "findCustomerModal": {
+   "title": "جستجوی مشتری",
+   "FindCustomerGrid": {
+    "row": "ردیف",
+    "customerName": "نام مشتری"
+   },
+   "confirm": "تایید",
+   "cancel": "انصراف"
+  }
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "title": "اساتید و مربیان",
+ "changeTrainerStateConfirmMessage": "آیا از تغییر وضعیت استاد یا مربی اطمینان دارید؟",
+ "removeTrainerConfirmMessage": "آیا از حذف استاد یا مربی اطمینان دارید؟",
+ "returnCashConfirmMessage": "آیا از برگشت زدن این رکورد اطمینان دارید؟",
+ "trainersFilters": {
+  "active": "فعال",
+  "disabled": "غیر فعال",
+  "deleted": "حذف شده",
+  "search": "جستجو"
+ },
+ "trainersGrid": {
+  "code": "کد",
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "gender": "جنسیت",
+  "nationalCode": "شناسه ملی",
+  "phoneNo": "شماره تماس",
+  "active": "فعال",
+  "deleted": "حذف شده",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "edit": "اصلاح",
+  "class": "کلاس",
+  "finance": "مالی",
+  "delete": "حذف",
+  "note": "یادداشت",
+  "disabled": "غیر فعال"
+ },
+ "newOrEditTrainerModal": {
+  "title": "فرم ثبت نام",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditTrainerForm": {
+  "fromPersonsList": "از لیست اشخاص",
+  "code": "کد اختصاصی",
+  "registerTime": "زمان ثبت نام",
+  "userPerson": "ثبت نام کننده",
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "gender": "جنسیت",
+  "birthDate": "تاریخ تولد",
+  "nationality": "ملیت",
+  "nationalCode": "کد ملی",
+  "educationLevel": "سطح تحصیلات",
+  "educationField": "رشته تحصیلی",
+  "phoneNo": "شماره تماس",
+  "email": "ایمیل",
+  "address": "آدرس",
+  "comment": "توضیحات"
+ },
+ "paymentsModal": {
+  "title": "دریافت و پرداخت",
+  "sumValues": "جمع مبلغ"
+ },
+ "paymentsForm": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "print": "چاپ"
+ },
+ "paymentsGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "payType": "نوع پرداخت",
+  "payRefNo": "شماره عطف",
+  "payRefDate": "تاریخ عطف",
+  "classCode": "کد کلاس",
+  "receive": "دریافت",
+  "payment": "پرداخت",
+  "description": "شرح",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "return": "برگشت",
+  "receipt": "رسید"
+ },
+ "newPaymentModal": {
+  "title": "دریافت و پرداخت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newPaymentModalForm": {
+  "dateTime": "تاریخ و ساعت",
+  "serial": "سریال",
+  "currency": "نوع ارز",
+  "docType": "نوع سند",
+  "for": "بابت",
+  "amount": "مبلغ",
+  "paymentType": "نوع پرداخت",
+  "paymentNumber": "شماره رسید پرداخت",
+  "paymentDate": "تاریخ پرداخت",
+  "bankAccount": "حساب بانکی",
+  "customerName": "به حساب",
+  "comment": "توضیحات",
+  "classCode": "کد کلاس"
+ },
+ "personModal": {
+  "title": "اشخاص",
+  "search": "جستجو",
+  "personType": "نوع"
+ },
+ "personGrid": {
+  "row": "ردیف",
+  "name": "نام و نام خانوادگی"
+ },
+ "classesModal": {
+  "title": "کلاس ها",
+  "search": "جستجو"
+ },
+ "classesGrid": {
+  "code": "کد کلاس",
+  "name": "نام کلاس"
+ }
+}

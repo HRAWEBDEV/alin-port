@@ -1,0 +1,30 @@
+{
+ "title": "چاپگرها",
+ "addSuccessMsg": "چاپگر با موفقیت ایجاد شد",
+ "editedSuccssMsg": "چاپگر با موفقیت ویرایش شد",
+ "deletedSuccess": "چاپگر با موفقیت حذف شد",
+ "deleteMsg": "آیا از حذف چاپگر اطمینان دارید؟",
+ "printersGrid": {
+  "row": "ردیف",
+  "address": "آدرس",
+  "program": "برنامه",
+  "PrintCount": "تعداد پرینت",
+  "actions": "عملیات",
+  "default": "پیش فرض",
+  "delete": "حذف",
+  "edit": "اصلاح"
+ },
+ "printersModal": {
+  "editTitle": "ویرایش چاپگر",
+  "addTitle": "تعریف چاپگر",
+  "addressErrMsg": "آدرس را وارد نمایید",
+  "printCountErrMsg": "تعداد پرینت را وارد نمایید",
+  "programErrMsg": "برنامه را وارد نمایید",
+  "name": "عنوان",
+  "printCount": "تعداد پرینت",
+  "default": "پیش فرض",
+  "program": "برنامه",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "title": "،Turnover",
+ "filters": {
+  "bankName": "نام بانک",
+  "date": "Date",
+  "shift": "Shift",
+  "cashier": "Cashier",
+  "paymentType": "Payment type",
+  "actionType": "Behalf",
+  "currency": "Currency",
+  "closeCash": "Close the Box"
+ },
+ "receiptAndPayment": {
+  "title": "Fund receipt and payment",
+  "form": {
+   "valueErr": "Enter Amount",
+   "bankAccountErr": "Enter Bank Account",
+   "paymentDateErr": "Enter payment Date",
+   "systemNameErr": "Enter System Name",
+   "docErr": "Enter Document Type",
+   "forErr": "Enter Behalf",
+   "paymentTypeErr": "Enter payment Type",
+   "referenceTypeErr": "Enter Refrence Type ",
+   "referenceNumberErr": "Enter Refrence Number",
+   "arzErr": "Enter Currency Type",
+   "roomNumErr": "Enter Room Number",
+   "cashName": "Cash Box Name",
+   "dateTime": "Date and Time",
+   "serial": "Serial",
+   "subsystemName": "Pprogram Name",
+   "currency": "Currency",
+   "docType": "Document type",
+   "for": "Behalf",
+   "amount": "Amount",
+   "paymentType": "Payment type",
+   "paymentNumber": "Payment receipt number",
+   "paymentDate": "Payment Date",
+   "bankAccount": "Bank Account",
+   "customerName": "Customer Name",
+   "referenceType": "Refrence Type",
+   "referenceNumber": "Refrence Number",
+   "search": "Search",
+   "roomNumber": "Room Number",
+   "docDescription": "Description of the document",
+   "receiptAndPaymentEditSuccessMessage": "Successfully edited",
+   "receiptAndPaymentAddSuccessMessage": "Successfully created",
+
+   "findCustomerModal": {
+    "title": "Customer List",
+    "grid": {
+     "gridInfo": {
+      "row": "ID",
+      "name": "Customer Name"
+     }
+    },
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+   },
+   "findRefrenceModal": {
+    "title": "Reference Number List",
+    "grid": {
+     "gridInfo": {
+      "row": "ID",
+      "refrenceNum": "Refrence Number",
+      "value": "Comment"
+     }
+    },
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+   }
+  },
+  "cancel": "Cancel",
+  "confirm": "Confirm"
+ },
+ "grid": {
+  "acceptMsg": "Are you sure to Return?",
+  "bankName": "نام بانک",
+  "gridInfo": {
+   "date": "Date",
+   "time": "Time",
+   "shift": "Shift",
+   "payRefNo": "Behalf",
+   "comment": "Comment",
+   "docType": "Type",
+   "docNo": "Number",
+   "roomNo": "Room",
+   "receive": "Receive",
+   "pay": "Payment",
+   "arzName": "Currency",
+   "payType": "Type",
+   "payDate": "Milestone date",
+   "payNo": "Inflection number",
+   "actions": "Actions",
+   "receipt": "Receipt",
+   "edit": "Edit",
+   "return": "Return",
+   "doc": "Document",
+   "amount": "Amount",
+   "payDetail": "Payment Information"
+  },
+  "returnSuccessMsg": "با موفقیت برگشت داده شد"
+ },
+ "actions": {
+  "cashName": "Name of the fund",
+  "totalReceive": "Total Receive",
+  "totalPay": "Total payment",
+  "remaining": "Remaining",
+  "actions": "Actions",
+  "showCash": "View the box",
+  "payAndReceive": "Receive and pay",
+  "receiptFromCashiers": "Received from cashiers",
+  "receiptFromCashiersModal": {
+   "successConfirmMsg": "Done Successfully",
+   "title": "Received from cashiers",
+   "form": {
+    "cashName": "Cash Name",
+    "dateTime": "Date and Time",
+    "serial": "Serial",
+    "payer": "Payer",
+    "currency": "Currency",
+    "docType": "Document Type",
+    "payRef": "Behalf",
+    "amount": "Amount",
+    "payType": "Payment type",
+    "docDetail": "Description of the document",
+    "amountErr": "مبلغ را وارد نمایید",
+    "payerTypeErr": "پرداخت کننده را تعیین نمایید"
+   },
+   "cancel": "Cancel",
+   "confirm": "Confirm"
+  },
+  "cashier": "Cashier",
+  "cashierModal": {
+   "title": "Cashier",
+   "closeCash": "Close the Cash",
+   "cancel": "اCancel",
+   "print": "Print",
+   "filters": {
+    "cashier": "Cashier",
+    "fromDate": "From Date"
+   },
+   "grid": {
+    "gridInfo": {
+     "row": "ID",
+     "cashName": "Name of the fund",
+     "date": "Date",
+     "time": "Time",
+     "show": "Show",
+     "cash": "Cash Desk",
+     "start": "start",
+     "end": "End"
+    },
+    "detailModal": {
+     "title": "Details of the fund",
+     "filters": {
+      "paymentType": "Payment type",
+      "currency": "Currency"
+     },
+     "grid": {
+      "gridInfo": {
+       "date": "Date",
+       "time": "Time",
+       "comment": "Comment",
+       "docType": "Document number",
+       "docNo": "Document number",
+       "receive": "Receive",
+       "pay": "Payment",
+       "arzName": "Currency",
+       "payType": "Payment type"
+      }
+     },
+     "results": {
+      "totalReceive": "Sum Received",
+      "totalPay": "Total Payment",
+      "remaining": "Remaining"
+     },
+     "cancel": "Cancel",
+     "confirm": "Confirm"
+    }
+   },
+   "closeCashModal": {
+    "closeCash": "Close the Cash",
+    "grid": {
+     "gridInfo": {
+      "currency": "Currency",
+      "receive": "Receive",
+      "pay": "Pay",
+      "remaining": "remaining"
+     }
+    },
+    "cancel": "Cancel"
+   }
+  },
+
+  "nonCash": "Non-cash",
+  "print": "Print"
+ }
+}

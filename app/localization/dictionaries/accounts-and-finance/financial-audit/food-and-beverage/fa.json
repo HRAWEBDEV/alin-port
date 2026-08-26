@@ -1,0 +1,98 @@
+{
+ "title": "گردش حساب رستوران",
+ "sendMoadianConfirmMessage": "آیا از ارسال این آیتم به سامانه مودیان اطمینان دارید؟",
+ "sendMoadianSuccessMessage": "آیتم با موفقیت به سامانه مودیان ارسال شد",
+ "sendDocSuccessMessage": "سند با موفقیت ارسال شد",
+ "invoiceFilters": {
+  "date": "تاریخ",
+  "customer": "مشتری",
+  "saleType": "نوع سفارش",
+  "saleTime": "وعده",
+  "restaurantType": "نوع رستوران",
+  "generateExcellReport": "گزارش اکسل"
+ },
+ "invoiceGrid": {
+  "orderNo": "شماره",
+  "saleTime": "وعده",
+  "customer": "مشتری",
+  "subscriber": "مشترک",
+  "contract": "قرارداد",
+  "customerNationalCode": "شناسه ملی",
+  "saleType": "نوع سفارش",
+  "price": "قیمت",
+  "tax": "مالیات",
+  "service": "سرویس",
+  "discount": "تخفیف",
+  "totalValue": "مبلغ",
+  "totalPrice": "پرداختی",
+  "remainded": "مانده",
+  "actions": "عملیات",
+  "invoice": "صورتحساب",
+  "moadianService": "ارسال مودیان",
+  "transactions": "تراکنش ها",
+  "sendDoc": "ارسال سند",
+  "sendTaxStatus": "ارسال مودیان",
+  "sendDocStatus": "ارسال سند"
+ },
+ "invoiceDatails": {
+  "totalPrice": "جمع مبلغ",
+  "cashPayment": "جمع دریافتی صندوق",
+  "remainded": "مانده"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام تجاری",
+  "customerTypeName": "نوع",
+  "name": "نام حقیقی یا حقوقی",
+  "show": "نمایش"
+ },
+ "sendDocModal": {
+  "title": "ارسال سند",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "sendDocForm": {
+  "privatePerson": "حقیقی",
+  "legalPerson": "حقوقی",
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "nationalCode": "کدملی",
+  "price": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "totalPrice": "جمع کل",
+  "payment": "پرداختی",
+  "remainded": "مانده",
+  "docNo": "شماره سند",
+  "comment": "توضیحات"
+ },
+ "sendDocFormValidation": {
+  "requiedAccNumber": "شماره سند را وارد کنید"
+ },
+ "transactoinsModal": {
+  "title": "تراکنش ها",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "transactionsFilters": {
+  "customer": "مشتری"
+ },
+ "transactionsGrid": {
+  "date": "تاریخ",
+  "price": "مبلغ",
+  "paymentType": "نوع پرداخت",
+  "bank": "بانک",
+  "payRef": "شماره مرجع",
+  "accNo": "شماره سند",
+  "sendDoc": "ارسال سند"
+ },
+ "transactionDetail": {
+  "totalPrice": "جمع مبلغ"
+ }
+}

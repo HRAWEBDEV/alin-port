@@ -1,0 +1,47 @@
+{
+ "reservePaymentModal": {
+  "title": "پیش پرداخت های رزرو",
+  "sumCashes": "جمع مبلغ"
+ },
+ "reservePaymentGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "amount": "مبلغ",
+  "currency": "نوع ارز",
+  "paymentType": "نوع پرداخت",
+  "payRefNo": "شماره عطف",
+  "payRefDate": "تاریخ عطف",
+  "description": "شرح",
+  "bank": "بانک",
+  "group": "گروه",
+  "guest": "مهمان",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "remove": "حذف",
+  "return": "برگشت",
+  "comment": "توضیحات",
+  "receipt": "رسید"
+ },
+ "reserveDepositModal": {
+  "addTitle": "دریافت و پرداخت جدید",
+  "editTitle": "ویرایش دریافت و پرداخت",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "reserveDeopositForm": {
+  "docType": "نوع سند",
+  "date": "تاریخ و ساعت",
+  "serialNo": "شماره سریال",
+  "price": "مبلغ",
+  "arz": "نوع ارز",
+  "payType": "نوع پرداخت",
+  "cashType": "بابت",
+  "payRefNo": "شماره رسید پرداخت",
+  "payDate": "تاریخ پرداخت",
+  "bankAccount": "حساب بانکی",
+  "customer": "به حساب",
+  "pcPos": "کارتخوان",
+  "sendToPcPos": "ارسال به کارتخوان",
+  "comment": "توضیحات"
+ }
+}

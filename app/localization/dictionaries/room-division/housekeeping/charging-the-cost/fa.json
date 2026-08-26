@@ -1,0 +1,88 @@
+{
+ "title": "شارژ هزينه به حساب مهمان",
+ "revertConfirmBoxMessage": "آیا از برگشت هزینه اطمینان دارید؟",
+ "deleteConfirmBoxMessage": "آیا از حذف هزینه اطمینان دارید؟",
+ "chargingTheCostFilter": {
+  "room": "اتاق",
+  "date": "تاریخ",
+  "itemProgram": "عنوان"
+ },
+ "chargingTheCostGridInfo": {
+  "date": "تاریخ",
+  "roomLabel": "اتاق",
+  "title": "عنوان",
+  "count": "تعداد",
+  "price": "مبلغ",
+  "discount": "تخفیف",
+  "serviceRate": "سرویس",
+  "taxRate": "مالیات",
+  "totalPrice": "جمع کل",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "show": "نمایش",
+  "return": "برگشت",
+  "delete": "حذف"
+ },
+ "newChargingTheCostsModal": {
+  "title": "هزینه های مهمان",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newChargingTheCostsForm": {
+  "dateTime": "تاریخ و ساعت",
+  "currency": "نوع ارز",
+  "unitPrice": "قیمت واحد",
+  "itemName": "عنوان",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "rate": "ثابت",
+  "ratio": "درصد",
+  "discountRate": "درصد تخفیف",
+  "discountPrice": "مبلغ تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "comment": "توضیحات"
+ },
+ "findItemModal": {
+  "title": "انتخاب هزینه",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findItemGrid": {
+  "itemName": "عنوان"
+ },
+ "findRoomModal": {
+  "title": "اتاق ها",
+  "search": "جستجو"
+ },
+ "findRoomGrid": {
+  "row": "ردیف",
+  "roomLabel": "شماره اتاق",
+  "roomTypeName": "نوع اتاق"
+ },
+ "showOrderModal": {
+  "title": "جزئیات سفارش",
+  "print": "چاپ",
+  "word": "فایل ورد (Word)"
+ },
+ "showOrderDetails": {
+  "total": "جمع",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "payable": "قابل پرداخت",
+  "payment": "پرداخت",
+  "remain": "مانده"
+ },
+ "showOrderGrid": {
+  "code": "کد",
+  "name": "عنوان",
+  "price": "قیمت",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع"
+ }
+}

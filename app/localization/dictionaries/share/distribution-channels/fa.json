@@ -1,0 +1,68 @@
+{
+ "title": "کانال های فروش آنلاین",
+ "saveSelectedCustomerErrorMessage": "انتخاب مشتری الزامی است",
+ "customerAddSuccessMessage": "مشتری با موفقیت اضافه شد",
+ "customerUpdateSuccessMessage": "مشتری با موفقیت ویرایش شد",
+ "noCompanyOrPersonIsSelected": "شخص را انتخاب کنید",
+ "saveOrUpdateItemProgramSnackbarMessage": "با موفقیت ذخیره شد",
+ "deleteChannelCustomerConfirmBoxMessage": "آیا از حذف مشتری اطمینان دارید ؟",
+ "grid": {
+  "actions": "عملیات",
+  "row": "ردیف",
+  "channelName": "نام کانال",
+  "channelType": "نوع کانال",
+  "customerName": "نام مشتری",
+  "permissionToBuyOnline": "مجوز خرید",
+  "wageRate": "درصد کارمزد",
+  "edit": "اصلاح",
+  "permisions": "مجوزها"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "cancel": "لغو",
+  "confirm": "تایید",
+  "row": "ردیف",
+  "name": "نام"
+ },
+ "modal": {
+  "requiredTitle": "عنوان را وارد کنید",
+  "editSuccessMsg": "با موفقیت ویرایش شد",
+  "createSuccessMsg": "با موفقیت اضافه شد",
+  "title": "کانال های فروش آنلاین",
+  "id": "شناسه",
+  "salesChannelName": "نام کانال فروش",
+  "customerName": "نام مشتری",
+  "permissionToBuyOnline": "مجوز خرید",
+  "wageRate": "درصد کارمزد",
+  "accept": "تایید",
+  "cancel": "انصراف",
+  "customerNameErr": "لطفا نام مشتری را وارد نمایید"
+ },
+ "permissionModal": {
+  "title": "مشتریان مجاز برای خرید از این کانال",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "permissionGrid": {
+  "row": "ردیف",
+  "name": "نام تجاری",
+  "delete": "حذف"
+ },
+ "findChannelCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findChannelCustomerGrid": {
+  "customerCode": "کد مشتری",
+  "brand": "نام تجاری",
+  "customerType": "نوع مشتری",
+  "market": "بازار",
+  "commissionRate": "درصد کمیسیون",
+  "nameOrLegalName": "نام حقیقی یا حقوقی",
+  "select": "انتخاب",
+  "show": "نمایش",
+  "fullName": "نام و نام خانوادگی"
+ }
+}

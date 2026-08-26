@@ -1,0 +1,76 @@
+{
+ "reserveLetterModal": {
+  "title": "اعلام رزرو",
+  "delete": "حذف",
+  "deleteResLetterMessage": "آیا از حذف اطلاعات اعلام رزرو اطمینان دارید؟",
+  "print": "چاپ"
+ },
+ "reserveLetterForm": {
+  "saveResLetterMessage": "اعلام رزرو با موفقیت ذخیره شد",
+  "updateResLetterMessage": "اعلام رزرو با موفقیت اصلاح شد",
+  "respectedManagement": "مدیریت محترم",
+  "letterNo": "شماره",
+  "letterDate": "تاریخ",
+  "refLetterNumber": "عطف به نامه شماره",
+  "date": "مورخه",
+  "reserve": "رزرو آقا/خانم",
+  "toTheNumber": "به شماره",
+  "fromDate": "از تاریخ",
+  "duration": "به مدت",
+  "night": "شب",
+  "and": "و",
+  "count": "تعداد",
+  "room": "اتاق",
+  "price": "به مبلغ",
+  "rial": "ریال",
+  "priceConfirmedText": "مورد تایید می باشد.",
+  "letterText": "خواهشمند است دستور فرمایید مبلغ رزرو به یکی از شماره حساب های ذیل نامه واریز و",
+  "remmittanceText": "حواله مربوطه حداکثر",
+  "toDate": "تا تاریخ",
+  "sendHotelText": "به این هتل ارسال گردد.",
+  "selectText": "انتخاب متن",
+  "sendLink": "ارسال لینک",
+  "comment": "توضیحات",
+  "confirm": "تایید",
+  "accordingComment": "طبق توضیحات",
+  "settleType": "شرایط پرداخت"
+ },
+ "reserveLetterRoomsGrid": {
+  "arrivalDate": "تاریخ ورود",
+  "departureDate": "تاریخ خروج",
+  "roomType": "نوع اتاق",
+  "roomsCount": "تعداد",
+  "roomPrice": "بهای هر اتاق شب",
+  "extraBedCount": "تخت اضافه",
+  "halfPriceCount": "نیم بها",
+  "discountRate": "درصد تخفیف"
+ },
+ "reserveLetterBankAccGrid": {
+  "accountNo": "شماره حساب",
+  "accountOwnerName": "نام صاحب حساب",
+  "bankNameWithBranch": "نام بانک و شعبه",
+  "branchCode": "کد شعبه",
+  "cardNo": "شماره کارت",
+  "uniqueNo": "شماره شبا"
+ },
+ "reserveLetterFindNotes": {
+  "title": "متن های پیشفرض",
+  "search": "جستجو",
+  "row": "ردیف",
+  "text": "متن",
+  "actions": "عملیات",
+  "new": "جدید",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "deleteNoteConfirmBoxMessage": "آیا از حذف این متن اطمینان دارید؟",
+  "result": "نتایج",
+  "prev": "قبلی",
+  "next": "بعدی",
+  "select": "انتخاب"
+ },
+ "newOrEditLetterNote": {
+  "title": "متن پیشفرض",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "title": "لیست سفارشات",
+ "total": "جمع کل",
+ "cancelOrderConfirmMessage": "آیا از ابطال این سفارش اطمینان دارید؟",
+ "cancelOrderSuccessMessage": "سفارش با موفقیت حذف شد",
+ "allocateTableSuccessMessage": "میز با موفقیت تخصیص داده شد",
+ "orderListFilters": {
+  "title": "فیلترهای سفارش",
+  "search": "جستجو",
+  "orderType": "نوع سفارش",
+  "saleType": "نوع فروش",
+  "saleTime": "نوبت سفارش",
+  "orderState": "وضعیت سفارش",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "subscriber": "مشترک",
+  "customer": "مشتری",
+  "employee": "کارمند",
+  "removeFilters": "حذف تمامی فیلترها",
+  "orderNo": "شماره سفارش",
+  "filters": "نمایش فیلترها",
+  "contractNo": "شماره قرارداد"
+ },
+ "orderListGrid": {
+  "date": "تاریخ",
+  "orderNo": "شماره",
+  "dailyNo": "سریال روزانه",
+  "orderType": "نوع",
+  "saleType": "نوع فروش",
+  "customerName": "نام مشتری",
+  "saleTime": "نوبت",
+  "tableNo": "میز",
+  "payable": "مبلغ",
+  "payment": "نقدی",
+  "orderDateTime": "زمان سفارش",
+  "actions": "عملیات",
+  "preview": "نمایش",
+  "totalValue": "غیرنقدی",
+  "edit": "اصلاح",
+  "cancel": "ابطال",
+  "selectTable": "انتخاب میز",
+  "closeOrder": "بستن حساب",
+  "orderCenterPrint": "چاپ سفارشات مراکز",
+  "name": "نام و نام خانوادگی"
+ },
+ "findCustomerModal": {
+  "title": "انتخاب مشتری",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findCustomerGrid": {
+  "customerCode": "کد مشتری",
+  "brand": "نام تجاری",
+  "customerType": "نوع مشتری",
+  "market": "بازار"
+ },
+ "findEmployeeModal": {
+  "title": "کارمندان",
+  "code": "کد",
+  "name": "نام",
+  "lastname": "نام خانوادگی"
+ },
+ "findSubscriberModal": {
+  "title": "انتخاب مشترک",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findSubscriberGrid": {
+  "name": "نام"
+ },
+ "findTableModal": {
+  "title": "انتخاب میز",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findTableGrid": {
+  "tableNo": "شماره میز"
+ },
+ "findTableOption": {
+  "openTable": "حساب میز باز شود"
+ },
+ "findContractModal": {
+  "title": "لیست قرارداد ها"
+ },
+ "findContractGrid": {
+  "contractNo": "شماره قرارداد"
+ }
+}

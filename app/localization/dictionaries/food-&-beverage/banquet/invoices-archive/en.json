@@ -1,0 +1,58 @@
+{
+ "title": "لیست صورتحساب ها",
+ "invoicesFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "contractNo": "شماره قرارداد",
+  "orderNo": "شماره سفارش",
+  "invoiceNo": "شماره صورتحساب",
+  "customer": "مشتری"
+ },
+ "invoicesGrid": {
+  "row": "ردیف",
+  "date": "تاریخ",
+  "invoiceNo": "شماره صورتحساب",
+  "orderNo": "شماره سفارش",
+  "contractNo": "شماره قرارداد",
+  "customerName": "نام مشتری",
+  "price": "قیمت",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع",
+  "remained": "مانده",
+  "preview": "نمایش"
+ },
+ "contractModal": {
+  "title": "جستجوی شماره قرارداد",
+  "row": "ردیف",
+  "contractNo": "شماره قرارداد",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "search": "جستجو"
+ },
+ "orderModal": {
+  "title": "جستجوی شماره سفارش",
+  "row": "ردیف",
+  "orderNo": "شماره سفارش",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "search": "جستجو"
+ },
+ "customerModal": {
+  "title": "جستجوی نام مشتری",
+  "row": "ردیف",
+  "customerName": "نام مشتری",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "search": "جستجو"
+ },
+ "invoiceModal": {
+  "title": "جستجوی شماره صورتحساب",
+  "row": "ردیف",
+  "invoiceNo": "شماره صورتحساب",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "search": "جستجو"
+ }
+}

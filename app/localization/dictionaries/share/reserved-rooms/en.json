@@ -1,0 +1,47 @@
+{
+ "title": "اتاق های رزرو شده",
+ "filters": {
+  "date": "تاریخ",
+  "floor": "طبقه",
+  "roomType": "نوع اتاق",
+  "roomOccupied": "اشغال",
+  "roomService": "سرویس",
+  "roomState": "وضعیت",
+  "room": "اتاق"
+ },
+ "grid": {
+  "roomNumber": "شماره اتاق",
+  "floor": "طبقه",
+  "roomType": "نوع اتاق",
+  "roomOccupied": "اشغال",
+  "roomService": "سرویس",
+  "roomState": "وضعیت",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "todayCheckin": "چک این امروز",
+  "todayCheckout": "چک اوت امروز",
+  "noShow": "نوشو",
+  "earlyCheckin": "نیم شارژ ورود",
+  "lateCheckout": "نیم شارژ خروج",
+  "guestsNumber": "تعداد مهمانان",
+  "extraBed": "تخت اضافه",
+  "customerName": "مشتری",
+  "registrationNumber": "شماره پذیرش",
+  "changeState": "تغییر وضعیت",
+  "changeStateModal": {
+   "title": "تغییر وضعیت اتاق",
+   "form": {
+    "roomState": "وضعیت اتاق",
+    "checkinDate": "تاریخ ورود",
+    "checkoutDate": "تاریخ خروج",
+    "guestFirstName": "نام مهمان",
+    "guestLastName": "نام خانوادگی مهمان",
+    "customerName": "مشتری",
+    "state": "وضعیت",
+    "service": "سرویس"
+   },
+   "cancel": "انصراف",
+   "confirm": "تایید"
+  }
+ }
+}

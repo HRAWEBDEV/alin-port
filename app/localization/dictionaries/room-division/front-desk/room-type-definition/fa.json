@@ -1,0 +1,146 @@
+{
+ "title": "تعریف انواع اتاق",
+ "roomTypeAddSuccessMessage": "نوع اتاق با موفقیت اضافه شد",
+ "roomTypeUpdateSuccessMessage": "نوع اتاق با موفقیت ویرایش شد",
+ "deleteRoomTypeSuccessMessage": "نوع اتاق با موفقیت حذف شد",
+ "deleteRoomTypeConfirmBox": "آیا از حذف نوع اتاق اطمینان دارید؟",
+ "deleteRoomTypeBedConfirmBox": "آیا از حذف نوع تخت اطمینان دارید؟",
+ "roomTypeDefinitionFilters": {
+  "sysRoomType": "نوع سیستمی",
+  "roomTypeGroup": "گروه",
+  "roomVision": "چشم انداز",
+  "minibarType": "نوع مینی بار",
+  "minibarTypeList": "لیست انواع مینی بار",
+  "breakfastType": "نوع صبحانه",
+  "breakfastTypeList": "لیست انواع صبحانه"
+ },
+ "breakfastTypesModal": {
+  "title": "انواع صبحانه"
+ },
+ "minibarTypesModal": {
+  "title": "انواع مینی بار"
+ },
+ "roomTypeDefinitionGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "sysRoomType": "نوع سیستمی",
+  "group": "گروه",
+  "nickName": "نام اختصاری",
+  "numOfBed": "تعداد تخت",
+  "capacity": "حداکثر ظرفیت",
+  "vision": "چشم انداز",
+  "numberOfRooms": "تعداد اتاق",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "rooms": "اتاق ها",
+  "delete": "حذف",
+  "facility": "امکانات",
+  "gallery": "عکس ها",
+  "bedType": "انواع تخت"
+ },
+ "newRoomTypeDefinitionModal": {
+  "addTitle": "تعریف نوع اتاق",
+  "editTitle": "ویرایش نوع اتاق",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newRoomTypeDefinitionForm": {
+  "roomPriceRateRatio": "نسبت نرخ با قیمت اتاق",
+  "roomType": "نوع اتاق",
+  "title": "عنوان",
+  "group": "گروه",
+  "systemType": "نوع سیستمی",
+  "numOfBed": "تعداد تخت",
+  "maxCapacity": "حداکثر ظرفیت",
+  "nickName": "نام اختصاری",
+  "vision": "چشم انداز",
+  "extraBed": "تخت اضافه",
+  "onePerson": "یک نفر",
+  "twoPerson": "دو نفر",
+  "threePerson": "سه نفر",
+  "fourPerson": "چهار نفر",
+  "fivePerson": "پنج نفر",
+  "sixPerson": "شش نفر",
+  "creationDate": "تاریح ایجاد",
+  "deleteDate": "تاریخ حذف",
+  "delete": "حذف",
+  "rateRatioWithRoomPrice": "نسبت نرخ با قیمت اتاق",
+  "breakfastType": "نوع صبحانه",
+  "minibarType": "نوع مینی بار"
+ },
+ "newRoomTypeDefinitionFormValidation": {
+  "requiredRoomTypeGroups": "گروه را انتخاب کنید",
+  "requiredSysRoomTypes": "نوع سیستمی اتاق را انتخاب کنید",
+  "requiredNumBed": "تعداد تخت را وارد کنید",
+  "requiredMaxCapacity": "حداکثر ظرفیت را وارد کنید",
+  "requiredNickName": "نام اختصاری را وارد کنید",
+  "requiredBreakfastType": "نوع صبحانه را انتخاب کنید",
+  "requiredMinibarType": "نوع مینی بار را انتخاب کنید",
+  "requiredSortNo": "اولویت نمایش را وارد کنید",
+  "requiredExBed": "تخت اضافه را وارد نمایید",
+  "requiredTitle": "عنوان را وارد کنید"
+ },
+
+ "facilityGrid": {
+  "row": "ردیف",
+  "select": "انتخاب",
+  "name": "عنوان"
+ },
+ "faciliesModal": {
+  "title": "امکانات اتاق",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "galleryModal": {
+  "title": "",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "new": "جدید",
+  "mainImage": "عکس اصلی",
+  "logo": "لوگو",
+  "creatUrl": "ایجاد آدرس عکس",
+  "delete": "حذف",
+  "preview": "مشاهده گالری"
+ },
+ "bedTypegrid": {
+  "row": "ردیف",
+  "bedTypeName": "نوع تخت",
+  "quantity": "تعداد",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "roomTypeBedValidation": {
+  "requiredQuantity": "تعدا تخت را وارد کنید",
+  "requiredBedType": "نوع تخت را مشخص کنید"
+ },
+ "bedTypeNewModal": {
+  "editTitle": "ویرایش نوع تخت",
+  "addTitle": "ایجاد نوع تخت",
+  "quantity": "تعداد",
+  "bedType": "نوع تخت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "bedTypeModal": {
+  "title": "انواع تخت",
+  "cancel": "انصراف"
+ },
+ "uploadFileModal": {
+  "title": "آپلود عکس",
+  "confirm": "ارسال",
+  "cancel": "انصراف",
+  "dragFileHere": "عکس مورد نظر را داخل باکس بکشید و رها کنید.",
+  "upload": "انتخاب عکس",
+  "remove": "حذف",
+  "fileLimitMessage": "حداکثر حجم فایل می تواند ۵مگابایت باشد.",
+  "fileExtension": "فایل باید عکس باشد"
+ },
+ "previewGalleryModal": {
+  "title": "گالری ",
+  "confirm": "ارسال",
+  "cancel": "انصراف"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "title": "انواع خدمات ویژه",
+ "addVipTypeSuccessMessage": "نوع خدمات ویژه با موفقیت اضافه شد",
+ "editVipTypeSuccessMessage": "نوع خدمات ویژه با موفقیت ویرایش شد",
+ "deleteVipTypeSuccessMessage": "نوع خدمات ویژه با موفقیت حذف شد",
+ "deleteVipTypeConfirm": "آیا از حذف نوع خدمات ویژه اطمینان دارید؟",
+ "vipTypeGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "actions": "عملیات",
+  "description": "شرح خدمات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "vipTypeModal": {
+  "addTitle": "افزودن نوع خدمات ویژه",
+  "editTitle": "ویرایش نوع خدمات ویژه",
+  "vipTypeType": "نوع خدمات ویژه",
+  "confirm": "تایید",
+  "description": "شرح خدمات",
+  "cancel": "انصراف"
+ },
+ "vipTypeFormValidation": {
+  "requiredName": "عنوان را وارد کنید",
+  "requiredDescription": "شرح خدمات را وارد کنید"
+ }
+}

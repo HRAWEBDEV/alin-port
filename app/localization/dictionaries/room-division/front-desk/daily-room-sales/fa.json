@@ -1,0 +1,24 @@
+{
+ "title": "گزارش روزانه فروش اتاق",
+ "dailyRoomSalesFilters": {
+  "roomType": "نوع اتاق",
+  "date": "تاریخ",
+  "print": "چاپ"
+ },
+ "dailyRoomSalesGrid": {
+  "noItemFound": "موردی یافت نشد",
+  "room": "اتاق",
+  "saleType": "نوع فروش",
+  "customerName": "نام مشتری",
+  "commissionPercent": "% کمیسیون",
+  "roomRate": "نرخ اتاق",
+  "discountPercent": "% تخفیف",
+  "roomSaleRate": "نرخ فروش اتاق",
+  "extraBedRate": "نرخ تخت اضافه",
+  "extraBedDiscountPercent": "% تخفیف",
+  "extraBedSaleRate": "نرخ فروش تخت اضافه",
+  "extraBed": "تخت اضافه",
+  "halfBoard": "نیم بها",
+  "totalPrice": "قیمت کل"
+ }
+}

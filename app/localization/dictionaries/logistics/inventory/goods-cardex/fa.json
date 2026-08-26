@@ -1,0 +1,43 @@
+{
+ "title": "کاردکس کالا",
+ "wrapperFilters": {
+  "goodsCode": "کد کالا",
+  "goodsName": "نام کالا",
+  "search": "جستجو",
+  "wareHouse": "انبار",
+  "fiscalYear": "سال مالی",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "print": "چاپ",
+  "firstAmount": "موجودی اول دوره",
+  "totalImported": "جمع وارده",
+  "totalExported": "جمع صادره",
+  "lastAmount": "موجودی پایان دوره",
+  "excel": "اکسل"
+ },
+ "wrapperGrid": {
+  "row": "ردیف",
+  "date": "تاریخ",
+  "receiptOrRemittance": "رسید / حواله",
+  "type": "نوع",
+  "goodsNo": "شماره",
+  "unit": "واحد",
+  "imported": "وارده",
+  "exported": "صادره",
+  "inventory": "موجودی",
+  "show": "نمایش"
+ },
+ "findGoodsModal": {
+  "title": "لیست کالاها",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findGoodsGrid": {
+  "row": "ردیف",
+  "code": "کد",
+  "name": "عنوان",
+  "activeInventory": "میزان موجودی",
+  "itemScaleName": "واحد"
+ }
+}

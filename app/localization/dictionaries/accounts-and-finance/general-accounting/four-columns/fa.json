@@ -1,0 +1,51 @@
+{
+ "title": "تراز چهار ستونی",
+ "fourColumnsGrid": {
+  "row": "ردیف",
+  "headerCode": "کد سرفصل",
+  "accountHeaderName": "نام سرفصل حساب",
+  "detail": "جزییات",
+  "turnover": "گردش حساب",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "remained": "مانده"
+ },
+ "fourColumnsFilters": {
+  "owner": "سازمان",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "level": "سطح",
+  "fromCode": "از کد",
+  "toCode": "تا کد",
+  "center": "مرکز",
+  "fromDoc": "از سند",
+  "toDoc": "تا سند",
+  "definitiveDocs": "اسناد قطعی",
+  "normalDocs": "اسناد عادی",
+  "draftDocs": "اسناد پیش نویس",
+  "openning": "افتتاحیه",
+  "closing": "اختتامیه",
+  "closingNonePermentAccounts": "بستن حساب های غیر دایمی",
+  "adjustmentAndClassification": "تعدیل و طبقه بندی",
+  "print": "چاپ",
+  "confirm": "تایید",
+  "search": "جستجو",
+  "generateExcellReport": "گزارش اکسل",
+  "standard": "استاندارد",
+  "accCode": "کد حساب"
+ },
+ "findCodeModal": {
+  "title": "جستجوی کد",
+  "search": "جستجو",
+  "row": "ردیف",
+  "accName": "عنوان حساب",
+  "code": "کد حساب",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "fourColumnsFooter": {
+  "totalDebtor": "جمع بدهکار",
+  "totalCreditor": "جمع بستانکار",
+  "remained": "مانده"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "title": "رزرواسیون",
+ "currentPeriod": "دوره جاری",
+ "prevPeriod": "دوره قبلی",
+ "reload": "بروزرسانی مجدد",
+ "noItemFound": "اطلاعاتی یافت نشد",
+ "dashboardFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "orderByDate": "براساس تاریخ",
+  "reserveConfirm": "ثبت رزرو",
+  "guestAcc": "اقامت مهمان"
+ },
+ "reserveCount": {
+  "title": "تعداد رزرو",
+  "enTitle": "Number"
+ },
+ "reserveNight": {
+  "title": "اتاق شب",
+  "enTitle": "Room Night"
+ },
+ "revenue": {
+  "title": "درآمد کل",
+  "enTitle": "Revenue"
+ },
+ "ADR": {
+  "title": "میانگین نرخ اتاق",
+  "enTitle": "ADR"
+ },
+ "ALOS": {
+  "title": "میانگین مدت اقامت",
+  "enTitle": "ALOS"
+ },
+ "BLT": {
+  "title": "میانگین زمان ثبت تا ورود",
+  "enTitle": "BLT"
+ },
+ "bookingType": {
+  "title": "نوع رزرو برحسب درصد"
+ },
+ "mostReserve": {
+  "title": "ده رزرو کننده برتر"
+ },
+ "reserveChart": {
+  "roomType": "نوع اتاق"
+ }
+}

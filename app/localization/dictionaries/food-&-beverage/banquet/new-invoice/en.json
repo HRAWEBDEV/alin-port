@@ -1,0 +1,151 @@
+{
+ "title": "صورتحساب ضیافت",
+ "invoicesFilters": {
+  "invoiceNo": "شماره صورتحساب",
+  "date": "تاریخ",
+  "customerCodeName": "کد و نام مشتری",
+  "actions": "عملیات",
+  "discount": "تخفیف",
+  "print": "پرینت",
+  "language": "زبان",
+  "closeAccount": "بستن حساب",
+  "payment": "پرداخت",
+  "fa": "فارسی",
+  "en": "انگلیسی"
+ },
+ "invoicesGrid": {
+  "row": "ردیف",
+  "code": "کد",
+  "title": "عنوان",
+  "price": "قیمت",
+  "number": "تعداد",
+  "amount": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "deleteSuccessMsg": "با موفقیت حذف شد",
+  "deleteMsg": "آیا از حذف صورتحساب اطمینان دارید؟",
+  "createsuccessMsg": "با موفقیت اضافه شد",
+  "editsuccessMsg": "با موفقیت ویرایش شد"
+ },
+ "invoicesFooter": {
+  "total": "جمع کل",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "other": "سایر",
+  "payment": "پرداخت",
+  "remained": "مانده"
+ },
+ "discountModal": {
+  "title": "تخفیف قرارداد ضیافت",
+  "allRows": "همه ی ردیف ها",
+  "thisRow": "ردیف جاری",
+  "percent": "درصد",
+  "amount": "مبلغ",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "or": "یا"
+ },
+ "registerOrderModal": {
+  "title": "ثبت سفارش ضیافت ",
+  "registerOrderModalGrid": {
+   "id": "شناسه",
+   "title": "عنوان",
+   "number": "تعداد"
+  },
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "search": "جستجو"
+ },
+ "editInvoiceModal": {
+  "title": "اصلاح سفارش ضیافت",
+  "editInvoiceModalForm": {
+   "code": "کد",
+   "title": "عنوان",
+   "price": "قیمت",
+   "number": "تعداد",
+   "discount": "تخفیف",
+   "service": "سرویس",
+   "tax": "مالیات",
+   "total": "جمع",
+   "tag": "برچسب"
+  },
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+
+ "depositModal": {
+  "title": "دریافت و پرداخت"
+ },
+ "depositGrid": {
+  "print": "چاپ دریافت و پرداخت ها",
+  "returnDepositConfirmBoxMessage": "آیا از برگشت این رکورد اطمینان دارید؟",
+  "returnDepositSnackbarMessage": "با موفقیت برگشت خورد",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "amount": "مبلغ",
+  "currency": "نوع ارز",
+  "paymentType": "نوع پرداخت",
+  "documentNumber": "شماره سند",
+  "depositDate": "تاریخ واریز",
+  "bank": "بانک",
+  "group": "گروه",
+  "guest": "مهمان",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "return": "برگشت",
+  "show": "نمایش"
+ },
+ "newDepositModal": {
+  "title": "دریافت و پرداخت صندوق",
+  "saveDepositSnackbarMessage": "با موفقیت اضافه شد",
+  "updateDepositSnackbarMessage": "با موفقیت اصلاح شد",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newDepositModalForm": {
+  "cashName": "نام صندوق",
+  "dateTime": "تاریخ و ساعت",
+  "serial": "سریال",
+  "subsystemName": "نام برنامه",
+  "currency": "نوع ارز",
+  "docType": "نوع سند",
+  "for": "بابت",
+  "amount": "مبلغ",
+  "paymentType": "نوع پرداخت",
+  "paymentNumber": "شماره رسید پرداخت",
+  "paymentDate": "تاریخ پرداخت",
+  "bankAccount": "حساب بانکی",
+  "customerName": "به حساب",
+  "referenceType": "نوع مرجع",
+  "referenceNumber": "شماره مرجع",
+  "search": "جستجو",
+  "roomNumber": "شماره اتاق",
+  "docDescription": "شرح سند",
+  "pcPos": "کارتخوان",
+  "sentToPcPos": "ارسال به کارتخوان"
+ },
+ "newDepositModalFormValidation": {
+  "sValueMessage": "مبلغ را وارد کنید",
+  "bankAccountMessage": "حساب بانکی را انتخاب کنید",
+  "currencyMessage": "نوع ارز را انتخاب کنید",
+  "docTypeMessage": "نوع سند را انتخاب کنید",
+  "cashTypesMessage": "بابت را انتخاب کنید",
+  "payTypesMessage": "نوع پرداخت را انتخاب کنید",
+  "requiredPaymentNo": "شماره رسید را وارد کنید"
+ },
+ "customerModal": {
+  "title": "جستجوی نام مشتری",
+  "row": "ردیف",
+  "code": "کد ",
+  "customerName": "نام مشتری",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "search": "جستجو"
+ }
+}

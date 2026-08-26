@@ -1,0 +1,29 @@
+{
+ "title": "گزارش درآمد هتل",
+ "hotelReportFilters": {
+  "waiting": "حال و آینده",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "withService": "با حق سرویس",
+  "withoutService": "بدون حق سرویس",
+  "print": "چاپ",
+  "withoutTax": "بدون مالیات",
+  "collateral": "فروش رهنی"
+ },
+ "hotelReportGrid": {
+  "noItemFound": "موردی یافت نشد",
+  "row": "ردیف",
+  "groupName": "گروه",
+  "itemName": "عنوان",
+  "guestValue": "مهمان",
+  "residentGuest": "مهمان مقیم",
+  "cashValue": "نقدی",
+  "posValue": "کارتخوان",
+  "creditValue": "اعتباری",
+  "otherValue": "سایر",
+  "discount": "تخفیفات",
+  "editValue": "اصلاحات",
+  "sValue": "جمع",
+  "totalValue": "جمع کل"
+ }
+}

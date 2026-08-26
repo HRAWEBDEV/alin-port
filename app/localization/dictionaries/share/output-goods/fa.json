@@ -1,0 +1,54 @@
+{
+ "title": "خروج کالا",
+ "outputGoodsFilter": {
+  "warehouse": "انبار",
+  "fiscalYear": "سال مالی",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "receiptType": "نوع حواله",
+  "costCenter": "مرکز هزینه",
+  "transferWarehouse": "انتقال به انبار",
+  "excel": "اکسل",
+  "print": "چاپ",
+  "title": "فیلتر های خروج کالا",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "goods": "کالا"
+ },
+ "findCostCenterModal": {
+  "title": " لیست مراکز هزینه ",
+  "cancel": "برگشت",
+  "confirm": "تایید",
+  "row": "ردیف",
+  "name": "نام مرکز هزینه"
+ },
+ "outputGoodsGrid": {
+  "row": "ردیف",
+  "date": "تاریخ",
+  "reciptType": "نوع حواله",
+  "reciptCode": "شماره حواله",
+  "goodsNumber": "کد کالا",
+  "name": "نام کالا",
+  "scale": "واحد",
+  "count": "مقدار",
+  "sVlaue": "مبلغ",
+  "supplier": "مرکز هزینه",
+  "showInfo": "نمایش"
+ },
+ "outputGoodsFooter": {
+  "totalPayment": "جمع مبلغ"
+ },
+ "findGoodsModal": {
+  "title": "لیست کالاها",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findGoodsGrid": {
+  "row": "ردیف",
+  "code": "کد",
+  "name": "عنوان",
+  "activeInventory": "میزان موجودی",
+  "itemScaleName": "واحد"
+ }
+}

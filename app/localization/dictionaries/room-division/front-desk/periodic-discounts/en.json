@@ -1,0 +1,83 @@
+{
+ "title": "periodic-discounts",
+ "deleteDiscountConfirmMessage": "ِAre you sure to delete this discount",
+
+ "filters": {
+  "current": "Current",
+  "expired": "Expired",
+  "deleted": "Deleted",
+  "new": "New"
+ },
+ "mainTable": {
+  "id": "ID",
+  "new": "New",
+  "fromDate": "From Date",
+  "untilDate": "To Date",
+  "creationDate": "Creation Date",
+  "deleteDate": "Delete Date",
+  "modification": "Modification",
+  "Type": "Type",
+  "delete": "Delete"
+ },
+ "secondTable": {
+  "id": "ID",
+  "roomType": "Room Type",
+  "discountPercent": "Discount Percent",
+  "extraBed": "Extra Bed",
+  "halfCharge": "Half Charge",
+  "daysOfTheWeek": "Days Of The Week",
+  "saturday": "Saturday",
+  "sunday": "Sunday",
+  "monday": "Monday",
+  "tuesday": "Tuesday",
+  "wednesday": "Wednesday",
+  "thursday": "Thursday",
+  "friday": "Friday",
+  "modification": "Modification",
+  "new": "New"
+ },
+ "mainTableModal": {
+  "requiredDiscountTypes": "Please Enter Discount Type",
+  "invalidDate": "There is no Contradiction",
+  "requiredFromDate": "Please Enter the Date",
+  "requiredUntilDate": "Please Enter the Date",
+
+  "editPeriodicDiscount": "Edit",
+  "newPeriodicDiscount": "New Periodic Discount",
+  "fromDate": "From Date",
+  "toDate": "To Date",
+  "discountType": "Discount Type",
+  "accept": "Accept",
+  "cancel": "Cancel",
+  "editDiscountdSuccessMessage": "Edited successfully",
+  "addDiscountSuccessMessage": "Added successfully",
+  "deleteDiscountSucceesMessage": "Removed successfully"
+ },
+ "secondTableModal": {
+  "editSuccess": "Edited successfully",
+  "roomTypeErr": "Please enter the room type",
+  "priceTypeErr": "Please enter the price type",
+  "discountPersentRequaierdErr": "Please enter the discount percentage",
+  "discountPersentErrNumber": "The input is incorrect",
+  "discountPercentErrPositive": "Enter positive numbers",
+
+  "CreateSuccess": "Created successfully",
+
+  "modificationOfPeriodicDiscount": "Modification Of Periodic Discount",
+  "creationOfPeriodicDiscount": "Creation Of Periodic Discount",
+  "roomType": "Room Type",
+  "priceType": "Price Type",
+  "discountPercent": "Discount Percent",
+  "extraBed": "Extra Bed",
+  "halfCharge": "Half Charge",
+  "saturday": "Saturday",
+  "sunday": "Sunday",
+  "monday": "Monday",
+  "tuesday": "Tuesday",
+  "wednesday": "Wednesday",
+  "thursday": "Thursday",
+  "friday": "Friday",
+  "accept": "Accept",
+  "cancel": "Cancel"
+ }
+}

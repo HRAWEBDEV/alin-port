@@ -1,0 +1,15 @@
+{
+ "title": "تنظیمات عمومی",
+ "updateGeneralSettingSuccessMessage": "تنظیمات با موفقیت ویرایش شد",
+ "valueMustBeProvidedError": "مقدار را وارد کنید",
+ "filters": {
+  "sysType": "نوع سیستم",
+  "programName": "نام برنامه"
+ },
+ "grid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "value": "مقدار"
+ },
+ "save": "ذخیره"
+}

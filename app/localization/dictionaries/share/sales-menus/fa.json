@@ -1,0 +1,249 @@
+{
+ "title": "منوهای فروش",
+ "updateItemsPricingConfirmMessage": "در صورت تایید سرویس و مالیات آیتم‌های انتخاب شده تغییر می‌کند.",
+ "deleteSaleMenuConfirmMessage": "آیا از حذف این  منوی اطمینان دارید؟",
+ "deleteSaleMenuSuccessMessage": " منوی فروش مورد نظر حذف شد",
+ "editSaleMenuSuccessMessage": " منوی فروش با موفقیت ویرایش شد",
+ "addSaleMenuSuccessMessage": " منوی فروش با موفقیت ذخیره شد",
+ "sendToOrderCenterSuccessMessage": "ارسال به مرکز دریافت سفارش با موفقیت انجام شد",
+ "deleteOrderCenterSuccessMessage": "مرکز سفارش با موفقیت حذف شد",
+ "deleteOrderCenterConfirmMessage": "آیا از حذف این مرکز سفارش اطمینان دارید؟",
+ "addOrderCenterSuccessMessage": "مرکز سفارش با موفقیت ذخیره شد",
+ "editOrderCenterSuccessMessage": "مرکز سفارش با موفقیت ویرایش شد",
+ "deleteItemMenuConfirmMessage": "آیا از حذف این  آیتم منوی فروش اطمینان دارید؟",
+ "deleteItemMenuSuccessMessage": " آیتم منوی فروش مورد نظر حذف شد",
+ "editItemMenuSuccessMessage": " آیتم منوی فروش با موفقیت ویرایش شد",
+ "addItemMenuSuccessMessage": " آیتم منوی فروش با موفقیت ذخیره شد",
+ "addItemSuccessMessage": "آیتم با موفقیت اضافه شد",
+ "editItemSuccessMessage": "آیتم با موفقیت ویرایش شد",
+ "updateImageSuccessMessage": "تصویر با موفقیت ویرایش شد",
+ "addBanquetSuccessMessage": "آیتم منوی ضیافت با موفقیت اضافه شد",
+ "updateBanquetSuccessMessage": "آیتم منوی ضیافت با موفقیت ویرایش شد",
+ "deleteBanquetConfirmMessage": "آیا از حذف این منوی ضیافت اطمینان دارید؟",
+ "deleteBanquetSuccessMessage": "منوی ضیافت با موفقیت حذف شد",
+ "salesMenusGrid": {
+  "id": "شناسه",
+  "row": "ردیف",
+  "name": "عنوان",
+  "actions": "عملیات",
+  "sendSetting": "تنظیمات ارسال",
+  "chnageGroupPrice": "تغییر قیمت گروهی",
+  "saleMenu": "منوی فروش",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "programName": "برنامه"
+ },
+ "newSaleMenuModal": {
+  "addTitle": "افزودن منوی فروش",
+  "editTitle": "ویرایش منوی فروش ",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "sortNo": "اولویت نمایش"
+ },
+ "newSaleMenuForm": {
+  "name": "عنوان  ",
+  "sortNo": "اولویت نمایش"
+ },
+ "newSalesMenuFormValidation": {
+  "requiredTitle": "عنوان را وارد کنید"
+ },
+ "sendToOrderCenterModal": {
+  "title": "انتخاب مرکز دریافت سفارش",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "name": "عنوان  ",
+  "new": "جدید ",
+  "select": "انتخاب",
+  "add": "افزودن",
+  "search": "جستجو",
+  "addSuccessMessage": "مرکز دریافت سفارش با موفقیت افزوده شد"
+ },
+ "sendToOrderCenterForm": {
+  "orderCenter": "مرکز دریافت سفارش"
+ },
+ "sendToOrderCenterFormValidation": {
+  "requiredOrderCenter": "مرکز دریافت سفارش را انتخاب کنید"
+ },
+ "findOrderCenterModal": {
+  "title": "انتخاب مرکز دریافت سفارش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findOrderCenterGrid": {
+  "name": "عنوان  ",
+  "row": "ردیف",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "newOrderCenterValidation": {
+  "printOrder": "چاپ سفارش",
+  "printerName": "نام پرینتر"
+ },
+ "newOrderCenterModal": {
+  "addTitle": "افزودن مرکز سفارش",
+  "editTitle": "ویرایش مرکز سفارش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrderCenterForm": {
+  "name": "عنوان  ",
+  "printOrder": "چاپ سفارش",
+  "printerName": "نام پرینتر"
+ },
+ "newOrderCenterFormValidation": {
+  "requiredName": "عنوان را وارد کنید",
+  "requiredPrinterName": "نام پرینتر را وارد کنید",
+  "requiredPrintCount": "تعداد نسخه چاپ را مشخص کنید"
+ },
+ "itemMenuModal": {
+  "title": "آیتم های منوی فروش",
+  "search": "جستجو",
+  "updateItemGroups": "سرویس و مالیات"
+ },
+ "updateItemsPricingModal": {
+  "title": "ویرایش سرویس و مالیات",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "updateItemsPricingForm": {
+  "serviceRate": "درصد سرویس",
+  "taxRate": "درصد مالیات"
+ },
+ "itemMenuGrid": {
+  "row": "ردیف",
+  "name": "نام ",
+  "sname": "نام اختصاصی",
+  "itemCode": "کد",
+  "price": "قیمت",
+  "taxRate": "مالیات %",
+  "arzName": "نوع قیمت",
+  "serviceRate": "سرویس %",
+  "actions": "عملیات",
+  "banquet": "ضیافت",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "sendSetting": "تنظیمات ارسال",
+  "priceEdit": "تغییر قیمت",
+  "webkiosk": "وب کیوسک",
+  "tablet": "تبلت",
+  "portal": "پرتال",
+  "noDiscount": "بدون تخفیف"
+ },
+ "changeItemPriceModal": {
+  "title": "ویرایش قیمت آیتم فروش",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "changeItemPriceForm": {
+  "itemCode": "کد",
+  "title": "عنوان",
+  "arzType": "نوع ارز",
+  "price": "قیمت"
+ },
+ "changeItemPriceFormValidation": {
+  "requiredArzType": "نوع ارز را انتخاب کنید",
+  "rquiredPrice": "نوع قیمت را وارد کنید"
+ },
+ "newItemProgramModal": {
+  "addTitle": "افزودن آیتم منوی فروش",
+  "editTitle": "ویرایش آیتم منوی فروش",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newItemProgramForm": {
+  "name": "نام عمومی ",
+  "sname": "نام اختصاصی",
+  "itemKind": "نوع",
+  "itemCode": "کد",
+  "itemGroupName": "نام منوی فروش",
+  "price": "قیمت",
+  "arzType": "نوع ارز",
+  "serviceRate": "درصد سرویس",
+  "taxRate": "درصد مالیات",
+  "searchFromList": "جستجو از لیست",
+  "addItem": "افزودن آیتم",
+  "comment": "توضیحات",
+  "displaySetup": "محدودیت نمایش",
+  "kioskSetup": "وب کیوسک",
+  "tabletSetup": "تبلت",
+  "portalSetup": "پرتال",
+  "noDiscount": "بدون تخفیف",
+  "printGroup": "گروه چاپ"
+ },
+ "newItemModal": {
+  "addTitle": "افزودن آیتم",
+  "editeTitle": "ویرایش آیتم",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newItemForm": {
+  "name": "عنوان",
+  "itemCode": "کد",
+  "itemGroup": "نام منوی",
+  "price": "قیمت",
+  "arz": "نوع ارز",
+  "taxRate": "مالیات",
+  "serviceRate": "سرویس",
+  "revenueType": "نوع درآمد",
+  "system": "سیستم",
+  "itemType": "نوع آیتم",
+  "scale": "واحد اندازه گیری",
+  "printCount": "تعداد نسخه چاپ"
+ },
+ "findItemModal": {
+  "title": "انتخاب آیتم",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findItemFilter": { "itemName": "جستجو" },
+ "findItemGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "actions": "عملیات",
+  "edit": "ویرایش"
+ },
+ "findMenuModal": {
+  "title": "لیست منوها",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "banquetModal": {
+  "title": "منوی ضیافت"
+ },
+ "banquetGrid": {
+  "row": "ردیف",
+  "itemTitle": "عنوان آیتم فروش",
+  "amount": "تعداد",
+  "percentage": "درصد",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "newBanquetModal": {
+  "addTitle": "افزودن آیتم منوی ضیافت",
+  "editTitle": "ویرایش آیتم منوی ضیافت",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newBanquetForm": {
+  "item": "آیتم فروش",
+  "quantity": "تعداد",
+  "percentage": "درصد"
+ },
+ "newBanquetFormValidation": {
+  "requiredItemName": "آیتم فروش را انتخاب کنید",
+  "requiredPercentageOrAmount": "تعداد را درصد را وارد کنید"
+ },
+ "changeGroupPirce": {
+  "title": "تغییر قیمت گروهی",
+  "changePricePercentage": "درصد تغییر قیمت",
+  "requirePercentage": "درصد تغییر را وارد کنید",
+  "increase": "افزایش",
+  "decrease": "کاهش",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ }
+}

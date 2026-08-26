@@ -1,0 +1,48 @@
+{
+ "title": "فروش روزانه اتاق",
+ "roomSaleReportFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "roomType": "نوع اتاق",
+  "customer": "مشتری",
+  "generateExcellReport": "خروجی اکسل",
+  "print": "چاپ",
+  "summary": "خلاصه",
+  "detail": "مشروح"
+ },
+ "roomSaleReportGrid": {
+  "date": "تاریخ",
+  "roomNo": "شماره اتاق",
+  "folioNo": "شماره پذیرش",
+  "guestName": "نام مهمان",
+  "groupName": "نام گروه",
+  "guests": "مهمان",
+  "guestsCount": "تعداد مهمان",
+  "roomsCount": "تعداد اتاق",
+  "room": "اتاق",
+  "roomIncome": "درآمد اتاق",
+  "extraBed": "تخت اضافه",
+  "extraBedIncome": "درآمد تخت اضافه",
+  "halfCharge": "نیم شارژ",
+  "halfChargeIncome": "درآمد نیم شارژ",
+  "sValue": "جمع",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "roomSaleReportDetails": {
+  "roomCount": "تعداد اتاق",
+  "avrSaleWithBreakfast": "میانگین نرخ فروش اتاق با صبحانه",
+  "avrSaleWithoutBreakfast": "میانگین نرخ فروش اتاق بدون صبحانه",
+  "guestsCount": "تعداد مهمان",
+  "room": "اتاق",
+  "extraBed": "تخت اضافه",
+  "halfCharge": "نیم شارژ",
+  "sValue": "جمع کل"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "row": "ردیف",
+  "name": "نام مشتری"
+ }
+}

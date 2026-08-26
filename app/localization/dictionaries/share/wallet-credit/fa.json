@@ -1,0 +1,15 @@
+{
+ "walletCreditModal": {
+  "title": "پرداخت حساب از کیف پول",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "walletCreditForm": {
+  "invoiceSValue": "مبلغ صورتحساب",
+  "phoneNo": "تلفن همراه",
+  "removable": "قابل برداشت",
+  "remainedValue": "مانده",
+  "sendCode": "ارسال مجدد کد",
+  "confirmCode": "کد تایید"
+ }
+}

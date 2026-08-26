@@ -1,0 +1,200 @@
+{
+ "title": "گردش صندوق",
+ "filters": {
+  "title": "فیلترهای صندوق",
+  "bankName": "نام بانک",
+  "date": "تاریخ",
+  "shift": "شیفت",
+  "cashier": "صندوقدار",
+  "paymentType": "نوع پرداخت",
+  "actionType": "نوع اقدام",
+  "currency": "نوع ارز",
+  "closeCash": "بسته شده",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "excelReport": "گزارش اکسل",
+  "print": "چاپ",
+  "closeRecord": "بستن صندوق",
+  "archive": "سوابق"
+ },
+ "grid": {
+  "acceptMsg": "آیا از برگشت این رکورد اطمینان دارید؟",
+  "row": "ردیف",
+  "bankName": "نام بانک",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "shift": "شیفت",
+  "payRefNo": "بابت",
+  "comment": "توضیحات",
+  "description": "شرح",
+  "docType": "نوع",
+  "docNo": "شماره",
+  "roomNo": "اتاق",
+  "receive": "دریافت",
+  "pay": "پرداخت",
+  "arzName": "ارز",
+  "payType": "نوع پرداخت",
+  "payDate": "تاریخ عطف",
+  "payNo": "شماره عطف",
+  "actions": "عملیات",
+  "receipt": "رسید",
+  "edit": "اصلاح",
+  "return": "برگشت",
+  "doc": "سند",
+  "amount": "مبلغ",
+  "payDetail": "اطلاعات پرداخت",
+  "cashier": "صندوقدار"
+ },
+ "receiptAndPayment": {
+  "title": "دریافت و پرداخت صندوق",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "receiptAndPaymentForm": {
+  "valueErr": "مبلغ را وارد نمایید",
+  "bankAccountErr": "حساب بانکی را وارد نمایید",
+  "paymentDateErr": "تاریخ پرداخت را وارد نمایید",
+  "systemNameErr": "نام برنامه را وارد نمایید",
+  "docErr": "نوع سند را وارد نمایید",
+  "forErr": "بابت را وارد نمایید",
+  "arzErr": "نوع ارز را وارد نمایید",
+  "referenceNumberErr": "شماره مرجع را وارد نمایید",
+  "paymentTypeErr": "نوع پرداخت را وارد نمایید",
+  "referenceTypeErr": "نوع رفرنس را وارد نمایید",
+  "roomNumErr": "شماره اتاق را وارد نمایید",
+  "bankAccountMessageErr": "حساب بانکی را انتخاب کنید",
+  "paymentNumberErr": "شماره رسید را وارد کنید",
+  "cashName": "نام صندوق",
+  "dateTime": "تاریخ و ساعت",
+  "serial": "سریال",
+  "subsystemName": "نام برنامه",
+  "currency": "نوع ارز",
+  "docType": "نوع ",
+  "for": "بابت",
+  "amount": "مبلغ",
+  "paymentType": "نوع پرداخت",
+  "paymentNumber": " شماره عطف",
+  "paymentDate": "تاریخ عطف",
+  "bankAccount": "حساب بانکی",
+  "customerName": "نام مشتری",
+  "referenceType": "نوع سند",
+  "referenceNumber": "شماره سند",
+  "search": "جستجو",
+  "roomNumber": "شماره اتاق",
+  "docDescription": "شرح سند",
+  "referenceNumberSelected": "شماره"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "name": "نام مشتری"
+ },
+ "findReferenceModal": {
+  "title": "لیست شماره سند",
+  "titleSelected": "لیست شماره ",
+  "invoices": "لیست صورتحساب ها",
+  "search": "جستجو"
+ },
+ "findReferenceGrid": {
+  "value": "عنوان",
+  "row": "ردیف",
+  "refrenceNumSelected": "شماره ",
+  "refrenceNum": "شماره مرجع",
+  "roomLabel": "اتاق"
+ },
+ "actions": {
+  "confirmCloseMessage": "آیا از بستن صندوق اطمینان دارید؟",
+  "cashName": "نام صندوق",
+  "totalReceive": "جمع دریافت",
+  "totalPay": "جمع پرداخت",
+  "remaining": "مانده",
+  "actions": "عملیات",
+  "dailyCashBox": "صندوق روزانه",
+  "payAndReceive": "دریافت و پرداخت",
+  "receiptFromCashiers": "دریافت از صندوقدار ها",
+  "cashier": "آرشیو",
+  "nonCash": "رویدادهای غیر نقدی",
+  "print": "چاپ",
+  "close": "بستن صندوق"
+ },
+ "cashierModal": {
+  "title": "آرشیو",
+  "closeCash": "بستن صندوق",
+  "print": "چاپ"
+ },
+ "cashierFilters": {
+  "cashier": "صندوقدار",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ"
+ },
+ "cashierGrid": {
+  "row": "ردیف",
+  "cashName": "نام",
+  "startDate": "تاریخ شروع",
+  "startTime": "ساعات شروع",
+  "endDate": "تاریخ پایان",
+  "endTime": "ساعات پایان",
+  "show": "نمایش",
+  "cash": "صندوق",
+  "start": "شروع",
+  "end": "پایان"
+ },
+ "cashierDetailModal": {
+  "title": "جزئیات صندوق"
+ },
+ "cashierDetailFilters": {
+  "paymentType": "نوع پرداخت",
+  "currency": "نوع ارز",
+  "closeRecord": "بستن صندوق",
+  "print": "چاپ"
+ },
+ "cashierDetailGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "comment": "شرح",
+  "docType": "نوع سند",
+  "docNo": "شماره سند",
+  "receive": "دریافت",
+  "pay": "پرداخت",
+  "arzName": "ارز",
+  "payType": "نوع پرداخت",
+  "payRefNo": "شماره عطف"
+ },
+ "cashierDetailResult": {
+  "totalReceive": "جمع دریافت",
+  "totalPay": "جمع پرداخت",
+  "remaining": "مانده"
+ },
+ "closeCashModal": {
+  "closeCash": "بستن صندوق",
+  "cancel": "انصراف"
+ },
+ "closeCashGrid": {
+  "currency": "نوع ارز",
+  "receive": "دریافت",
+  "pay": "پرداخت",
+  "remaining": "مانده"
+ },
+ "receiptFromCashiersModal": {
+  "title": "دریافت از صندوقدار ها",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "receiptFromCashiersForm": {
+  "cashName": "نام صندوق",
+  "dateTime": "تاریخ و ساعت",
+  "serial": "سریال",
+  "payer": "پرداخت کننده",
+  "currency": "نوع ارز",
+  "docType": "نوع سند",
+  "payRef": "بابت",
+  "amount": "مبلغ",
+  "payType": "نوع پرداخت",
+  "docDetail": "شرح سند",
+  "amountErr": "مبلغ را وارد نمایید",
+  "payerTypeErr": "پرداخت کننده را تعیین نمایید"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "title": "bookable rooms",
+ "form": {
+  "date": "date",
+  "floor": "floor",
+  "roomType": "room type"
+ },
+ "grid": {
+  "roomNo": "roomNo",
+  "floor": "floor",
+  "roomType": "room type",
+  "roomOccupied": "occupied",
+  "roomService": "service",
+  "roomState": "status",
+  "checkinDate": "checkin date",
+  "checkoutDate": "checkout date",
+  "registerNo": "registerationNo"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "title": "Order Receiving Centers",
+ "addOrderReceivingCentersSuccessMessage": "Order Receiving Center Successfully added",
+ "editOrderReceivingCentersSuccessMessage": "Order Receiving Center Edited successfully",
+ "deleteOrderReceivingCentersSuccessMessage": "Order Receiving Center Successfully removed",
+ "deleteOrderReceivingCentersConfirm": "Are you sure you want to delete?",
+ "orderReceivingCentersGrid": {
+  "id": "ID",
+  "title": "Title",
+  "printerName": "Printer Name",
+  "printOrder": "Print Order",
+  "delete": "delete",
+  "edit": "Edit",
+  "actions": "Actions"
+ },
+ "orderReceivingCentersModal": {
+  "title": "Title",
+  "printerName": "Printer Name",
+  "printOrder": "Print Order",
+  "addTitle": "Add Order Receiving Center",
+  "editTitle": "Edit Order Receiving Center",
+  "confirm": "Confirm",
+  "cancel": "Cancel",
+  "orderReceivingCentersValidation": {
+   "requiredName": "Enter Title"
+  }
+ }
+}

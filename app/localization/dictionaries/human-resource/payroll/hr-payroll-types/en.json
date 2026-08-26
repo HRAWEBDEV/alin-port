@@ -1,0 +1,41 @@
+{
+ "title": "HR Payroll Types",
+ "deleteConfirmMessage": "Are you sure you want to delete this item?",
+ "grid": {
+  "row": "Row",
+  "name": "Name",
+  "actions": "Actions",
+  "edit": "Edit",
+  "delete": "Delete",
+  "importTypes": "Import Types",
+  "outputTypes": "Output Types",
+  "monthlyOperation": "Monthly Operation",
+  "rulesSettings": "Rules Settings",
+  "initialSettings": "Initial Settings",
+  "otherSettings": "Other Settings"
+ },
+ "importTypesModal": {
+  "title": "Import Types",
+  "actions": {
+   "deleteConfirmBoxMessage": "Are you sure you want to delete this item?"
+  },
+  "ImportTypesGrid": {
+   "tableFields": {
+    "title": "Title",
+    "type": "Type",
+    "actions": "Actions",
+    "edit": "Edit"
+   },
+   "return": "Settings",
+   "delete": "Delete"
+  },
+  "newOrEditImportTypeModal": {
+   "newTitle": "Add Import Type",
+   "editTitle": "Edit Import Type",
+   "confirm": "Confirm",
+   "cancel": "Cancel",
+   "title": "Title",
+   "type": "Type"
+  }
+ }
+}

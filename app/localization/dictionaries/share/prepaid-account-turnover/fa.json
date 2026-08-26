@@ -1,0 +1,33 @@
+{
+ "title": "گردش حساب پیش دریافت",
+ "turnoverFilters": {
+  "customer": "مشتری",
+  "search": "جستجو",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "fromRemained": "نقل از مانده",
+  "print": "چاپ"
+ },
+ "turnoverGrid": {
+  "date": "تاریخ",
+  "description": "شرح",
+  "remained": "مانده",
+  "deposit": "واریز",
+  "harvest": "برداشت"
+ },
+ "turnoverDetails": {
+  "totalRemained": "مانده",
+  "totalDeposit": "واریز",
+  "totalHarvest": "برداشت"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "code": "کد",
+  "customerName": "نام مشتری"
+ }
+}

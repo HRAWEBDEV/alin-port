@@ -1,0 +1,11 @@
+{
+ "title": "login",
+ "username": "username",
+ "password": "password",
+ "confirm": "login",
+ "forgotPassword": "forgot password ?",
+ "validation": {
+  "requiredUsername": "enter username",
+  "requiredPassword": "enter password"
+ }
+}

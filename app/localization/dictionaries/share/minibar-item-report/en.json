@@ -1,0 +1,50 @@
+{
+ "title": "Minibar Items",
+ "minibarItemsFilters": {
+  "room": "Room",
+  "fromDate": "From Date",
+  "toDate": "To Date",
+  "title": "Title",
+  "print": "Print",
+  "search": "Search"
+ },
+ "minibarItemsGrid": {
+  "noItemFound": "No item found",
+  "row": "Row",
+  "date": "Date",
+  "room": "Room",
+  "title": "Title",
+  "quantity": "Quantity",
+  "price": "Amount",
+  "show": "Show"
+ },
+ "minibarItemsDetails": {
+  "quantity": "Total quantity",
+  "total": "Grand total"
+ },
+ "minibarItemsDetailModal": {
+  "title": "Item detail",
+  "row": "Row",
+  "room": "Room",
+  "quantity": "Quantity",
+  "price": "Amount",
+  "totalQuantity": "Total quantity",
+  "totalPrice": "Grand total",
+  "noItemFound": "No item found"
+ },
+ "findRoomModal": {
+  "title": "Select room",
+  "search": "Search"
+ },
+ "findRoomGrid": {
+  "roomLabel": "Room",
+  "roomTypeName": "Room type"
+ },
+ "findItemModal": {
+  "title": "Select item",
+  "search": "Search"
+ },
+ "findItemGrid": {
+  "itemName": "Title"
+ }
+}

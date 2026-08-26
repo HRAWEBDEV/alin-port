@@ -1,0 +1,14 @@
+{
+ "title": "آمار فروش ماهیانه اتاق",
+ "noItemFound": "موردی یافت نشد",
+ "dashboardFilters": {
+  "year": "سال",
+  "preview": "نمایش",
+  "confirmed": "محقق شده",
+  "waiting": "قابل انتظار",
+  "nowAndFuture": "حال و آینده"
+ },
+ "dashboardGrid": {
+  "roomTypeName": "نام اتاق"
+ }
+}

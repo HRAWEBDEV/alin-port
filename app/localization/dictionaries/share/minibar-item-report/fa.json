@@ -1,0 +1,50 @@
+{
+ "title": "اقلام مینی‌بار",
+ "minibarItemsFilters": {
+  "room": "اتاق",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "title": "عنوان",
+  "print": "چاپ",
+  "search": "جستجو"
+ },
+ "minibarItemsGrid": {
+  "noItemFound": "موردی یافت نشد",
+  "row": "ردیف",
+  "date": "تاریخ",
+  "room": "اتاق",
+  "title": "عنوان",
+  "quantity": "تعداد",
+  "price": "مبلغ",
+  "show": "نمایش"
+ },
+ "minibarItemsDetails": {
+  "quantity": "جمع تعداد",
+  "total": "جمع کل"
+ },
+ "minibarItemsDetailModal": {
+  "title": "جزئیات کالا",
+  "row": "ردیف",
+  "room": "اتاق",
+  "quantity": "تعداد",
+  "price": "مبلغ",
+  "totalQuantity": "جمع تعداد",
+  "totalPrice": "جمع کل",
+  "noItemFound": "موردی یافت نشد"
+ },
+ "findRoomModal": {
+  "title": "انتخاب اتاق",
+  "search": "جستجو"
+ },
+ "findRoomGrid": {
+  "roomLabel": "اتاق",
+  "roomTypeName": "نوع اتاق"
+ },
+ "findItemModal": {
+  "title": "انتخاب کالا",
+  "search": "جستجو"
+ },
+ "findItemGrid": {
+  "itemName": "عنوان"
+ }
+}

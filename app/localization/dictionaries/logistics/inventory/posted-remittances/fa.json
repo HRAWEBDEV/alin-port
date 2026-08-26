@@ -1,0 +1,54 @@
+{
+ "title": "لیست انتظار",
+ "wareHouseHandlingIsInProgress": "در حال حاضر انبارگردانی در حال انجام است",
+ "savePreRemittanceMessage": "آیا از ثبت حواله اطمینان دارید؟",
+ "postedRemittancesFilters": {
+  "fiscalYear": "سال مالی",
+  "warehouse": "انبار",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "current": "جاری",
+  "registered": "ثبت شده",
+  "inventoryShortage": "کمبود موجودی"
+ },
+ "postedRemittancesGrid": {
+  "eventDate": "تاریخ رویداد",
+  "programName": "نام برنامه",
+  "warehouseName": "نام انبار",
+  "costCenter": "مرکز هزینه",
+  "sendDate": "تاریخ ارسال",
+  "remittanceNo": "شماره حواله",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "registerDoc": "ثبت سند"
+ },
+ "inventoryShortageModal": {
+  "title": "کمبود موجودی",
+  "warehouse": "انبار",
+  "print": "چاپ"
+ },
+ "inventoryShortageGrid": {
+  "itemCode": "کد کالا",
+  "itemName": "نام کالا",
+  "amount": "مقدار",
+  "scale": "واحد",
+  "inventory": "موجودی",
+  "shortage": "کسری"
+ },
+ "detailsModal": {
+  "title": "لیست انتظار"
+ },
+ "detailsFilters": {
+  "date": "تاریخ",
+  "warehouse": "انبار",
+  "costCenter": "مرکز هزینه",
+  "remittance": "حواله"
+ },
+ "detailsGrid": {
+  "itemCode": "کد کالا",
+  "itemName": "نام کالا",
+  "amount": "مقدار",
+  "scale": "واحد",
+  "inventory": "موجودی"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "title": "حساب فولیو",
+ "fillFolioNo": "شماره پذیرش را وارد کنید",
+ "deleteFolioDiscountConfirmMessage": "آیا از حذف این آیتم اطمینان دارید؟",
+ "noItemFound": "آیتمی یافت نشد",
+ "folioAccountFilters": {
+  "folioNo": "شماره پذیرش",
+  "customer": "نام مشتری",
+  "search": "جستجو",
+  "roomType": "نوع اتاق",
+  "justTodayCheckin": "فقط ورودی امروز",
+  "actions": "عملیات",
+  "invoice": "صورتحساب",
+  "discounts": "تخفیفات",
+  "newRegister": "پذیرش جدید",
+  "groupClose": "خروج گروهی"
+ },
+ "folioAccountGrid": {
+  "folioNo": "شماره پذیرش",
+  "reserveNo": "شماره رزرو",
+  "roomLabel": "شماره اتاق",
+  "roomType": "نوع اتاق",
+  "customer": "نام مشتری",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "isMaster": "صاحب حساب",
+  "actions": "عملیات",
+  "guest": "مهمان",
+  "cost": "هزینه",
+  "invoice": "صورتحساب",
+  "payment": "پرداخت",
+  "discount": "تخفیف"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "code": "کد",
+  "customerName": "نام تجاری"
+ },
+ "findFolioModal": {
+  "title": "لیست فولیو",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findFolioGrid": {
+  "row": "ردیف",
+  "folioNo": "شماره پذیرش",
+  "folioName": "نام"
+ },
+ "discountsModal": {
+  "title": "تخفیفات",
+  "folioNo": "شماره پذیرش",
+  "daily": "روزانه",
+  "static": "ثابت",
+  "roomLabel": "شماره اتاق",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "discountsGrid": {
+  "date": "تاریخ",
+  "itemName": "عنوان",
+  "discountRate": "درصد",
+  "revenueItems": "",
+  "revenueCenters": "",
+  "delete": "حذف"
+ },
+ "newDiscountsModal": {
+  "title": "درصد تخفیف",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newDiscountsForm": {
+  "dateErrorMessage": "تاریخ را وارد کنید",
+  "date": "تاریخ",
+  "discountType": "نوع تخفیف"
+ },
+ "newDiscountsGrid": {
+  "row": "ردیف",
+  "itemName": "عنوان",
+  "discountRate": "درصد تخفیف"
+ },
+ "groupCloseModal": {
+  "title": "بستن و چک اوت گروهی",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "groupCloseForm": {
+  "folioNo": "شماره پذیرش",
+  "roomsCount": "تعداد اتاق",
+  "fullName": "نام و نام خانوادگی",
+  "customerName": "نام مشتری",
+  "groupAccBalance": "مانده حساب گروه",
+  "guestAccBalance": "مانده حساب مهمان"
+ }
+}

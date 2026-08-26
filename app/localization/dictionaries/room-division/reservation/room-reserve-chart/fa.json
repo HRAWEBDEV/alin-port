@@ -1,0 +1,88 @@
+{
+ "title": "جدول رزرو",
+ "noItemFound": "آیتمی یافت نشد",
+ "inDateRange": "در این بازه تاریخی :",
+ "hasCapicity": "ظرفیت دارد",
+ "room": "اتاق",
+ "reserveChargeFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "roomType": "نوع اتاق",
+  "previewMode": "نمایش",
+  "half": "۱۵ روز",
+  "whole": "۳۱ روز",
+  "customerType": "نوع مشتری",
+  "btb": "فروشنده",
+  "btc": "خریدار نهائی",
+  "all": "همه"
+ },
+ "reserveChargeActions": {
+  "actions": "عملیات",
+  "reload": "برروز رسانی مجدد",
+  "previewReserve": "مشاهده رزرو",
+  "attendance": "اعلام حضور",
+  "reserve": "رزرو",
+  "changeReserveNights": "تغییر مدت اقامت"
+ },
+ "reserveChargeHelp": {
+  "reservedState": "رزرو شده",
+  "occupiedState": "اشغال",
+  "guarrantySaleState": "فروش گارانتی",
+  "isGuaranteeReserve": "فروش گارانتی",
+  "outOfOrderState": "خارج از سرویس",
+  "stopSellState": "توقف فروش",
+  "bookerName": "نام رزرو کننده",
+  "arrivalDateTimeOffset": "تاریخ ورود",
+  "departureDateTimeOffset": "تاریخ خروج",
+  "reserveNo": "شماره رزرو",
+  "customerName": "مشتری",
+  "btb": "فروشنده",
+  "btc": "خریدار نهائی",
+  "waitingForCheckin": "در انتظار پذیرش",
+  "guaranteeGuestPresentedFullName": "اعلام حضور"
+ },
+ "newReserveModal": {
+  "title": "رزرو جدید",
+  "confirmReserve": "ثبت رزرو",
+  "cancel": "انصراف"
+ },
+ "newReserveForm": {
+  "staticRate": "نرخ ثابت",
+  "dailyRate": "نرخ روزانه",
+  "rooms": "اتاق ها",
+  "arrivalDate": "تاریخ ورود",
+  "nigths": "به مدت",
+  "departureDate": "تاریخ خروج",
+  "roomTypes": "نوع اتاق ها",
+  "customer": "مشتری"
+ },
+ "newReserveFormValidation": {
+  "requiredArrivalDate": "تاریخ ورود را وارد کنید",
+  "requiredNights": "مدت را وارد کنید",
+  "requiredRoomTypes": "نوع اتاق را تغیین کنید",
+  "requiredCustomer": "مشتری را وارد کنید"
+ },
+ "changeReservationNightsModal": {
+  "title": "تغییر مدت اقامت",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "changeReservationNightsForm": {
+  "name": "نام",
+  "nights": "مدت اقامت",
+  "arrivalDate": "تاریخ ورود",
+  "departureDate": "تاریخ خروج",
+  "reserveNo": "شماره رزرو",
+  "requiredNights": "مدت اقامت را وارد کنید"
+ },
+ "findCustomerModal": {
+  "title": "انتخاب مشتری",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "type": "نوع"
+ }
+}

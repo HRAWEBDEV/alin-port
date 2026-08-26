@@ -1,0 +1,73 @@
+{
+ "title": "سفارشات لغو شده",
+ "cancelledOrdersFilter": {
+  "search": "جستجو",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "customer": "مشتری"
+ },
+ "cancelledOrdersGrid": {
+  "date": "تاریخ",
+  "orderNo": "شماره",
+  "orderTypeName": "نوع سفارش",
+  "saleTypeName": "نوع فروش",
+  "sValue": "مبلغ",
+  "cancelReason": "دلیل لغو",
+  "cancelDate": "تاریخ لغو",
+  "user": "نام کاربر",
+  "order": "سفارش"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام مشتری"
+ },
+ "showOrderModal": {
+  "title": "سفارشات بسته شده"
+ },
+ "showOrderInfo": {
+  "invoiceNo": "شماره صورتحساب",
+  "dateTime": "تاریخ و ساعت",
+  "orderNo": "شماره سفارش",
+  "bonNo": "شماره بن",
+  "saleType": "نوع فروش",
+  "orderType": "نوع سفارش",
+  "tableNo": "شماره میز",
+  "roomLabel": "شماره اتاق",
+  "subscriberCode": "کد اشتراک",
+  "employeeCode": "کد کارمند",
+  "customerCode": "کد مشتری",
+  "contractNo": "شماره قرارداد",
+  "customer": "نام مشتری",
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "phoneNo": "تلفن همراه",
+  "discountRate": "درصد تخفیف",
+  "rounding": "روندینگ",
+  "deliveryPrice": "هزینه ارسال",
+  "employeeTips": "انعام کارکنان",
+  "comment": "توضیحات"
+ },
+ "showOrderDetails": {
+  "total": "جمع",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "payable": "قابل پرداخت",
+  "payment": "پرداخت",
+  "remain": "مانده"
+ },
+ "showOrderGrid": {
+  "code": "کد",
+  "name": "عنوان",
+  "price": "قیمت",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع"
+ }
+}

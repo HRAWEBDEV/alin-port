@@ -1,0 +1,75 @@
+{
+ "title": "کالاهای ورودی",
+ "transferReceipt": "رسید انتقالی",
+ "inputGoodsFilter": {
+  "warehouse": "انبار",
+  "fiscalYear": "سال مالی",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "receiptType": "نوع رسید",
+  "supplier": "تامین کننده",
+  "transferWarehouse": "انتقال از انبار",
+  "excel": "اکسل",
+  "print": "چاپ",
+  "title": "فیلتر ها",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "goods": "کالا"
+ },
+ "findSupplierModal": {
+  "title": " لیست تامین کنندگان",
+  "cancel": "برگشت",
+  "confirm": "تایید",
+  "row": "ردیف",
+  "name": "نام تامین کننده"
+ },
+ "inputGoodsGrid": {
+  "row": "ردیف",
+  "date": "تاریخ",
+  "reciptType": "نوع رسید",
+  "reciptCode": "شماره رسید",
+  "goodsNumber": "کد کالا",
+  "name": "نام کالا",
+  "scale": "واحد",
+  "count": "مقدار",
+  "sVlaue": "مبلغ",
+  "supplier": "تامین کننده",
+  "actions": "عملیات",
+  "showInfo": "نمایش"
+ },
+ "inputGoodsFooter": {
+  "totalPayment": "جمع مبلغ"
+ },
+ "transferReceiptFilters": {
+  "receiptType": "نوع رسید",
+  "receiptNo": "شماره رسید",
+  "date": "تاریخ",
+  "remittanceNo": "شماره حواله مبدا",
+  "wareHouse": "نام انبار مبدا",
+  "quantity": "فقط مقداری",
+  "description": "توضیحات",
+  "totalValue": "جمع کل"
+ },
+ "transferReceiptGrid": {
+  "goodsCode": "کد کالا",
+  "goodsName": "نام کالا",
+  "unit": "واحد",
+  "expiredDate": "تاریخ انقضا",
+  "amount": "تعداد / مقدار",
+  "unitPrice": "قیمت واحد",
+  "totalPrice": "قیمت کل"
+ },
+ "findGoodsModal": {
+  "title": "لیست کالاها",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findGoodsGrid": {
+  "row": "ردیف",
+  "code": "کد",
+  "name": "عنوان",
+  "activeInventory": "میزان موجودی",
+  "itemScaleName": "واحد"
+ }
+}

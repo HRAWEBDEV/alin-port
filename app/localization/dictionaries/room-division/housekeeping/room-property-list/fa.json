@@ -1,0 +1,52 @@
+{
+ "title": "لیست اموال",
+ "removeConfirmBoxMessage": "آیا از حذف این رکورد اطمینان دارید؟",
+ "propertyListFilters": {
+  "floor": "طبقه",
+  "roomType": "نوع اتاق",
+  "roomLabel": "شماره اتاق",
+  "print": "چاپ"
+ },
+ "propertyListGrid": {
+  "roomLabel": "اتاق",
+  "roomType": "نوع اتاق",
+  "floor": "طبقه",
+  "propertyName": "عنوان اثاثیه یا تجهیزات",
+  "amount": "تعداد",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "newOrEditPropertyModal": {
+  "newTitle": "ایجاد اموال اتاق",
+  "editTitle": "اصلاح اموال اتاق",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditPropertyForm": {
+  "roomLabel": "شماره اتاق",
+  "assetName": "دارائی ثابت",
+  "search": "جستجو",
+  "amount": "تعداد",
+  "comment": "توضیحات"
+ },
+ "findItemModal": {
+  "title": "لیست آیتم ها",
+  "search": "جستجو"
+ },
+ "findItemGrid": {
+  "row": "ردیف",
+  "itemName": "عنوان"
+ },
+ "newItemModal": {
+  "title": "افزودن دارائی ثابت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newItemForm": {
+  "type": "نوع",
+  "title": "عنوان",
+  "scale": "واحد"
+ }
+}

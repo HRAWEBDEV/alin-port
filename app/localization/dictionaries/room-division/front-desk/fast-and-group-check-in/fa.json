@@ -1,0 +1,100 @@
+{
+ "title": "پذیرش سریع و گروهی",
+ "customerInfo": {
+  "title": "اطلاعات مشتری",
+  "reserveNo": "شماره رزو",
+  "registerNo": "شماره پذیرش",
+  "arrivalDateTime": "تاریخ و ساعت ورود",
+  "dailyPrice": "قیمت روزانه",
+  "customerName": "مشتری",
+  "stayCount": "مدت اقامت",
+  "travelReason": "دلیل سفر",
+  "nationality": "ملیت",
+  "arzType": "نوع ارز",
+  "boardType": "نوع برد",
+  "ratePlanType": "طرح فروش",
+  "origin": "مبدا",
+  "destination": "مقصد"
+ },
+ "fastCheckinInfoValidation": {
+  "requiredCustomer": "مشتری را انتخاب کنید",
+  "requiredNights": "مدت را وارد کنید",
+  "requiredTravelReason": "دلیل سفر را انتخاب کنید",
+  "requiredNationality": "ملیت را انتخاب کنید",
+  "requiredArz": "ارز را انتخاب کنید",
+  "requiredBoard": "برد را انتخاب کنید",
+  "requiredRatePlan": "طرح فروش را انتخاب کنید",
+  "requiredOrigin": "مبدا را انتخاب کنید",
+  "requiredDestination": "مقصد را انتخاب کنید",
+  "requiredRoom": "اتاق را انتخاب کنید",
+  "requiredGuestType": "نوع مهمان را انتخاب کنید",
+  "requiredGendar": "جنسیت را انتخاب کنید",
+  "requiredPassportNoOrNationalityCode": "کدملی یا شماره گذرنامه را وارد کنید",
+  "requiredFirstName": "نام را وارد کنید",
+  "requiredLastName": "نام خانوادگی را وارد کنید"
+ },
+ "roomAndGuestInfo": {
+  "title": "اطلاعات اتاق و مهمان",
+  "roomNo": "شماره اتاق",
+  "guestName": "نوع مهمان",
+  "gender": "جنسیت",
+  "nationalityCode": "کدملی",
+  "passportNo": "شماره گذرنامه",
+  "roomType": "نوع اتاق",
+  "saleType": "نوع فروش",
+  "firstname": "نام",
+  "lastname": " نام خانوادگی",
+  "add": "افزودن",
+  "accGuest": "مهمان همراه",
+  "mainGuest": "مهمان اصلی"
+ },
+ "registerGuestGrid": {
+  "row": "ردیف",
+  "firstname": "نام",
+  "lastname": "نام خانوادگی",
+  "room": "اتاق",
+  "remove": "حذف"
+ },
+ "actions": {
+  "confirm": "تایید"
+ },
+ "findReserveRoomModal": {
+  "title": "لیست رزرو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findReserveRoomGrid": {
+  "reserveNo": "شماره رزو",
+  "fullname": "نام"
+ },
+ "findFolioModal": {
+  "title": "پذیرش",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findFoliosGrid": {
+  "folioNo": "شماره",
+  "title": "عنوان"
+ },
+ "findCustomerModal": {
+  "title": "مشتریان",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "title": "عنوان"
+ },
+ "findBoardModal": {
+  "title": "بردها",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findBoardGrid": {},
+ "findRatePlanModal": {
+  "title": "طرح های فروش",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findRatePlanGrid": {}
+}

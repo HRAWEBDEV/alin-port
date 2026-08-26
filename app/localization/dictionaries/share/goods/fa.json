@@ -1,0 +1,306 @@
+{
+ "title": "کالاها",
+ "editSuccessMessage": "ویرایش کالا با موفقیت انجام شد",
+ "addSuccessMessage": "ثبت کالا با موفقیت انجام شد",
+ "deleteSuccessMessage": "حذف کالا با موفقیت انجام شد",
+ "cancelConfirmBoxMessage": "آیا از حذف کالا اطمینان دارید؟",
+ "editRecipteSuccessMessage": "ویرایش مواد تشکیل دهنده با موفقیت انجام شد",
+ "addRecipteSuccessMessage": "افزودن مواد تشکیل دهنده با موفقیت انجام شد",
+ "deleteRecipeSuccessMessage": "حذف ماده تشکیل دهنده با موفقیت انجام شد",
+ "cancelRecipteConfirmBoxMessage": "آیا از حذف ماده تشکیل دهنده اطمینان دارید؟",
+ "unableresrtictedMessage": "در حال حاضر اجازه حذف محدودیت وجود ندارد",
+ "addresrtictedMessage": "محدودیت با موفقیت اعمال شد",
+ "addConfirmBoxMessage": "آیا از ایجاد محدودیت نمایش در این انبار اطمینان دارید؟",
+ "removeConfirmBoxMessage": "آیا از حذف محدودیت نمایش در این انبار اطمینان دارید؟",
+ "addItemSuccessMessage": "عنوان جدید با موفقیت اضافه شد",
+ "deleteBrandSuccessMessage": "حذف برند با موفقیت انجام شد",
+ "editBrandSuccessMessage": "ویرایش برند با موفقیت انجام شد",
+ "addBrandSuccessMessage": "ثبت برند با موفقیت انجام شد",
+ "deleteBrandConfirmMessage": "آیا از حذف این برند مطمئن هستید؟",
+ "deleteitemColorConfirmMessage": "آیا از حذف این رنگ مطمئن هستید",
+ "deleteItemColorSuccessMessage": "حذف رنگ با موفقیت انجام شد",
+ "editItemColorSuccessMessage": "ویرایش رنگ با موفقیت انجام شد",
+ "addItemColorSuccessMessage": "افزودن رنگ با موفقیت انجام شد",
+ "deleteSizeConfirmMessage": "آیا از حذف این سایز مطمئن هستید؟",
+ "deleteSizeSuccessMessage": "سایز با موفقیت حذف شد",
+ "editSizeSuccessMessage": "سایز با موفقیت ویرایش شد",
+ "addSizeSuccessMessage": "سایز با موفقیت اضافه شد",
+ "deleteModelConfirmMessage": "آیا از حذف مدل مورد نظر مطمئن هستید؟",
+ "deleteModelSuccessMessage": "حذف مدل با موفقیت انجام شد",
+ "editModelSuccessMessage": "ویرایش مدل با موفقیت انجام شد",
+ "addModelSuccessMessage": "مدل با موفقیت اضافه شد",
+ "deleteitemConfirmMessage": "آیا از حذف این آیتم مطمئن هستید؟",
+ "itemTypes": {
+  "goods": "کالا",
+  "materials": "مواد",
+  "product": "محصول",
+  "service": "خدمت",
+  "spareParts": "قطعات یدکی",
+  "machinery": "ماشین آلات",
+  "fixedAsset": "دارایی ثابت"
+ },
+ "goodAndmaterialsGrid": {
+  "code": "کد",
+  "itemName": "نام کالا",
+  "scale": "مقیاس",
+  "headGroup": "سرگروه",
+  "group": "گروه",
+  "subGroup": "زیرگروه",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "ingredients": "مواد تشکیل دهنده",
+  "limit": "محدودیت نمایش در انبارها"
+ },
+ "goodsMaterialsFilter": {
+  "headGroup": "سرگروه",
+  "group": "گروه",
+  "subGroup": "زیرگروه",
+  "name": "جستجو",
+  "print": "چاپ",
+  "excelReport": "گزارش اکسل"
+ },
+ "goodMaterialsModalForm": {
+  "name": "عنوان",
+  "addItem": "اضافه کردن آیتم",
+  "headGroup": "سرگروه",
+  "group": "گروه",
+  "subGroup": "زیرگروه",
+  "itemCode": "کد",
+  "itemBrand": "نام تجاری",
+  "itemModel": "مدل",
+  "itemColor": "رنگ",
+  "itemSize": "سایز",
+  "itemPartNumber": "شماره قطعه",
+  "itemBarcode": "بارکد",
+  "itemOrderPoint": "نقطه سفارش",
+  "itemMaxInventory": "حداکثر موجودی قابل نگهداری",
+  "itemComment": "توضیحات",
+  "itemLocationTag": "برچسب آدرس",
+  "DisplayRestrictionsInWarehouses": "محدودیت نمایش در انبارها",
+  "recipe": "مواد تشکیل دهنده",
+  "expireDate": "ثبت الزامی تاریخ انقضا در رسید و حواله",
+  "code": "کد",
+  "alert": "برای انتخاب مدل ، رنگ و سایز انتخاب عنوان و نام تجاری الزامی می باشد.",
+  "price": "قیمت",
+  "processed": "فرآوری شده",
+  "processable": "قابل فرآوری"
+ },
+ "newGoodsModal": {
+  "editTitle": "ویرایش کالا و مواد",
+  "addTitle": "افزودن کالا و مواد",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newItemModal": {
+  "addTitle": "افزودن آیتم جدید",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newItemForm": {
+  "name": "عنوان",
+  "itemCode": "کد",
+  "itemGroup": "نام منو",
+  "price": "قیمت",
+  "arz": "نوع ارز",
+  "taxRate": "مالیات",
+  "serviceRate": "سرویس",
+  "revenueType": "نوع درآمد",
+  "system": "سیستم",
+  "itemType": "نوع آیتم",
+  "scale": "واحد اندازه گیری",
+  "products": "محصولات"
+ },
+ "newItemFormValidation": {
+  "revenueError": "نوع درآمد را انتخاب کنید",
+  "systemError": "سیستم را انتخاب کنید",
+  "itemTypeError": "نوع آیتم را انتخاب کنید",
+  "titleError": "عنوان را وارد کنید",
+  "taxRateError": "مالیات را وارد کنید",
+  "scaleError": "واحد اندازه گیری را انتخاب کنید"
+ },
+ "goodsSchema": {
+  "item": "آیتم مورد نظر را انتخاب کنید",
+  "headGroup": "سرگروه را انتخاب کنید",
+  "group": "گروه را انتخاب کنید",
+  "itemCode": "کد کالا را وارد کنید",
+  "itemCodeNumber": "کد کالا باید رقم باشد",
+  "partNumber": "شماره قطعه را وارد کنید",
+  "barcode": "بارکد را وارد کنید",
+  "orderPoint": "نقطه سفار ش را وارد کنید",
+  "maxInventory": "حدکثر موجودی را مشخص کنید",
+  "requiredTitle": "نام را وارد کنید",
+  "itemCodeMin": "کد باید 4 رقمی باشد",
+  "requiredSubGroup": "زیرگروه را انتخاب کنید",
+  "bigerMaxInventory": "حداکثر موجودی باید بزرگتر از نقطه سفارش باشد"
+ },
+ "findItemModal": {
+  "title": "انتخاب آیتم",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findItemGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "findBrandModal": {
+  "title": "انتخاب برند",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "search": "جستجو"
+ },
+ "findBrandGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "findModelModal": {
+  "title": "انتخاب مدل",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findModelGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "caption": "توضیحات",
+  "brand": "برند",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "findSizeModal": {
+  "title": "انتخاب سایز",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findSizeGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "caption": "توضیحات",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "findColorModal": {
+  "title": "انتخاب رنگ",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findColorGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "caption": "توضیحات",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "itemName": "نام کالا",
+  "delete": "حذف"
+ },
+ "materialsItemGrid": {
+  "code": "کد",
+  "itemName": "نام کالا",
+  "scale": "واحد",
+  "amount": "تعداد",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "materialItemsSchema": {
+  "amount": "تعداد را وارد نماید",
+  "item": "آیتم مورد نظر را انتخاب کنید",
+  "scale": ""
+ },
+ "materialItemModal": {
+  "editTitle": "ویرایش مواد تشکیل دهنده",
+  "addTitle": "افزودن مواد تشکیل دهنده جدید",
+  "name": "عنوان",
+  "scale": "واحد",
+  "amount": "تعداد",
+  "cancel": "برگشت",
+  "confirm": "تایید"
+ },
+ "MaterialsItemModal": {
+  "title": "لیست مواد تشکیل دهنده"
+ },
+ "warehouseRestrictedGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "select": "انتخاب"
+ },
+ "warehouseRestrictionsModal": {
+  "title": "محدودیت نمایش در انبارها",
+  "cancel": "برگشت"
+ },
+ "findRecipteGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "select": "انتخاب",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "findRecipteModal": {
+  "title": "لیست مواد ",
+  "cancel": "برگشت",
+  "confirm": "تایید"
+ },
+ "findFindItemFilter": {
+  "name": "جستجو"
+ },
+ "newBrandModal": {
+  "editTitle": "ویرایش برند",
+  "addTitle": "ثبت برند جدید",
+  "name": "عنوان",
+  "cancel": "برگشت",
+  "confirm": "تایید"
+ },
+ "newItemColorModal": {
+  "editTitle": "ویرایش رنگ",
+  "addTitle": "ایجاد رنگ جدید",
+  "item": "آیتم",
+  "color": "رنگ",
+  "cancel": "برگشت",
+  "confirm": "تایید"
+ },
+ "itemColorSchema": {
+  "color": "رنگ را انتخاب کنید",
+  "item": "آیتم مورد نظر را انتخاب کنید"
+ },
+ "newSizeModal": {
+  "editTitle": "ویرایش سایز",
+  "addTitle": "ثبت سایز جدید",
+  "name": "عنوان",
+  "item": "آیتم",
+  "itemSize": "سایز ",
+  "cancel": "برگشت",
+  "confirm": "تایید"
+ },
+ "itemSizeSchema": {
+  "color": "رنگ را انتخاب کنید",
+  "itemSize": "سایز مورد نظر را وارد کنید"
+ },
+ "newModelModal": {
+  "editTitle": "ویرایش مدل",
+  "addTitle": "ثبت مدل جدید",
+  "name": "عنوان",
+  "item": "آیتم",
+  "itemModel": "مدل ",
+  "brand": "برند",
+  "cancel": "برگشت",
+  "confirm": "تایید"
+ },
+ "itemModelSchema": {
+  "item": "آیتم مورد نظر را انتخاب کنید",
+  "itemSize": "توضیحات را وارد کنید",
+  "brand": "برند مورد نظر را انتخاب کنید"
+ },
+ "centeralWarehouseItemsModal": {
+  "title": "آیتم های انبار مرکزی",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ }
+}

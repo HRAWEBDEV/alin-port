@@ -1,0 +1,28 @@
+{
+ "title": "مراکز دریافت سفارش",
+ "addOrderReceivingCentersSuccessMessage": "مرکز دریافت سفارش موفقیت اضافه شد",
+ "editOrderReceivingCentersSuccessMessage": "مرکز دریافت سفارش با موفقیت ویرایش شد",
+ "deleteOrderReceivingCentersSuccessMessage": "مرکز دریافت سفارش با موفقیت حذف شد",
+ "deleteOrderReceivingCentersConfirm": "آیا اطمینان دارید از حذف؟",
+ "orderReceivingCentersGrid": {
+  "id": "شناسه",
+  "title": "عنوان",
+  "printerName": "نام چاپگر",
+  "printOrder": "سفارش پرینت",
+  "delete": "حذف",
+  "edit": "ویرایش",
+  "actions": "عملیات"
+ },
+ "orderReceivingCentersModal": {
+  "title": "عنوان",
+  "printerName": "نام پرینتر",
+  "printOrder": "سفارش پرینت",
+  "addTitle": "اضافه کردن مرکز دریافت سفارش",
+  "editTitle": "ویرایش مرکز دریافت سفارش",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "orderReceivingCentersValidation": {
+   "requiredName": "عنوان را وارد نمایید"
+  }
+ }
+}

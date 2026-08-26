@@ -1,0 +1,101 @@
+{
+ "title": "پیش دریافت های مشتری",
+ "customerFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "payType": "نوع پرداخت",
+  "currencyType": "نوع ارز",
+  "customer": "مشتری",
+  "search": "جستجو",
+  "print": "چاپ",
+  "remained": "فقط دارای مانده",
+  "broughtForward": "نقل از مانده",
+  "groupReturn": "برگشت گروهی",
+  "actions": "عملیات",
+  "turnover": "گردش"
+ },
+ "customerGrid": {
+  "date": "تاریخ",
+  "payType": "نوع پرداخت",
+  "serialNo": "شماره سند",
+  "currencyName": "نوع ارز",
+  "customerName": "نام مشتری",
+  "description": "شرح",
+  "sValue": "مبلغ",
+  "besValue": "تسویه شده",
+  "remainValue": "مانده",
+  "actions": "عملیات",
+  "return": "برگشت",
+  "detail": "جزئیات",
+  "edit": "اصلاح",
+  "comment": "توضیحات"
+ },
+ "customerDetails": {
+  "totalRemain": "جمع مانده",
+  "tasvieh": "تسویه شده",
+  "totalSValue": "جمع مبلغ",
+  "allRemain": "مانده کل"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "code": "کد",
+  "customerName": "نام مشتری"
+ },
+ "receiptAndPaymentModal": {
+  "newTitle": "پیش دریافت جدید",
+  "editTitle": "اصلاح پیش دریافت",
+  "returnTitle": "برگشت پیش دریافت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "receiptAndPaymentForm": {
+  "valueErr": "مبلغ را وارد نمایید",
+  "customerNameErr": "مشتری را انتخاب کنید",
+  "bankAccountErr": "حساب بانکی را وارد نمایید",
+  "paymentDateErr": "تاریخ پرداخت را وارد نمایید",
+  "systemNameErr": "نام برنامه را وارد نمایید",
+  "docErr": "نوع سند را وارد نمایید",
+  "forErr": "بابت را وارد نمایید",
+  "arzErr": "نوع ارز را وارد نمایید",
+  "referenceNumberErr": "شماره مرجع را وارد نمایید",
+  "paymentTypeErr": "نوع پرداخت را وارد نمایید",
+  "referenceTypeErr": "نوع رفرنس را وارد نمایید",
+  "roomNumErr": "شماره اتاق را وارد نمایید",
+  "bankAccountMessageErr": "حساب بانکی را انتخاب کنید",
+  "paymentNumberErr": "شماره رسید را وارد کنید",
+  "cashName": "نام صندوق",
+  "dateTime": "تاریخ و ساعت",
+  "serial": "سریال",
+  "subsystemName": "نام برنامه",
+  "currency": "نوع ارز",
+  "docType": "نوع ",
+  "for": "بابت",
+  "amount": "مبلغ",
+  "paymentType": "نوع پرداخت",
+  "paymentNumber": " شماره عطف",
+  "paymentDate": "تاریخ عطف",
+  "bankAccount": "حساب بانکی",
+  "customerName": "نام مشتری",
+  "referenceType": "نوع سند",
+  "referenceNumber": "شماره سند",
+  "search": "جستجو",
+  "roomNumber": "شماره اتاق",
+  "comment": "توضیحات",
+  "referenceNumberSelected": "شماره"
+ },
+ "depositTurnoverModal": {
+  "title": "گردش یک پیش دریافت",
+  "total": "جمع کل"
+ },
+ "depositTurnoverGrid": {
+  "date": "تاریخ",
+  "folioNo": "شماره پذیرش",
+  "invoiceNo": "شماره صورتحساب",
+  "comment": "شرح",
+  "sValue": "مبلغ",
+  "invoice": "صورتحساب"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "title": "کاربران و انبارها",
+ "addWarehouse": "افزودن انبار",
+ "edit": "ویرایش",
+ "remove": "حذف",
+ "actions": "عملیات",
+ "reload": "بروزرسانی",
+ "collapseAll": "بستن همه",
+ "expandAll": "بازکردن همه",
+ "search": "جستجو",
+ "confirmBoxMessage": "آیا از حذف انبار اطمینان دارید؟",
+ "newOrEditModal": {
+  "editTitle": "ویرایش انبار",
+  "newTitle": "افزودن انبار جدید",
+  "warehouse": "انبار",
+  "onlyQuantity": "فقط مقداری",
+  "onlyFinancial": "فقط مالی",
+  "cancel": "انصراف",
+  "confirm": "تایید",
+  "warehouseErrorMessage": "انبار را انتخاب کنید",
+  "invalidCheckedErrorMessage": "نمیتوان همزمان ، فقط مقداری و فقط مالی را انتخاب کرد"
+ }
+}

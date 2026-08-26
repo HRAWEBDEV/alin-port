@@ -1,0 +1,29 @@
+{
+ "title": "انواع لیست پرداخت",
+ "grid": {
+  "row": "ردیف",
+  "name": "نام",
+  "salaryFactor": "عامل حقوقی",
+  "pattern": "الگو",
+  "type": "نوع",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف"
+ },
+ "filters": {
+  "title": "فیلتر‌های انواع پرداخت",
+  "payrollType": "نوع لیست",
+  "itemTypeName": "نام آیتم حقوقی"
+ },
+ "modal": {
+  "edit": "ویرایش نوع پرداخت",
+  "new": "افزودن نوع پرداخت",
+  "paylistType": "نوع لیست پرداخت",
+  "salaryFactor": "عامل حقوقی",
+  "type": "نوع",
+  "pattern": "الگو",
+  "description": "توضیحات",
+  "cancel": "لغو",
+  "confirm": "تایید"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "title": "رویدادها",
+ "eventsFilters": {
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "lastConnectionDateTime": "تاریخ و ساعت آخرین اتصال"
+ },
+ "eventsGrid": {
+  "dateTime": "تاریخ و ساعت",
+  "user": "کاربر",
+  "successful": "موفق",
+  "errors": "خطاها"
+ },
+ "eventErrorsModal": {
+  "title": "خطاهای ارسال به سامانه امور مالیاتی",
+  "invoiceNo": "شماره صورتحساب"
+ },
+ "eventErrorsGrid": {
+  "invoiceNo": "شماره صورتحساب",
+  "errorDescription": "عنوان خطا",
+  "show": "نمایش"
+ },
+ "eventErrorsTextModal": {
+  "title": "نمایش متن پیام خطا",
+  "errorText": "متن پیام خطا"
+ }
+}

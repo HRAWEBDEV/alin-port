@@ -1,0 +1,14 @@
+{
+ "title": "انبار جاری",
+ "cancel": "انصراف",
+ "confirm": "تایید",
+ "addSuccessMessage": "انتخاب انبار جاری با موفقیت ثبت شد",
+ "warehpuseValidation": {
+  "warehouse": "انبار مورد نظر را انتخاب کنید",
+  "isWarehouse": "وضعیت را مشخص کنید"
+ },
+ "currentWarehouseForm": {
+  "isWarehouse": "فعال ",
+  "warehouse": "انبار"
+ }
+}

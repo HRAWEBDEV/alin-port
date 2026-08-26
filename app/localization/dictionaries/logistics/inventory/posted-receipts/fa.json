@@ -1,0 +1,36 @@
+{
+ "title": "لیست انتظار",
+ "wareHouseHandlingIsInProgress": "در حال حاضر انبارگردانی در حال انجام است",
+ "postedReceiptsFilters": {
+  "fiscalYear": "سال مالی",
+  "warehouse": "انبار",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "current": "جاری",
+  "registered": "ثبت شده"
+ },
+ "postedReceiptsGrid": {
+  "eventDate": "تاریخ رویداد",
+  "warehouseName": "نام انبار",
+  "shoppingCenter": "مرکز خرید",
+  "sendDate": "تاریخ ارسال",
+  "receiptNo": "شماره رسید",
+  "show": "مشاهده"
+ },
+ "detailsModal": {
+  "title": "نمایش لیست انتظار"
+ },
+ "detailsFilters": {
+  "date": "تاریخ",
+  "warehouse": "انبار",
+  "shoppingCenter": "مرکز خرید"
+ },
+ "detailsGrid": {
+  "itemCode": "کد کالا",
+  "itemName": "نام کالا",
+  "amount": "مقدار",
+  "scale": "واحد",
+  "sValue": "مبلغ",
+  "tax": "مالیات"
+ }
+}

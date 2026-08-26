@@ -1,0 +1,47 @@
+{
+ "title": "درآمد و فروش",
+ "currentYear": "امسال",
+ "prevYear": "پارسال",
+ "month": "ماه",
+ "dashboardFilters": {
+  "preview": "نمایش",
+  "year": "سال",
+  "marketLead": "سرگروه بازار",
+  "market": "بازار",
+  "marketSubGroup": "زیرگروه بازار",
+  "customer": "مشتری",
+  "reload": "بروزرسانی مجدد",
+  "confirmed": "محقق شده",
+  "waiting": "قابل انتظار",
+  "nowAndFuture": "حال و آینده"
+ },
+ "occupanyRate": {
+  "title": "درصد اشغال",
+  "enTitle": "Occupancy Rate"
+ },
+ "ADR": {
+  "title": "میانگین نرخ اتاق",
+  "enTitle": "ADR"
+ },
+ "roomRevenue": {
+  "title": "درآمد اتاق",
+  "enTitle": "Room revenue"
+ },
+ "PAR": {
+  "title": "میانگین درآمد اتاق‌ها",
+  "enTitle": "RevPAR"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام تجاری",
+  "customerTypeName": "نوع",
+  "name": "نام حقیقی یا حقوقی",
+  "show": "نمایش"
+ }
+}

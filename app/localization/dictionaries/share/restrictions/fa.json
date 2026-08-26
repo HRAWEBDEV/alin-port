@@ -1,0 +1,60 @@
+{
+ "title": "محدودیت های فروش",
+ "restrictionsFilters": {
+  "date": "تاریخ",
+  "roomType": "نوع اتاق",
+  "search": "جستجو"
+ },
+ "restrictionsFiltersValidation": {
+  "requiredData": "تاریخ را وارد کنید"
+ },
+ "restrictionGrid": {
+  "roomType": "نوع اتاق",
+  "restriction": "محدودیت",
+  "salable": "قابل فروش",
+  "stopSell": "STOP SELL",
+  "cta": "CTA",
+  "ctd": "CTD",
+  "minStay": "MIN STAY",
+  "maxStay": "MAX STAY"
+ },
+ "newRestrictionModal": {
+  "title": "افزودن محدودیت فروش",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newRestrictionForm": {
+  "fromDay": "از روز",
+  "untilDay": "تا روز",
+  "stopSell": "بدون فروش (stop sell)",
+  "cta": "بدون چک این (CTA)",
+  "ctd": "بدون چک اوت (CTD)",
+  "minStay": "حداقل شب اقامت",
+  "maxStay": "حداکثر شب اقامت"
+ },
+ "newRestrictionFormValidation": {
+  "requiredFromDate": "روز اول را وارد کنید",
+  "requiredUntilDate": "روز آخر را وارد کنید",
+  "invalidFromDate": "روز اول بعد از روز آخر است",
+  "requiredMinStay": "حداقل شب اقامت را وارد کنید",
+  "requiredMaxStay": "حداکثر شب اقامت را وارد کانال"
+ },
+ "newRestrictionChannelGrid": {
+  "allChannelsExceptBelow": "همه ی کانال ها به استثنای کانال های زیر: ",
+  "row": "ردیف",
+  "title": "عنوان",
+  "remove": "حذف"
+ },
+ "findChannelModal": {
+  "title": "انتخاب کانال",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findChannelForm": {
+  "market": "بازار",
+  "customer": "مشتری"
+ },
+ "findChannelGrid": {
+  "name": "عنوان"
+ }
+}

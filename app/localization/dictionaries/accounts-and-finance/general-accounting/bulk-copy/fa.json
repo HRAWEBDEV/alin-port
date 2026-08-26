@@ -1,0 +1,9 @@
+{
+ "title": "کپی گروهی اسناد",
+ "accountingName": "نام حسابداری",
+ "fiscalYear": "سال مالی",
+ "docType": "نوع سند",
+ "docNo": "شماره سند",
+ "date": "تاریخ",
+ "confirm": "تایید"
+}

@@ -1,0 +1,1048 @@
+{
+ "title": "کارت پذیرش",
+ "save": "ذخیره",
+ "cancel": "بازگشت",
+ "dayUseConfirmMessage": "آیا از فعال کردن اقامت روزانه اطمینان دارید؟",
+ "fillRequiedFields": "فیلدهای الزامی را پر کنید",
+ "decreaseNightsConfirmMessage": "آیا از کاهش تعداد شب اقامت اطمینان دارید؟",
+ "saveRegisterSuccessMessage": "کارت پذیرش با موفقیت ذخیره شد",
+ "updateRegisterSuccessMessage": "کارت پذیرش با موفقیت ویرایش شد",
+ "updateDailyRoomRateSuccessMessage": "نرخ روزانه اتاق با موفقیت ویرایش شد",
+ "reserveCancelChargeSuccessMessage": "لغو شارژ رزرو با موفقیت انجام شد",
+ "reserveCancelChargeConfirmMessage": "آیا نسبت به لغو شارژ رزرو این اتاق اطمینان دارید ؟",
+ "noDailyRoomRateWarning": "محاسبه ی نرخ روزانه اتاق انجام نشده است",
+ "dailyRoomRateIsCalculated": "نرخ روزانه اتاق ها محاسبه شد",
+ "dailyRoomRateIsNotCalculated": "نرخ محاسبه نشده است",
+ "requiredBoardOrRatePlan": "نوع نرخ یا طرح فروش را وارد کنید",
+ "saveRegisterCancellationSuccessMessage": "پذیرش با موفقیت ابطال شد",
+ "saveRegisterCancellationConfirmMessage": "آیا از ابطال کارت پذیرش اطمینان دارید؟",
+ "removeRegisterNightSuccessMessage": "نرخ روزانه اتاق با موفقیت حذف شد",
+ "removeRegisterNightConfirmMessage": "آیا از حذف این نرخ روزانه اطمینان دارید؟",
+ "updateRegisterNightSuccessMessage": "نرخ روزانه با موفقیت ویرایش شد",
+ "reCalculationDailyNightsResultsInOverride": "محاسبه مجدد، نرخ های روزانه ی تعیین شده را تغییر خواهد داد",
+ "fieldChangeResultInResetDailyNights": "درصورت تغییر این آیتم نرخ روزانه محاسبه شده باید مجدد محاسبه شود",
+ "newFolioNoConfirmMessage": "آیا از انتخاب شماره فولیو جدید اطمینان دارید؟",
+ "deleteFolioDiscountConfirmMessage": "آیا از حذف این آیتم اطمینان دارید؟",
+ "previewRegister": "نمایش کارت پذیرش",
+ "registerForm": {
+  "archive": "سوابق",
+  "fromReserve": "لیست رزرو",
+  "checkinUserPerson": "پذیرشگر",
+  "room": "اتاق",
+  "invalidFolio": "شماره پذیرش نامعتبر",
+  "validFolio": "شماره پذیرش معتبر",
+  "roomType": "نوع اتاق",
+  "roomNo": "شماره اتاق",
+  "folioNo": "شماره پذیرش",
+  "search": "جستجو",
+  "folioName": "نام فولیو",
+  "reserveNo": "شماره رزرو",
+  "cancelReserveCharge": "لغو شارژ رزرو",
+  "roomGuests": "مهمانان اتاق",
+  "guestFirstName": "نام",
+  "middleName": "نام میانی",
+  "fatherName": "نام پدر",
+  "guestLastName": "نام خانوادگی",
+  "guestNationalCode": "کد ملی",
+  "guestPhoneNumber": "شماره تماس",
+  "guestEmail": "ایمیل",
+  "nationality": "ملیت",
+  "language": "زبان",
+  "complimentaryType": "رایگان",
+  "gender": "جنسیت",
+  "guestGroup": "گروه مهمان",
+  "guestType": "نوع مهمان",
+  "specialGuest": "مهمان ویژه",
+  "sourceZone": "مبدا",
+  "targetZone": "مقصد",
+  "travelReason": "دلیل سفر",
+  "travelVehicle": "وسیله سفر",
+  "job": "شغل",
+  "relative": "نسبت",
+  "visaType": "نوع ویزا",
+  "visaNo": "شماره ویزا",
+  "visaExpireDate": "تاریخ انقضای ویزا",
+  "entranceBorder": "مرز ورودی",
+  "birthDate": "تاریخ تولد",
+  "idCardNo": "شماره شناسنامه",
+  "birthCityZone": "محل تولد",
+  "idCardCityZone": "محل صدور",
+  "homeAddress": "آدرس محل سکونت",
+  "officeAddress": "آدرس محل کار",
+  "stayInfo": "اطلاعات اقامت",
+  "checkinDateTime": "تاریخ و ساعت ورود",
+  "checkoutDateTime": "تاریخ و ساعت خروج",
+  "accommodationNum": "تعداد شب اقامت",
+  "additionalService": "خدمات اضافی",
+  "accountOwner": "صاحب حساب",
+  "hotelStaff": "کارکنان هتل",
+  "earlyCheckin": "عدم شارژ نیم شارژ ورود",
+  "lateCheckout": "عدم شارژ نیم شارژ خروج",
+  "noBreakfast": "بدون صبحانه",
+  "static": "نرخ ثابت",
+  "floating": "نرخ روزانه",
+  "boardType": "نوع نرخ",
+  "salesPlan": "طرح فروش",
+  "currency": "نوع ارز",
+  "currencyPrice": "نرخ ارز",
+  "individualRate": "نرخ نفری",
+  "person": "نفر",
+  "discountCode": "کد تخفیف",
+  "discountType": "نوع تخفیف",
+  "roomDiscountPercentage": "درصد تخفیف اتاق",
+  "roomExtraBedPercentage": "درصد تخفیف تخت اضافه",
+  "roomPrice": "قیمت اتاق",
+  "extraBedPrice": "قیمت تخت اضافه",
+  "extraBedRate": "نرخ تخت اضافه",
+  "showDailyRoomRateTooltip": "نرخ روزانه اتاق",
+  "calculateRoomRate": "محاسبه ی نرخ روزانه اتاق",
+  "customerInfo": "اطلاعات مشتری",
+  "customer": "مشتری",
+  "salesChannel": "کانال فروش",
+  "tourCode": "کد تور (گروه)",
+  "salesCommission": "کمیسیون فروش",
+  "voucher": "شماره واچر",
+  "paymentInfo": "دریافت و پرداخت",
+  "financeInfo": "اطلاعات مالی",
+  "totalPayment": "جمع کل",
+  "detailTooltip": "جزئیات",
+  "passportNo": "شماره گذرنامه",
+  "showPayments": "دریافت و پرداخت",
+  "additionalInfo": "اطلاعات تکمیلی",
+  "travelInfo": "اطلاعات سفر",
+  "moreInfo": "اطلاعات بیشتر",
+  "lessInfo": "اطلاعات کمتر",
+  "dayUse": "اقامت روزانه",
+  "changeRoomPrice": "تغییر قیمت اتاق",
+  "newFolio": "جدید",
+  "roomGuestCosts": "هزینه های مهمان",
+  "folioInvoice": "صورتحساب",
+  "contract": "شماره قرارداد",
+  "comment": "توضیحات"
+ },
+ "registerFormValidation": {
+  "registerNoMessage": "شماره پذیرش را وارد کنید",
+  "folioNameMessage": "نام فولیو را وارد کنید",
+  "invalidNumberTypeMessage": "عدد وارد کنید",
+  "roomNoMessage": "شماره اتاق را وارد کنید",
+  "firstNameMessage": "نام مهمان را وارد کنید",
+  "lastNameMessage": "نام خانوادگی مهمان را وارد کنید",
+  "invalidEmailTypeMessage": "ایمیل را به صورت صحیح وارد کنید",
+  "guestTypeMessage": "گروه مهمان را انتخاب کنید",
+  "checkinDateTimeMessage": "تاریخ و ساعت ورود را وارد کنید",
+  "nightsMessage": "تعداد شب اقامت را وارد کنید",
+  "positiveNumberMessage": "عدد مثبت وارد کنید",
+  "roomTypeMessage": "نوع اتاق را انتخاب کنید",
+  "currencyMessage": "نوع ارز را انتخاب کنید",
+  "currencyPriceMessage": "نرخ را وارد کنید",
+  "roomPriceMessage": "قیمت اتاق را وارد کنید",
+  "extraBedPriceMessage": "قیمت تخت اضافه را وارد کنید",
+  "individualRateMessage": "نرخ نفری را وارد کنید",
+  "extraBedRateMessage": "نرخ تخت اضافه را انتخاب کنید",
+  "customerMessage": "مشتری را انتخاب کنید",
+  "salesCommissionMessage": "کمیسیون فروش را وارد کنید",
+  "paymentMessage": "پیش دریافت را وارد کنید",
+  "requiredNationality": "ملیت را وارد کنید",
+  "requiredGender": "جنسیت را وارد کنید",
+  "requiredCommisionRate": "کمیسیون فروش را وارد کنید",
+  "requiredBoardOrRatePlan": "نوع نرخ یا طرح فروش را وارد کنید",
+  "requiredDiscountType": "نوع تخفیف را انتخاب کنید",
+  "enterValue": "را وارد کنید"
+ },
+ "registerFlags": {
+  "registerIsLock": "کارت پذیرش قفل است",
+  "registerCardHelp": "راهنمای کارت پذیرش"
+ },
+ "findFolioModal": {
+  "title": "انتخاب فولیو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findFolioGrid": {
+  "row": "ردیف",
+  "folioName": "عنوان",
+  "folioNo": "شماره",
+  "roomLabel": "شماره اتاق"
+ },
+ "findCustomerModal": {
+  "title": "انتخاب مشتری",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findCustomerGrid": {
+  "customerCode": "کد مشتری",
+  "brand": "نام تجاری",
+  "customerType": "نوع مشتری",
+  "market": "بازار",
+  "commissionRate": "درصد کمیسیون",
+  "nameOrLegalName": "نام حقیقی یا حقوقی"
+ },
+ "findChannelModal": {
+  "title": "انتخاب کانال فروش",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findChannelGrid": {
+  "name": "نام",
+  "type": "نوع"
+ },
+ "findBoardModal": {
+  "title": "انتخاب نوع نرخ",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findBoardGrid": {
+  "title": "عنوان",
+  "arzType": "نوع ارز",
+  "roomRate": "نرخ اتاق",
+  "extraBedRate": "نرخ تخت اضافه"
+ },
+ "findRatePlanModal": {
+  "title": "انتخاب طرح فروش",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findRatePlanGrid": {
+  "title": "عنوان"
+ },
+ "dailyRoomRateModal": {
+  "title": "نرخ روزانه",
+  "room": "اتاق",
+  "cancel": "انصراف",
+  "save": "ذخیره"
+ },
+ "dailyRoomRateGrid": {
+  "date": "تاریخ",
+  "roomPrice": "قیمت",
+  "roomDiscount": "% تخفیف",
+  "roomSaleRate": "نرخ فروش",
+  "extraBedPrice": "قیمت",
+  "extraBedDiscount": "% تخفیف",
+  "extraBedNumber": "تعداد",
+  "extraBedSalesRate": "نرخ فروش",
+  "guest": "مهمان",
+  "total": "جمع",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "totalPrices": "جمع کل",
+  "room": "اتاق",
+  "extraBed": "تخت اضافه",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "remove": "حذف"
+ },
+ "newDailyRoomRateModal": {
+  "title": "نرخ روزانه اتاق",
+  "edit": "اصلاح",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newDailyRoomRateForm": {
+  "changeAllNights": "اعمال تغییرات روی تمام شب‌ها",
+  "guest": "به حساب مهمان",
+  "updateAllNights": "اعمال تغییرات روی تمام شب‌ها",
+  "date": "تاریخ",
+  "roomType": "نوع اتاق",
+  "currency": "نوع ارز",
+  "roomPrice": "قیمت اتاق",
+  "roomDiscount": "تخفیف اتاق",
+  "roomSaleRate": "نرخ فروش اتاق",
+  "extraBedPrice": "قیمت تخت اضافه",
+  "extraBedDiscount": "تخفیف تخت اضافه",
+  "extraBedSalesRate": "نرخ فروش تخت اضافه",
+  "extraBedNumber": "تعداد تخت اضافه",
+  "saleAmount": "مبلغ فروش تخت اضافه",
+  "earlyCheckin": "نیم شارژ ورود",
+  "lateCheckout": "نیم شارژ خروج",
+  "total": "جمع",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "totalPrices": "جمع کل"
+ },
+ "newDailyRoomRateFormValidation": {
+  "requiredRoomPrice": "قیمت اتاق را وارد کنید",
+  "requiredRoomDiscount": "تخفیف اتاق را وارد کنید",
+  "requiredExtraBedPrice": "قیمت تخت اضافه را وارد کنید",
+  "requiredExtraBedDiscount": "تخفیف را وارد کنید",
+  "requiredExtraBedCount": "تعداد را وارد کنید",
+  "requiredEarlyCheckin": "نیم شارژ ورود را وارد کنید",
+  "requiredLateCheckout": "نیم شارژ خروج را وارد کنید"
+ },
+ "cancelReserveChargeModal": {
+  "title": "لغو شارژ رزرو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "cancelReserveChargeForm": {
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "roomNo": "شماره اتاق",
+  "registerNo": "شماره پذیرش",
+  "reserveNo": "شماره رزرو"
+ },
+ "depositModal": {
+  "title": "لیست دریافت و پرداخت مهمان",
+  "room": "اتاق",
+  "print": "چاپ دریافت و پرداخت ها",
+  "sumCashes": "جمع مبلغ"
+ },
+ "depositGrid": {
+  "returnDepositConfirmBoxMessage": "آیا از برگشت این رکورد اطمینان دارید؟",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "amount": "مبلغ",
+  "currency": "نوع ارز",
+  "paymentType": "نوع پرداخت",
+  "payRefNo": "شماره عطف",
+  "payRefDate": "تاریخ عطف",
+  "description": "شرح",
+  "bank": "بانک",
+  "group": "گروه",
+  "guest": "مهمان",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "return": "برگشت",
+  "show": "نمایش",
+  "transfer": "انتقال",
+  "comment": "توضیحات",
+  "receipt": "رسید"
+ },
+ "newDepositModal": {
+  "title": "دریافت و پرداخت صندوق",
+  "saveDepositSnackbarMessage": "با موفقیت اضافه شد",
+  "updateDepositSnackbarMessage": "با موفقیت اصلاح شد",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newDepositModalForm": {
+  "cashName": "نام صندوق",
+  "dateTime": "تاریخ و ساعت",
+  "serial": "سریال",
+  "subsystemName": "نام برنامه",
+  "currency": "نوع ارز",
+  "docType": "نوع سند",
+  "for": "بابت",
+  "amount": "مبلغ",
+  "paymentType": "نوع پرداخت",
+  "paymentNumber": "شماره رسید پرداخت",
+  "paymentDate": "تاریخ پرداخت",
+  "bankAccount": "حساب بانکی",
+  "customerName": "به حساب",
+  "referenceType": "نوع مرجع",
+  "referenceNumber": "شماره مرجع",
+  "search": "جستجو",
+  "roomNumber": "شماره اتاق",
+  "docDescription": "شرح سند",
+  "pcPos": "کارتخوان",
+  "sentToPcPos": "ارسال به کارتخوان",
+  "comment": "توضیحات"
+ },
+ "newDepositModalFormValidation": {
+  "sValueMessage": "مبلغ را وارد کنید",
+  "bankAccountMessage": "حساب بانکی را انتخاب کنید",
+  "currencyMessage": "نوع ارز را انتخاب کنید",
+  "docTypeMessage": "نوع سند را انتخاب کنید",
+  "cashTypesMessage": "بابت را انتخاب کنید",
+  "payTypesMessage": "نوع پرداخت را انتخاب کنید",
+  "requiredPaymentNo": "شماره رسید را وارد کنید"
+ },
+ "transferCash": {
+  "title": "انتقال پیش دریافت",
+  "transferToAcc": "انتقال به حساب",
+  "transferToRoom": "انتقال به اتاق",
+  "guest": "مهمان",
+  "group": "گروه",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findRegisterCardRoomModal": {
+  "title": "لیست اتاق ها",
+  "search": "جستجو"
+ },
+ "findRegisterCardRoomGrid": {
+  "roomLabel": "شماره اتاق",
+  "roomTypeName": "نوع اتاق"
+ },
+ "actionToolsMenu": {
+  "actions": "عملیات",
+  "cancelReception": "ابطال",
+  "print": "چاپ"
+ },
+ "cancelReceptionModal": {
+  "title": "ابطال کارت پذیرش و لغو چک این مهمان",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "cancelReceptionForm": {
+  "roomNumber": "شماره اتاق",
+  "registrationNumber": "شماره پذیرش",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "checkinDateTime": "تاریخ و ساعت ورود",
+  "cancelDateTime": "تاریخ و ساعت مجاز ابطال"
+ },
+ "moreToolsMenu": {
+  "moreTools": "موارد بیشتر",
+  "guestCars": "خودروها",
+  "changeGuestRoom": "تغییر اتاق",
+  "guestMessages": "پیام‌ها",
+  "nonCashLimit": "محدودیت مراکز",
+  "discounts": "تخفیفات",
+  "roomGuestCosts": "هزینه های مهمان",
+  "phoneCalls": "مکالمات تلفن",
+  "roomPm": "تاسیسات اتاق",
+  "closeAccount": "بستن حساب",
+  "openAccount": "بازکردن حساب",
+  "guestsRoomCheckout": "چک اوت اتاق",
+  "extensionOfStay": "تمدید اقامت",
+  "guestInfo": "مهمانان",
+  "customerAccount": "به حساب مشتری",
+  "noteMessage": "یادداشت‌ها",
+  "prePayment": "پیش فاکتور",
+  "folioInvoice": "صورتحساب",
+  "previewReserve": "مشاهده رزرو",
+  "close": "بستن",
+  "edit": "اصلاح"
+ },
+ "guestCarsModal": {
+  "title": "خودروهای مهمانان"
+ },
+ "guestCarsGrid": {
+  "carName": "نام خودرو",
+  "carType": "نوع خودرو",
+  "plateNumber": "شماره پلاک",
+  "plateNumberSeries": "سری پلاک",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "deleteMessage": "خودرو با موفقیت حذف شد",
+  "editMessage": "خودرو با موفقیت ویرایش شد",
+  "newMessage": "خودرو با موفقیت اضافه شد",
+  "deleteConfirmMessage": "آیا از حذف این خودرو اطمینان دارید؟"
+ },
+ "newGuestCarModal": {
+  "title": "خودرو مهمانان",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newGuestCarForm": {
+  "carName": "نام خودرو",
+  "carType": "نوع خودرو",
+  "plateNumber": "شماره پلاک",
+  "plateNumberSeries": "سری پلاک"
+ },
+ "newGuestCarFormValidation": {
+  "carNameMessage": "نام خودرو را وارد کنید",
+  "carTypeMessage": "نوع خودرو را انتخاب کنید",
+  "plateNumberMessage": "شماره پلاک را وارد کنید",
+  "plateNumberSeriesMessage": "سری پلاک را وارد کنید"
+ },
+ "changeGuestRoomModal": {
+  "title": "تغییر اتاق مهمان",
+  "saveSnackbarMessage": "با موفقیت ذخیره شد",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "changeGuestRoomForm": {
+  "changeGuestRoomReason": "علت تغییر اتاق مهمان",
+  "currentRoom": "اتاق فعلی",
+  "newRoom": "اتاق جدید",
+  "currentPrice": "قیمت فعلی",
+  "newPrice": "قیمت جدید",
+  "static": "نرخ ثابت",
+  "daily": "نرخ شناور"
+ },
+ "changeGuestRoomFormDetail": {
+  "staticRateTypes": "نوع نرخ",
+  "roomPrice": "قیمت اتاق",
+  "roomDiscount": "تخفیف",
+  "extraBedPrice": "قیمت تخت اضافه",
+  "extraBedDiscount": "تخفیف"
+ },
+ "changeGuestRoomFormValidation": {
+  "newRoomMessage": "اتاق جدید را انتخاب کنید"
+ },
+ "guestMessagesModal": {
+  "title": "پیام برای مهمانان",
+  "room": "اتاق"
+ },
+ "guestMessagesGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "messageFrom": "پیام از",
+  "messageTo": "پیام به",
+  "messageDescription": "متن پیام",
+  "announce": "اعلام شد",
+  "actions": "عملیات",
+  "changeMessageState": "تغییر وضعیت پیام",
+  "edit": "اصلاح",
+  "show": "نمایش",
+  "delete": "حذف",
+  "deleteMessage": "پیام با موفقیت حذف شد",
+  "deleteConfirmMessage": "آیا از حذف این پیام اطمینان دارید؟",
+  "changeSnackbarMessage": "وضعیت پیام با موفقیت تغییر کرد",
+  "changeConfirmMessage": "آیا پیام انتخابی ، اعلام شده است؟"
+ },
+ "newGuestMessageModal": {
+  "editTitle": "اصلاح پیام برای مهمان",
+  "readTitle": "پیام برای مهمان",
+  "newTitle": "پیام جدید برای مهمان",
+  "editSnackbarMessage": "پیام با موفقیت ویرایش شد",
+  "saveSnackbarMessage": "پیام با موفقیت اضافه شد",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newGuestMessageForm": {
+  "dateTime": "تاریخ و ساعت پیام",
+  "messageFrom": "پیام از",
+  "messageTo": "پیام به",
+  "messageDescription": "متن پیام"
+ },
+ "newGuestMessageValidation": {
+  "messageDateTime": "تاریخ و ساعت پیام را وارد کنید",
+  "messageFrom": "پیام دهنده را وارد کنید",
+  "messageTo": "پیام گیرنده را وارد کنید",
+  "messageDescription": "متن پیام را وارد کنید"
+ },
+ "nonCashLimitModal": {
+  "title": "محدودیت فروش غیر نقدی ( به حساب اتاق ) در مراکز",
+  "room": "اتاق",
+  "saveSnackbarMessage": "با موفقیت ذخیره شد",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "nonCashLimitGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "limited": "محدود"
+ },
+ "phoneCallsModal": {
+  "title": "مکالمات تلفن"
+ },
+ "phoneCallsFilters": {
+  "date": "تاریخ",
+  "callType": "نوع مکالمه",
+  "callNumber": "شماره تماس",
+  "outputCall": "خروجی",
+  "inputCall": "ورودی",
+  "internalCall": "داخلی"
+ },
+ "phoneCallsGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "internal": "داخلی",
+  "registrationNumber": "شماره پذیرش",
+  "roomNumber": "شماره اتاق",
+  "phoneNumber": "شماره تماس",
+  "startCalling": "شروع مکالمه",
+  "endCalling": "پایان مکالمه",
+  "callDuration": "مدت مکالمه",
+  "amount": "مبلغ",
+  "countyCallLine": "خط شهری",
+  "transfer": "انتقال"
+ },
+ "phoneCallsTransferModal": {
+  "title": "انتقال مکالمه مهمان",
+  "transferSnackbarMessage": "تماس با موفقیت انتقال یافت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "phoneCallsTransferForm": {
+  "transfer": "انتقال به اتاق دیگر",
+  "removeRegistration": "حذف شماره پذیرش و انتقال به سایر مکالمات",
+  "roomNumber": "شماره اتاق"
+ },
+ "phoneCallsTransferValidation": {
+  "roomNoMessage": "شماره اتاق را انتخاب کنید"
+ },
+ "customerAccountModal": {
+  "customerAccount": "به حساب مشتری",
+  "saveSnackbarMessage": "با موفقیت ذخیره شد",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "customerAccountItems": {
+  "title": "آیتم های درآمدی",
+  "row": "ردیف",
+  "itemName": "عنوان",
+  "group": "گروه"
+ },
+ "customerAccountCenters": {
+  "title": "مراکز درآمدی",
+  "row": "ردیف",
+  "centerName": "عنوان",
+  "group": "گروه"
+ },
+ "roomPmModal": {
+  "title": "درخواست خدمات فنی",
+  "saveSnackbarMessage": "با موفقیت ذخیره شد",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "roomPmForm": {
+  "requestNumber": "شماره درخواست",
+  "dateTime": "تاریخ و ساعت",
+  "placeType": "نوع محل",
+  "place": "محل",
+  "search": "جستجو",
+  "roomNumber": "شماره اتاق",
+  "asset": "نام اموال",
+  "assetNumber": "شماره اموال",
+  "itemName": "نام آیتم",
+  "requestType": "نوع درخواست",
+  "requestPriority": "الویت درخواست",
+  "costCenter": "مرکز هزینه",
+  "attachmentNumber": "تعداد پیوست",
+  "requestDescription": "شرح درخواست",
+  "description": "توضیحات"
+ },
+ "roomPmFormValidation": {
+  "placeTypeMessage": "نوع محل را انتخاب کنید",
+  "placeMessage": "محل را انتخاب کنید",
+  "roomNoMessage": "شماره اتاق را انتخاب کنید",
+  "requestTypeMessage": "نوع درخواست را انتخاب کنید",
+  "requestPriorityMessage": "اولویت درخواست را انتخاب کنید",
+  "costCenterMessage": "مرکز هزینه را انتخاب کنید",
+  "requestDescriptionMessage": "شرح درخواست را وارد کنید"
+ },
+ "findPlaceModal": {
+  "title": "انتخاب محل",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findPlaceGrid": {
+  "name": "نام محل"
+ },
+ "findAssetModal": {
+  "title": "انتخاب اموال",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findAssetGrid": {
+  "assetNumber": "شماره اموال",
+  "asset": "نام اموال"
+ },
+ "findItemModal": {
+  "title": "انتخاب آیتم",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findItemGrid": {
+  "itemName": "نام آیتم"
+ },
+ "closeAccountModal": {
+  "title": "بستن حساب اتاق",
+  "saveSnackbarMessage": "حساب اتاق با موفقیت بسته شد",
+  "saveConfirmBoxMessage": "آیا از بستن حساب اتاق اطمینان دارید؟",
+  "creditConfirmBoxMessage": "آیا نسبت به بستن اعتباری حساب مشتری آزاد اطمینان دارید؟",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "closeAccountForm": {
+  "roomNumber": "شماره اتاق",
+  "registrationNumber": "شماره پذیرش",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "checkinDateTime": "تاریخ و ساعت ورود",
+  "checkoutDate": "تاریخ خروج",
+  "groupAccountBalance": "مانده حساب گروه",
+  "groupCredit": "اعتباری",
+  "guestAccountBalance": "مانده حساب مهمان",
+  "guestCredit": "اعتباری",
+  "roomAccount": "حساب اتاق",
+  "folioAccount": "حساب فولیو"
+ },
+ "openAccountModal": {
+  "title": "بازکردن حساب اتاق",
+  "saveConfirmBoxMessage": "آیا از باز کردن حساب این اتاق اطمینان دارید؟",
+  "saveSnackbarMessage": "حساب اتاق با موفقیت باز شد",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "openAccountForm": {
+  "roomNumber": "شماره اتاق",
+  "registrationNumber": "شماره پذیرش",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی"
+ },
+ "guestsRoomCheckoutModal": {
+  "title": "چک اوت مهمانان اتاق",
+  "saveSnackbarMessage": "با موفقیت چک اوت شد",
+  "cancel": "انصراف",
+  "confirm": "چک اوت و صورتحساب نهایی"
+ },
+ "guestsRoomCheckoutForm": {
+  "roomNumber": "شماره اتاق",
+  "registrationNumber": "شماره پذیرش",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "checkinDateTime": "تاریخ و ساعت ورود",
+  "checkoutDateTime": "تاریخ و ساعت خروج",
+  "groupAccountBalance": "مانده حساب گروه",
+  "groupCredit": "اعتباری",
+  "guestAccountBalance": "مانده حساب مهمان",
+  "guestCredit": "اعتباری"
+ },
+ "extensionOfStayModal": {
+  "title": "تمدید اقامت مهمان",
+  "saveSnackbarMessage": "تمدید اقامت با موفقیت ذخیره شد",
+  "calculatePricesErrorSnackbarMessage": "قیمت ها محاسبه نشده است",
+  "calculatePricesSnackbarMessage": "قیمت ها محاسبه شد",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "extensionOfStayForm": {
+  "checkinDate": "تاریخ ورود",
+  "stayingTime": "مدت اقامت",
+  "checkoutDate": "تاریخ خروج",
+  "payBy": "به حساب",
+  "static": "نرخ ثابت",
+  "daily": "نرخ روزانه"
+ },
+ "extensionOfStayFormDetail": {
+  "calculatePrice": "محاسبه قیمت",
+  "roomPrice": "قیمت اتاق",
+  "roomDiscount": "تخفیف",
+  "extraBedPrice": "قیمت تخت اضافه",
+  "extraBedDiscount": "تخفیف"
+ },
+ "extensionOfStayFormValidation": {
+  "payerError": "پرداخت کننده را انتخاب کنید",
+  "invalidStayTimeErrorPart1": "مدت تمدید اقامت باید بیشتر از مدت اقامت پذیرش",
+  "night": "شب",
+  "invalidStayTimeErrorPart2": "باشد"
+ },
+ "noteMessageModal": {
+  "title": "پیام و یادداشت",
+  "room": "اتاق"
+ },
+ "noteMessageFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "messageType": "نوع پیام",
+  "roomType": "نوع اتاق",
+  "room": "اتاق",
+  "floor": "طبقه",
+  "type": "نوع",
+  "typeCombo": {
+   "active": "فعال",
+   "disabled": "غیرفعال",
+   "deleted": "حذف شده"
+  }
+ },
+ "noteMessageGrid": {
+  "date": "تاریخ",
+  "time": "ساعت",
+  "messageFrom": "پیام دهنده",
+  "room": "اتاق",
+  "registerNo": "شماره پذیرش",
+  "messageType": "نوع پیام",
+  "message": "پیام",
+  "deactivator": "غیر فعال کننده",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "remove": "حذف",
+  "disabled": "غیرفعال",
+  "active": "فعال",
+  "deleteNoteMessageConfirmation": "آیا از حذف این یادداشت اطمینان دارید؟",
+  "newNoteDeleteSuccessMessage": "یادداشت با موفقیت حذف شد",
+  "activeNoteSuccessMessage": "یادداشت با موفقیت فعال شد",
+  "disableNoteSuccessMessage": "یادداشت با موفقیت غیرفعال شد"
+ },
+ "newNoteMessageModal": {
+  "newNoteUpdateSuccessMessage": "یادداشت با موفقیت ویرایش شد",
+  "newNoteAddedSuccessMessage": "یادداشت با موفقیت اضافه شد",
+  "addTitle": "افزودن یادداشت",
+  "editTitle": "ویرایش یادداشت",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newNoteMessageForm": {
+  "messageType": "درجه اهمیت",
+  "message": "پیام"
+ },
+ "newNoteMessageValidation": {
+  "messageTypeError": "درجه اهمیت را انتخاب کنید",
+  "messageError": "پیام را وارد کنید"
+ },
+ "guestInfoModal": {
+  "title": "اطلاعات مهمانان اتاق",
+  "room": "اتاق"
+ },
+ "guestInfoGrid": {
+  "deleteSnackbarMessage": "با موفقیت حذف شد",
+  "removeConfirmBoxMessage": "آیا از حذف مهمان اطمینان دارید؟",
+  "checkoutConfirmBoxMessage": "آیا از چک اوت مهمان اطمینان دارید؟",
+  "roomNumber": "اتاق",
+  "registrationNumber": "شماره پذیرش",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "gender": "جنسیت",
+  "nationality": "ملیت",
+  "nationalCode": "شماره ملی",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "show": "نمایش",
+  "isMaster": "نفر اصلی",
+  "isFolio": "صاحب حساب",
+  "checkout": "چک اوت",
+  "priceType": "نوع قیمت",
+  "transfer": "انتقال",
+  "mobileNo": "تلفن همراه"
+ },
+ "guestInfoTransferModal": {
+  "title": "انتقال مهمان",
+  "saveSnackbarMessage": "با موفقیت انتقال یافت",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "guestInfoTransferForm": {
+  "transferGuest": "جابجایی مهمان",
+  "registerCardIssuing": "صدور کارت پذیرش",
+  "room": "اتاق"
+ },
+ "guestInfoTransferFormValidation": {
+  "roomsMessage": "اتاق را انتخاب کنید"
+ },
+ "roomGuestCostsModal": {
+  "title": "هزینه های مهمان اتاق",
+  "room": "اتاق",
+  "stay": "اقامت",
+  "revenueCenter": "مراکز درآمد"
+ },
+ "roomGuestCostsFilters": {
+  "date": "تاریخ",
+  "revenueType": "نوع هزینه",
+  "revenueCenter": "مرکز درآمد",
+  "newInvoice": "صورتحساب جدید",
+  "deleted": "فقط حذف شده",
+  "requiredProgramMessage": "انتخاب مرکز درآمد الزامی است",
+  "updateRevenues": "بروزرسانی هزینه ها",
+  "corrections": "اصلاحات"
+ },
+ "roomGuestCostsGrid": {
+  "deleteConfirmBoxMessage": "آیا از حذف هزینه اطمینان دارید؟",
+  "deleteInvoiceConfirmBoxMessage": "آیا از حذف صورتحساب اطمینان دارید؟",
+  "revertConfirmBoxMessage": "آیا از برگشت هزینه اطمینان دارید؟",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "roomNumber": "اتاق",
+  "itemName": "عنوان",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع کل",
+  "currency": "نوع ارز",
+  "programName": "نام مرکز",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "transfer": "انتقال",
+  "return": "برگشت",
+  "show": "نمایش",
+  "delete": "حذف",
+  "payBy": "به حساب",
+  "guest": "مهمان",
+  "group": "گروه",
+  "accSide": "طرف حساب",
+  "orderNo": "شماره سفارش",
+  "comment": "توضیحات"
+ },
+ "accSideModal": {
+  "title": "طرف حساب",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newRoomGuestCostsModal": {
+  "title": "هزینه های مهمان",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newRoomGuestCostsForm": {
+  "dateTime": "تاریخ و ساعت",
+  "currency": "نوع ارز",
+  "unitPrice": "قیمت واحد",
+  "itemName": "عنوان",
+  "amount": "تعداد",
+  "sValue": "مبلغ",
+  "rate": "ثابت",
+  "ratio": "درصد",
+  "discountRate": "درصد تخفیف",
+  "discountPrice": "مبلغ تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "comment": "توضیحات"
+ },
+ "roomGuestCostsInvoiceModal": {
+  "title": "صورتحساب مراکز",
+  "guest": "به حساب مهمان",
+  "group": "به حساب گروه",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "roomGuestCostsInvoiceFilters": {
+  "systemName": "نام زیر سیستم",
+  "dateTime": "تاریخ و ساعت"
+ },
+ "roomGuestCostsInvoiceDetail": {
+  "totalAmount": "جمع مبلغ",
+  "totalDiscount": "جمع تخفیف",
+  "totalService": "جمع سرویس",
+  "totalTax": "جمع مالیات",
+  "total": "جمع کل"
+ },
+ "roomGuestCostsInvoiceGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "number": "تعداد",
+  "amount": "مبلغ",
+  "discount": "تخفیف",
+  "service": "سرویس",
+  "tax": "مالیات",
+  "total": "جمع کل",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "roomGuestCostsNewInvoiceModal": {
+  "editTitle": "اصلاح آیتم های فروش",
+  "newTitle": "انتخاب آیتم های فروش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "roomGuestCostsNewInvoiceFilter": {
+  "group": "گروه"
+ },
+ "roomGuestCostsNewInvoiceGrid": {
+  "code": "کد",
+  "title": "عنوان",
+  "price": "قیمت"
+ },
+ "roomGuestCostsNewInvoiceNewRecordModal": {
+  "title": "اضافه کردن مورد جدید",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "roomGuestCostsNewInvoiceNewRecordForm": {
+  "code": "کد",
+  "number": "تعداد",
+  "title": "عنوان"
+ },
+ "updateRevenuesModal": {
+  "title": "بروزرسانی هزینه ها",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "updateRevenuesForm": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "revenueType": "نوع هزینه",
+  "sValue": "مبلغ"
+ },
+ "revenueCorrectionModal": {
+  "title": "اصلاحات"
+ },
+ "revenueCorrectionFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "revenueCenters": "مراکز درآمد"
+ },
+ "revenueCorrectionGrid": {
+  "date": "تاریخ",
+  "roomNo": "شماره اتاق",
+  "folioNo": "شماره پذیرش",
+  "guestName": "نام مهمان",
+  "groupName": "نام گروه",
+  "revenueName": "نام درآمد",
+  "decrease": "کاهش",
+  "increase": "افزایش",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "revenueCorrectionDetails": {
+  "totalChange": "جمع تغییرات",
+  "totalDecrease": "جمع کاهش",
+  "totalIncrease": "جمع افزایش"
+ },
+ "transferRoom": {
+  "title": "انتقال هزینه مهمان",
+  "transferToAcc": "انتقال به حساب",
+  "transferToRoom": "انتقال به اتاق",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "transferRoomValidation": {
+  "roomNoMessage": "شماره اتاق را انتخاب کنید"
+ },
+ "findVacantModal": {
+  "title": "انتخاب اتاق",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findVacantGrid": {
+  "roomLabel": "شماره اتاق",
+  "roomName": "اتاق"
+ },
+ "noShowModal": {
+  "title": "تعیین وضعیت چک اوت قبل از موعد",
+  "registerStateMessage": "تعیین وضعیت شب های باقیمانده این کارت پذیرش",
+  "cancel": "بازگشت",
+  "noShow": "نوشو گردد",
+  "canceled": "بدون هزینه لغو گردد"
+ },
+ "changeRoomPriceModal": {
+  "title": "تغییر قیمت اتاق",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "roomPrice": "قیمت اتاق"
+ },
+ "discountsModal": {
+  "title": "تخفیفات",
+  "folioNo": "شماره پذیرش",
+  "daily": "روزانه",
+  "static": "ثابت",
+  "roomLabel": "شماره اتاق",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "discountsGrid": {
+  "date": "تاریخ",
+  "itemName": "عنوان",
+  "discountRate": "درصد",
+  "revenueItems": "",
+  "revenueCenters": "",
+  "delete": "حذف"
+ },
+ "newDiscountsModal": {
+  "title": "درصد تخفیف",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newDiscountsForm": {
+  "dateErrorMessage": "تاریخ را وارد کنید",
+  "date": "تاریخ",
+  "discountType": "نوع تخفیف"
+ },
+ "newDiscountsGrid": {
+  "row": "ردیف",
+  "itemName": "عنوان",
+  "discountRate": "درصد تخفیف"
+ },
+ "findContractModal": {
+  "title": "انتخاب شماره قرارداد"
+ },
+ "findContractGrid": {
+  "contractNo": "شماره قرارداد",
+  "customerName": "مشتری"
+ },
+ "commentModal": {
+  "title": "توضیحات",
+  "reserveComment": "توضیحات رزرو",
+  "registerComment": "توضیحات پذیرش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ }
+}

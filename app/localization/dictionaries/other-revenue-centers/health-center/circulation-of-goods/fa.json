@@ -1,0 +1,44 @@
+{
+ "title": "گردش کالا",
+ "requiredGoodsCodeMessage": "برای مشاهده اطلاعات ، انتخاب کالا الزامی است",
+ "removeGoodsConfirmBoxMessage": "آیا از حذف این رکورد اطمینان دارید؟",
+ "goodsFilters": {
+  "goods": "کالا",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "type": "نوع",
+  "search": "جستجو",
+  "print": "چاپ"
+ },
+ "goodsGrid": {
+  "goodsCode": "کد",
+  "name": "عنوان",
+  "itemScale": "واحد",
+  "price": "قیمت",
+  "type": "نوع",
+  "amount": "تعداد",
+  "date": "تاریخ",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "newOrEditGoodsModal": {
+  "title": "خرید کالا",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditGoodsFormValidation": {
+  "codeErrorMessage": "کالا را انتخاب کنید",
+  "amountErrorMessage": "تعداد را وارد کنید",
+  "invalidAmountErrorMessage": "تعداد نمیتواند برابر 0 باشد",
+  "sValueErrorMessage": "قیمت را وارد کنید"
+ },
+ "findItemModal": {
+  "title": "انتخاب آیتم",
+  "search": "جستجو"
+ },
+ "findItemGrid": {
+  "goodsCode": "کد",
+  "name": "عنوان"
+ }
+}

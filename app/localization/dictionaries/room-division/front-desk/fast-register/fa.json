@@ -1,0 +1,105 @@
+{
+ "title": "پذیرش سریع",
+ "registerInfo": {
+  "noFolioNoSet": "شماره پذیرش را وارد کنید",
+  "fillRequiredFields": "فیلد‌های الزامی را پر کنید",
+  "requiredBoardOrRatePlan": "انتخاب برد یا طرح فروش الزامی است",
+  "roomNo": "شماره اتاق",
+  "folioNo": "شماره پذیرش",
+  "saleType": "نوع فروش",
+  "customerName": "نام مشتری",
+  "nights": "مدت اقامت",
+  "boardType": "نوع برد",
+  "ratePlanType": "طرح فروش",
+  "roomPrice": "نرخ اتاق",
+  "roomDiscountPercentage": "درصد تخفیف اتاق",
+  "extraBedPrice": "نرخ تخت اضافه",
+  "extraBedDiscount": "درصد تخفیف تخت اضافه",
+  "reserveNo": "شماره رزرو",
+  "discount": "درصد تخفیف",
+  "new": "جدید",
+  "confirm": "تایید"
+ },
+ "registerGuests": {
+  "title": "مهمانان",
+  "row": "ردیف",
+  "noGuestsAdded": "مهمان ثبت نشده است",
+  "confirmDeleteGuestMessage": "آیا از حذف مهمان اطمینان دارید؟",
+  "guestName": "نام",
+  "guestLastName": "نام خانوادگی",
+  "nationality": "ملیت",
+  "gender": "جنسیت",
+  "nationalityCode": "کد ملی",
+  "add": "افزودن",
+  "update": "ویرایش",
+  "delete": "حذف",
+  "actions": "عملیات"
+ },
+ "registeredRooms": {
+  "title": "اتاق‌های پذیرش شده",
+  "roomNo": "شماره اتاق",
+  "guestCount": "تعداد مهمانان"
+ },
+ "findRooms": {
+  "title": "اتاق‌ها"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findCustomerGrid": {
+  "customerCode": "کد مشتری",
+  "brand": "نام تجاری",
+  "customerType": "نوع مشتری",
+  "market": "بازار",
+  "commissionRate": "درصد کمیسیون",
+  "nameOrLegalName": "نام حقیقی یا حقوقی"
+ },
+ "findRatePlanModal": {
+  "title": "انتخاب طرح فروش",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findRatePlanGrid": {
+  "title": "عنوان"
+ },
+ "newFastRegisterGuests": {
+  "addTitle": "افزودن مهمان",
+  "editTitle": "ویرایش مهمان",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newFastRegisterForm": {
+  "guestName": "نام",
+  "guestLastName": "نام خانوادگی",
+  "nationality": "ملیت",
+  "gender": "جنسیت",
+  "nationalityCode": "کد ملی",
+  "fillRequiredFields": "فیلد‌های الزامی را پر کنید"
+ },
+ "findFolioModal": {
+  "title": "انتخاب فولیو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findFolioGrid": {
+  "row": "ردیف",
+  "folioName": "عنوان",
+  "folioNo": "شماره",
+  "roomLabel": "شماره اتاق"
+ },
+ "findReserveRooms": {
+  "title": "لیست رزرو",
+  "searchText": "جستجو"
+ },
+ "findReserveRoomsGrid": {
+  "reserveNo": "شماره رزرو",
+  "roomNo": "شماره اتاق",
+  "roomType": "نوع اتاق",
+  "saleRoomType": "نوع فروش اتاق",
+  "name": "رزرو کننده",
+  "arrivalDate": "تاریخ ورود"
+ }
+}

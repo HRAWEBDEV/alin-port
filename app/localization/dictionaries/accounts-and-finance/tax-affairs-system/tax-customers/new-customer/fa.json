@@ -1,0 +1,59 @@
+{
+ "title": "مشتری جدید",
+ "createCustomerTitle": "ایجاد مشتری",
+ "newCustomerModal": {
+  "addTitle": "ایجاد مشتری",
+  "editTitle": "ویرایش مشتری",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newCustomerForm": {
+  "type": "نوع",
+  "pickPerson": "انتخاب شخص",
+  "customerName": "نام تجاری مشتری",
+  "customerCode": "کد مشتری",
+  "commissionRate": "درصد کمیسیون پیشفرض",
+  "market": "بازار",
+  "description": "توضیحات",
+  "privatePerson": "شخص حقیقی",
+  "legalPerson": "شخص حقوقی",
+  "add": "جدید",
+  "search": "از لیست",
+  "creditLimit": "سقف اعتبار"
+ },
+ "newCustomerLegalPersonForm": {
+  "companyName": "نام",
+  "nationalCode": "شناسه ملی",
+  "registerNo": "شماره ثبت",
+  "postalCode": "کدپستی",
+  "countryZone": "کشور",
+  "stateZone": "استان",
+  "countyZone": "شهرستان",
+  "cityZone": "شهر",
+  "tel": "تلفن",
+  "fax": "فکس",
+  "address": "آدرس"
+ },
+ "newCustomerPrivatePersonForm": {
+  "name": "نام",
+  "lastName": "نام خانوادگی",
+  "middleName": "نام میانی",
+  "fatherName": "نام پدر",
+  "nationality": "ملیت",
+  "gender": "جنسیت",
+  "birthDate": "تاریخ تولد",
+  "nationalCode": "کدملی",
+  "mobileNo": "تلفن همراه",
+  "passportNo": "شماره گذرنامه",
+  "uniqueCode": "شناسه انحصاری",
+  "address": "آدرس",
+  "email": "ایمیل"
+ },
+ "newCustomerFormValidation": {
+  "requiredCustomerName": "نام مشتری را وارد کنید",
+  "requiredCustomerCode": "کد مشتری را وارد کنید",
+  "requiredCommissionRate": "درصد کمیسیون را وارد کنید",
+  "incorrectCommissionRate": "درصد کمیسیون اشتباه است",
+  "requiredMarket": "بازار را انتخاب کنید"
+ }
+}

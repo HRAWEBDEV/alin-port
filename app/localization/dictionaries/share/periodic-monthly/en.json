@@ -1,0 +1,18 @@
+{
+ "title": "periodic monthly",
+ "periodicFiltersForm": {
+  "date": "date",
+  "roomType": "room type",
+  "waitingList": "waiting list",
+  "search": "search"
+ },
+ "periodicFiltersFormValidation": {
+  "requiredDate": "fill date",
+  "requiredRoomType": "choose room type"
+ },
+ "periodicChart": {
+  "title": "periodic monthly diagram",
+  "freeRoom": "empty room",
+  "occupied": "occupied room"
+ }
+}

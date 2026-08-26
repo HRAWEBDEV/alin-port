@@ -1,0 +1,61 @@
+{
+ "title": "تنظیمات اسناد سیستمی",
+ "systemFilters": {
+  "public": "عمومی",
+  "private": "اختصاصی",
+  "accType": "نوع حساب",
+  "ownerName": "نام سازمان",
+  "systemType": "نام سیستم",
+  "programName": "نام برنامه",
+  "filters": "فیلترها"
+ },
+ "systemInfo": {
+  "search": "جستجو",
+  "accCode": "کدحساب",
+  "accName": "نام حساب",
+  "accPerson1": "شناور 1",
+  "accPerson1Name": "نام شناور 1",
+  "accPerson2Name": "نام شناور 2",
+  "accPerson2": "شناور 2"
+ },
+ "systemGrid": {
+  "id": "شناسه",
+  "title": "عنوان",
+  "accCode": "کدحساب",
+  "ownerName": "نام سازمان",
+  "accPerson1": "شناور 1",
+  "accPerson2": "شناور 2",
+  "accCodeName": "نام حساب",
+  "accPersonName1": "نام شناور 1",
+  "accPersonName2": "نام شناور 2",
+  "kAccCodeName": "نام حساب کل",
+  "mAccCodeName": "نام حساب معین",
+  "have": "شناور - روشن",
+  "haveNot": "شناور - خاموش"
+ },
+ "codesModal": {
+  "title": "کد",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "codesGrid": {
+  "code": "کدحساب",
+  "search": "جستجو",
+  "accountTitle": "عنوان حساب"
+ },
+ "personModal": {
+  "title": "اشخاص",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "personGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "search": "جستجو",
+  "personType": "نوع",
+  "code": "کد"
+ },
+ "roomTypes": {
+  "title": "انواع اتاق"
+ }
+}

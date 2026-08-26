@@ -1,0 +1,151 @@
+{
+ "title": "کیف پول ها",
+ "totalRemained": "جمع مانده",
+ "changeStateToCurrentMessage": "آیا از تغییر وضعیت کیف پول به جاری اطمینان دارید؟",
+ "changeStateToDeletedMessage": "آیا از تغییر وضعیت کیف پول به حذف شده اطمینان دارید؟",
+ "walletFilters": {
+  "walletType": "نوع کیف",
+  "walletStatus": "وضعیت",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "search": "جستجو",
+  "current": "جاری",
+  "deleted": "حذف شده"
+ },
+ "walletGrid": {
+  "code": "کد",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "mobileNo": "شماره همراه",
+  "email": "آدرس ایمیل",
+  "remained": "مانده",
+  "actions": "عملیات",
+  "accounts": "حساب ها",
+  "state": "وضعیت",
+  "edit": "اصلاح"
+ },
+ "newOrEditWalletModal": {
+  "newTitle": "ایجاد کیف پول",
+  "editTitle": "اصلاح کیف پول",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditWalletForm": {
+  "firstName": "نام",
+  "search": "جستجو",
+  "lastName": "نام خانوادگی",
+  "gender": "جنسیت",
+  "mobileNo": "تلفن همراه",
+  "nationalCode": "کد ملی",
+  "createDate": "تاریخ ایجاد",
+  "email": "آدرس ایمیل"
+ },
+ "findPersonModal": {
+  "title": "لیست اشخاص",
+  "search": "جستجو",
+  "personType": "نوع شخص"
+ },
+ "findPersonGrid": {
+  "row": "ردیف",
+  "name": "نام و نام خانوادگی",
+  "nationalCode": "کد ملی"
+ },
+ "walletAccountsModal": {
+  "title": "حساب های کیف پول"
+ },
+ "walletAccountsFilters": {
+  "walletType": "نوع کیف",
+  "walletStatus": "وضعیت",
+  "walletLimitType": "نوع محدودیت",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ"
+ },
+ "walletAccountsGrid": {
+  "createDate": "تاریخ ایجاد",
+  "walletType": "نوع کیف",
+  "walletLimitType": "نوع محدودیت",
+  "credit": "اعتبار",
+  "withdrawal": "برداشت",
+  "remained": "مانده",
+  "actions": "عملیات",
+  "state": "وضعیت",
+  "edit": "اصلاح",
+  "charge": "شارژ",
+  "adjustment": "تعدیل",
+  "transaction": "تراکنش"
+ },
+ "newOrEditWalletAccModal": {
+  "newTitle": "ایجاد حساب متصل به کیف پول",
+  "editTitle": "اصلاح حساب متصل به کیف پول",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditWalletAccForm": {
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "walletType": "نوع کیف",
+  "walletLimitType": "نوع محدودیت",
+  "startDate": "تاریخ شروع",
+  "expireDate": "تاریخ انقضا",
+  "expireDay": "مدت اعتبار به روز",
+  "comment": "توضیحات"
+ },
+ "walletAccStatusModal": {
+  "title": "وضعیت حساب متصل به کیف پول",
+  "walletStatus": "وضعیت حساب",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "chargeWalletAccModal": {
+  "title": "شارژ حساب متصل به کیف پول",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "chargeWalletAccForm": {
+  "walletOwnerName": "نام و نام خانوادگی دارنده کیف پول",
+  "walletType": "نوع کیف پول",
+  "chargeType": "نوع شارژ",
+  "sValue": "مبلغ",
+  "payType": "نوع پرداخت",
+  "bank": "بانک",
+  "payRefNo": "شماره عطف",
+  "payRefDate": "تاریخ عطف",
+  "comment": "توضیحات"
+ },
+ "adjustmentWalletAccModal": {
+  "title": "تعدیل حساب متصل به کیف پول",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "adjustmentWalletAccForm": {
+  "name": "نام و نام خانوادگی",
+  "walletType": "نوع کیف پول",
+  "walletLimitType": "نوع محدودیت",
+  "remained": "مانده",
+  "adjustmentSValue": "مبلغ تعدیل ( کاهش )",
+  "comment": "بابت"
+ },
+ "walletAccTransactionsModal": {
+  "title": "تراکنش های حساب متصل به کیف پول"
+ },
+ "walletAccTransactionsFilters": {
+  "name": "نام و نام خانوادگی",
+  "walletType": "نوع کیف پول",
+  "walletLimitType": "نوع محدودیت",
+  "chargeType": "نوع شارژ",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "increase": "افزایش",
+  "decrease": "کاهش",
+  "other": "سایر"
+ },
+ "walletAccTransactionsGrid": {
+  "noItemFound": "آیتمی یافت نشد",
+  "date": "تاریخ",
+  "description": "شرح",
+  "program": "زیرسیستم",
+  "increase": "افزایش",
+  "decrease": "کاهش",
+  "user": "کاربر"
+ }
+}

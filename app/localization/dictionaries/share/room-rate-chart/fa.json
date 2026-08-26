@@ -1,0 +1,55 @@
+{
+ "title": "جدول نرخ فروش اتاق ها",
+ "roomType": "نوع اتاق",
+ "roomRateChartFilters": {
+  "fromDate": "از تاریخ",
+  "days": "به مدت",
+  "boardType": "نوع برد"
+ },
+ "dailyRateModal": {
+  "title": "نمایش نرخ های اتاق"
+ },
+ "dailyRateFilters": {
+  "boardType": "نوع برد",
+  "date": "تاریخ",
+  "roomType": "نوع اتاق",
+  "fixBoardRate": "نرخ برد ثابت",
+  "periodicBoardRate": "نرخ برد دوره ای",
+  "dailyRate": "نرخ روزانه",
+  "periodicDiscount": "تخفیف دوره ای",
+  "smartDiscount": "تخفیف هوشمند",
+  "from": "از",
+  "to": "تا"
+ },
+ "dailyRateGrid": {
+  "contractTypeTitle": "تیپ های قراردادی",
+  "contractType": "تیپ قراردادی",
+  "ratePlanTitle": "طرح های فروش",
+  "ratePlan": "طرح فروش",
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "roomRate": "نرخ اتاق",
+  "extraBedRate": "نرخ تخت اضافه",
+  "discount": "درصد تخفیف"
+ },
+ "editRateModal": {
+  "title": "تغییر نرخ روزانه",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "editRateForm": {
+  "boardType": "نوع برد",
+  "roomType": "نوع اتاق",
+  "date": "تاریخ",
+  "periodicDiscount": "تخفیف دوره ای",
+  "smartDiscount": "تخفیف هوشمند",
+  "from": "از",
+  "to": "تا",
+  "fixBoard": "برد ثابت",
+  "periodicBoard": "برد دوره ای",
+  "dailyRate": "نرخ روزانه",
+  "roomRate": "نرخ اتاق",
+  "extraBedRate": "تخت اضافه",
+  "dayUse": "اقامت روزانه"
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "title": "Guests List",
+ "filters": {
+  "entryDate": "Entry Date",
+  "departure": "Date Of Departure",
+  "firstName": "First Name",
+  "lastName": "Last Name",
+  "reservationNumber": "Reservation Number",
+  "nationality": "Nationality",
+  "customer": "Customer"
+ },
+ "guestsListTable": {
+  "reservationNumber": "Reservation Number",
+  "firstName": "First Name",
+  "lastName": "Last Name",
+  "customer": "Customer",
+  "roomType": "Room Type",
+  "entryDate": "entry Date",
+  "dateOfDeparture": "Date Of Departure",
+  "stayingTime": "Staying Time",
+  "nationality": "Nationality",
+  "reservationDate": "Reservation Date",
+  "cancellationDate": "Cancellation Date",
+  "show": "Show"
+ }
+}

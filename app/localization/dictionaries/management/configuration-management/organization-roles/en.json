@@ -1,0 +1,50 @@
+{
+ "title": "نقش های سازمانی",
+
+ "requiredRoleAccessFilters": "برای مشاهده ی لیست نقش های سازمانی فیلتر نام سیستم را پر کنید",
+ "organizationRolesGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "department": "دیپارتمان",
+  "permissions": "دسترسی ها",
+  "delete": "حذف",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "deleteConfirmation": "آیا از حذف اطمینان دارید؟",
+  "deleteMsg": "نقش سازمانی با موفقیت حذف شد"
+ },
+ "organizationRolesNewModal": {
+  "addingNewRoleTitle": "اضافه کردن نقش جدید",
+  "EditRoleTitle": "ویرایش نقش سازمانی",
+  "title": "اضافه کردن نقش جدید",
+  "organizationAddSuccessMessage": "نقش سازمانی با موفقیت اضافه شد",
+  "organizationEditSuccessMessage": "نقش سازمانی با موفقیت ویرایش شد",
+  "department": "دیپارتمان",
+  "organizationalRole": "نقش سازمانی",
+  "confirm": "ذخیره",
+  "cancel": "انصراف",
+  "organizationalRoleErr": "نقش سازمانی راوارد نمایید",
+  "departmentErr": "دپارتمان را وارد نمایید"
+ },
+ "permissionRoleModal": {
+  "title": "دسترسی های یک نقش",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "permissionRoleModalFilters": {
+  "department": "دیپارتمان",
+  "departmentErr": "دپارتمان را وارد نمایید",
+  "systemNameErr": "نام سیستمرا وارد نمایید",
+  "systemName": "نام سیستم"
+ },
+ "permissionRoleModalGrid": {
+  "editRoleAccessFieldsSuccessMessage": "نقش سازمانی با موفقیت ویرایش شد",
+  "row": "ردیف",
+  "title": "عنوان",
+  "read": "نمایش",
+  "new": "جدید",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "onlySelf": "محدود"
+ }
+}

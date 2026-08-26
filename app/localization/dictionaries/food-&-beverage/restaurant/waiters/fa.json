@@ -1,0 +1,23 @@
+{
+ "title": "پیشخدمت ها",
+ "cancelConfirmBoxMessage": "آیا از تغییر وضعیت پیشخدمت اطمینان دارید؟",
+ "deleteSuccessMessage": " پیشخدمت مورد نظر غیرفعال شد",
+ "editSuccessMessage": " پیشخدمت با موفقیت ویرایش شد",
+ "addSuccessMessage": " پیشخدمت با موفقیت ذخیره شد",
+ "gridInfo": {
+  "row": "ردیف",
+  "name": "پیشخدمت",
+  "actions": "عملیات",
+  "active": "فعال",
+  "deactive": "غیرفعال"
+ },
+ "findPersonModal": {
+  "title": "لیست اشخاص",
+  "search": "جستجو",
+  "personType": "نوع"
+ },
+ "findPersonGrid": {
+  "row": "ردیف",
+  "fullName": "نام کامل"
+ }
+}

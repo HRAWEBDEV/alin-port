@@ -1,0 +1,113 @@
+{
+ "title": "وام ها",
+ "required": "این فیلد الزامی است",
+ "deleteConfirmMessage": "آیا از حذف این وام اطمینان دارید؟",
+ "installmentIssues": {
+  "missingRefundDate": "ابتدا تاریخ بازپرداخت را مشخص کنید",
+  "missingDistributionType": "نحوه توزیع اقساط را انتخاب کنید",
+  "invalidDistributionValue": "مقدار توزیع اقساط باید عددی بزرگتر از صفر باشد",
+  "paidExceedsLoanValue": "مبلغ وام نمی تواند کمتر از مجموع اقساط پرداخت شده باشد",
+  "manualExceedsLoanValue": "مبلغ وام نمی تواند کمتر از مجموع اقساط پرداخت شده و اقساط ثبت شده به صورت دستی باشد",
+  "noRemainingInstallments": "قسط پرداخت نشده ای برای توزیع باقی نمانده است",
+  "emptyInstallments": "اقساط وام تعریف نشده است",
+  "valuesMismatch": "مجموع مبالغ اقساط با مبلغ وام، کارمزد و بیمه برابر نیست",
+  "valuesMismatchDetail": "مجموع ستون «{column}» برابر {actual} است، اما {total} برابر {expected} می باشد",
+  "zeroValueInstallment": "مبلغ هیچ قسطی نمی تواند صفر باشد، اقساط بدون مبلغ را حذف یا اصلاح کنید",
+  "refundDateMismatch": "اولین قسط باید در ماه تاریخ بازپرداخت باشد، اقساط را مجدد توزیع کنید"
+ },
+ "loansFilters": {
+  "employee": "کارمند",
+  "loanType": "نوع وام",
+  "payDate": "تاریخ پرداخت",
+  "startInstallmentsDate": "تاریخ شروع اقساط",
+  "debtor": "بدهکار",
+  "settled": "تسویه",
+  "pastDueInstallments": "اقساط معوقه",
+  "excelReport": "گزارش اکسل",
+  "print": "چاپ"
+ },
+ "loansGrid": {
+  "row": "ردیف",
+  "loanType": "نوع وام",
+  "personnelCode": "کد پرسنلی",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "payDate": "تاریخ پرداخت",
+  "startInstallmentsDate": "تاریخ شروع اقساط",
+  "loanSValue": "مبلغ وام",
+  "installmentSValue": "مبلغ قسط",
+  "payed": "پرداخت شده",
+  "remained": "مانده",
+  "installment": "اقساط",
+  "remainedInstallments": "اقساط مانده",
+  "actions": "عملیات",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "newOrEditLoanModal": {
+  "newTitle": "ایجاد وام",
+  "editTitle": "اصلاح وام",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newOrEditLoanForm": {
+  "employee": "کارمند",
+  "loanNo": "شماره وام",
+  "loanType": "نوع وام",
+  "payDate": "تاریخ پرداخت",
+  "refundDate": "تاریخ بازپرداخت",
+  "refundDateAfterPayDate": "تاریخ بازپرداخت باید بزرگتر از تاریخ پرداخت باشد",
+  "loanSValue": "مبلغ وام",
+  "commission": "کارمزد",
+  "insurance": "بیمه",
+  "loanTotalValue": "مبلغ کل وام",
+  "refundValue": "مبلغ بازپرداخت شده",
+  "loanRemainedValue": "باقیمانده وام"
+ },
+ "newOrEditLoanDistribution": {
+  "installment": "اقساط",
+  "distribution": "توزیع",
+  "recalculate": "بازمحاسبه",
+  "installmentDistributionType": "نحوه توزیع اقساط",
+  "byValue": "بر اساس مبلغ قسط",
+  "byCount": "بر اساس تعداد اقساط",
+  "installmentValue": "مبلغ هر قسط",
+  "installmentCount": "تعداد اقساط",
+  "distributedSum": "جمع اقساط توزیع شده",
+  "remainingToDistribute": "باقیمانده جهت توزیع",
+  "definedInstallmentCount": "تعداد اقساط تعریف شده",
+  "installmentCountOfTarget": "{count} از {target}",
+  "loanValueRemaining": "باقیمانده مبلغ وام جهت توزیع",
+  "commissionRemaining": "باقیمانده کارمزد جهت توزیع",
+  "insuranceRemaining": "باقیمانده بیمه جهت توزیع"
+ },
+ "newOrEditLoanGrid": {
+  "row": "ردیف",
+  "year": "سال",
+  "month": "ماه",
+  "yearDigitsError": "سال باید ۴ رقمی باشد",
+  "yearBeforePayDateError": "سال قسط نمی تواند کمتر از سال تاریخ پرداخت باشد",
+  "monthRangeError": "ماه باید عددی بین ۱ تا ۱۲ باشد",
+  "installmentSValue": "مبلغ قسط وام",
+  "commissionSValue": "مبلغ قسط کارمزد",
+  "insuranceSValue": "مبلغ قسط بیمه",
+  "sValue": "مبلغ",
+  "settled": "تسویه",
+  "comment": "توضیحات",
+  "delete": "حذف"
+ },
+ "findEmployeeModal": {
+  "title": "لیست کارمندان",
+  "search": "جستجو",
+  "row": "ردیف",
+  "code": "کد پرسنلی",
+  "name": "نام"
+ },
+ "findAvailableEmployeeModal": {
+  "title": "لیست کارمندان قابل تخصیص",
+  "search": "جستجو",
+  "row": "ردیف",
+  "code": "کد پرسنلی",
+  "name": "نام"
+ }
+}

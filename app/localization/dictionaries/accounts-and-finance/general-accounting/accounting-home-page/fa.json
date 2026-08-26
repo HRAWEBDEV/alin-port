@@ -1,0 +1,18 @@
+{
+ "title": "",
+ "filters": {
+  "accountingName": "نام حسابدار",
+  "accoutingFiscalYear": "سال مالی"
+ },
+ "report": {
+  "allDocCount": "تعداد کل اسناد",
+  "finalDocCount": "اسناد قطعی شده",
+  "notFinalDocCount": "اسناد قطعی نشده",
+  "docWithErrorCount": "سند دارای خطا",
+  "draftDocCount": "پیش‌نویس سند",
+  "registeredSysDocCount": "اسناد سیستمی ثبت شده",
+  "notRegisteredSysDocCount": "اسناد سیستمی ثبت نشده",
+  "lastDocNo": "شماره آخرین سند",
+  "lastDocDateOffset": "تاریخ آخرین سند"
+ }
+}

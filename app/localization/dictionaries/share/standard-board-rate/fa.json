@@ -1,0 +1,98 @@
+{
+ "title": "برد قیمت استاندارد",
+ "noStandardBoardFound": "نرخ برد تعریف نشده است",
+ "addBoardSuccessMessage": "برد استاندارد با موفقیت اضافه شد",
+ "editBoardSuccessMessage": "برد استاندارد با موفقیت ویرایش شد",
+ "deleteBoardConfirmMessage": "آیا از حذف برد استاندارد اطمینان دارید؟",
+ "deleteBoardSucceesMessage": "برد استاندارد با موفقیت حذف شد",
+ "deleteBoardRateConfrimMessage": "آیا از حذف این آیتم برد استاندارد اطمینان دارید؟",
+ "deleteBoardRateSuccessMessage": "آیتم برد استاندارد با موفقیت حذف شد",
+ "updateBoardRateSuccessMessage": "آیتم برد استاندارد با موفقیت ویرایش شد",
+ "addBoardRateSuccessMessage": "آیتم برد استاندارد با موفقیت اضافه شد",
+ "filters": {
+  "rateType": "نوع قیمت",
+  "arzType": "نوع ارز",
+  "new": "جدید"
+ },
+ "tabs": {
+  "periodic-board": "برد قیمت دوره‌ای",
+  "standard-board": "برد قیمت استاندارد"
+ },
+ "boardList": {
+  "ratePlanType": "نوع قیمت",
+  "arzName": "واحد پول",
+  "cancelationPolicy": "رویه لغو رزرو",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "detail": "جزئیات",
+  "delete": "حذف"
+ },
+ "boardRateWeekFilters": {
+  "withoutRate": "بدون نرخ یا نسبت نرخ",
+  "withRate": "با نرخ روزهای هفته",
+  "withRatio": "با نسبت نرخ روزهای هفته"
+ },
+ "boardRateWeekGrid": {
+  "id": "شناسه",
+  "roomType": "نوع اتاق",
+  "roomRate": "نرخ اتاق",
+  "exBedRate": "نرخ تخت اضافه",
+  "dailyRate": "نرخ اقامت روزانه",
+  "minRoomRate": "کف قیمت اتاق",
+  "maxRoomRate": "سقف قیمت اتاق",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "remove": "حذف",
+  "weekDaysRate": "نرخ روزهای هفته",
+  "weekDaysRatio": "نسبت نرخ روزهای هفته"
+ },
+ "newBoardRateWeekModal": {
+  "addTitle": "افزودن آیتم برد دوره ای",
+  "editTitle": "ویرایش آیتم برد دوره ای",
+  "roomType": "نوع اتاق",
+  "roomRate": "قیمت اتاق",
+  "exBedRate": "نرخ تخت اضافه",
+  "dailyUseRate": "نرخ اقامت روزانه",
+  "minRoomRate": "کف قیمت اتاق",
+  "maxRoomRate": "سقف قیمت اتاق",
+  "cancelationPolicy": "رویه لغو رزرو",
+  "boardRateWeekRatio": "نسبت نرخ روزهای هفته نسبت به نرخ پایه",
+  "boardRateWeekRate": "نرخ روزهای هفته",
+  "baseRate": "نرخ پایه",
+  "doesHaveWeeklyRateOrRatio": "نرخ یا نسبت نرخ هفتگی دارد",
+  "formValidation": {
+   "requiredRoomType": "نوع اتاق را وارد کنید",
+   "requiredRoomRate": "نرخ اتاق را وارد کنید",
+   "requiredExBedRate": "نرخ تخت اضافه را وارد کنید",
+   "requiredRate": "نرخ را وارد کنید",
+   "requiredRatio": "نسبت را وارد کنید",
+   "mustBePositive": "عدد باید بیشتر از صفر باشید",
+   "requiredNumber": "عدد را وارد کنید",
+   "invalidNumber": "عدد وارد شده اشتباه است",
+   "invalidRate": "نرخ اشتباه است",
+   "invalidRatio": "نسبت اشتباه است"
+  },
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newBoardModal": {
+  "addTitle": "افزودن برد استاندارد",
+  "editTitle": "ویرایش برد استاندارد",
+  "boardInfo": "اطلاعات برد",
+  "boardRate": "نرخ برد",
+  "form": {
+   "rateTypes": "نوع قیمت",
+   "cancelationPolicy": "رویه لغو رزرو",
+   "arzTypes": "واحد پول"
+  },
+  "formValidation": {
+   "requiredFromDate": "تاریخ را وارد کنید",
+   "requiredUntilDate": "تاریخ را وارد کنید",
+   "invalidUntilDate": "تاریخ نهایی قبل از تاریخ شروع است",
+   "requiredRateTypes": "نوع قیمت را وارد کنید",
+   "requiredArzTypes": "واحد پول را وارد کنید"
+  },
+  "confirm": "ذخیره",
+  "cancel": "انصراف"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "title": "مکان های ورزشی",
+ "toggleStateConfirmBox": "آیا از تغییر وضعیت مکان ورزشی اطمینان دارید؟",
+ "disabled": "غیرفعال",
+ "sportVenuesGrid": {
+  "row": "ردیف",
+  "name": "نام",
+  "type": "نوع",
+  "maxCapacity": "حداکثر ظرفیت",
+  "comment": "توضیحات",
+  "edit": "ویرایش",
+  "createSuccessMsg": "با موفقیت ایجاد شد",
+  "editSuccessMsg": "با موفقیت اصلاح شد",
+  "actions": "عملیات",
+  "active": "فعال",
+  "disabled": "غیرفعال"
+ },
+ "sportVenuesModal": {
+  "newVenues": "مکان ورزشی جدید",
+  "editVenues": "ویرایش مکان ورزشی",
+  "name": "نام",
+  "type": "نوع",
+  "capacity": "ظرفیت",
+  "comment": "توصیحات",
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "nameErrMsg": "نام را وارد نمایید",
+  "typeErrMsg": "نوع را مشخص کنید",
+  "capacityErrMsg": "ظرفیت را مشخص کنید"
+ }
+}

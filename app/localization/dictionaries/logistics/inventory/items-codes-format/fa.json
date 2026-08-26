@@ -1,0 +1,9 @@
+{
+ "title": "ساختار کدینگ کالاها",
+ "categoryLength": "طول کد سرگروه",
+ "groupLength": "طول کد گروه",
+ "subGroupLength": "طول کد زیر گروه",
+ "itemLength": "طول کد کالا",
+ "confirm": "تایید",
+ "saveCodesSnackbarMessage": "ساختار کدینگ کالاها با موفقیت ذخیره شد"
+}

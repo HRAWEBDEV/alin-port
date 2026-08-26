@@ -1,0 +1,33 @@
+{
+ "title": "لیست ورود و خروج مهمانان",
+ "filters": {
+  "checkinDate": "ورود",
+  "checkoutDate": "خروج",
+  "folio": "فولیو",
+  "reservationNumber": "شماره رزرو",
+  "nationality": "ملیت",
+  "group": "گروه",
+  "room": "اتاق",
+  "vipGuest": "مهمان ویژه",
+  "arrival": "ورودی",
+  "departure": "خروجی"
+ },
+ "grid": {
+  "roomNumber": "شماره اتاق",
+  "registrationNumber": "شماره پذیرش",
+  "firstName": "نام",
+  "middleName": "نام میانی",
+  "lastName": "نام خانوادگی",
+  "gender": "جنسیت",
+  "nationality": "ملیت",
+  "nationalCode": "شناسه ملی",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "reservationNumber": "شماره رزرو",
+  "roomType": "نوع اتاق",
+  "customer": "مشتری",
+  "voucherNumber": "شماره واچر",
+  "male": "مرد",
+  "female": "زن"
+ }
+}

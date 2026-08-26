@@ -1,0 +1,205 @@
+{
+ "title": "لیست پرداخت‎ها",
+ "deleteConfirmMessage": "آیا از حذف اطمینان دارید؟",
+ "grid": {
+  "row": "ردیف",
+  "name": "نام",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "delete": "حذف",
+  "importTypes": "انواع ورودی",
+  "outputTypes": "خروجی",
+  "monthlyOperation": "کارکرد ماهانه",
+  "rulesSettings": "تنظیمات احکام",
+  "initialSettings": "تنظیمات اولیه",
+  "otherSettings": "سایر تنظیمات",
+  "sendAccTypeName": "زمان ارسال سند"
+ },
+ "modal": {
+  "confirm": "تایید",
+  "cancel": "انصراف",
+  "edit": "ویرایش",
+  "new": "جدید"
+ },
+ "importTypesModal": {
+  "title": "انواع ورودی",
+  "actions": {
+   "deleteConfirmBoxMessage": "آیا از حذف این مورد اطمینان دارید؟"
+  },
+  "ImportTypesGrid": {
+   "tableFields": {
+    "title": "عنوان",
+    "type": "نوع",
+    "actions": "عملیات",
+    "edit": "ویرایش"
+   },
+   "return": "تنظیمات",
+   "delete": "حذف"
+  },
+  "newOrEditImportTypeModal": {
+   "newTitle": "افزودن نوع ورودی",
+   "editTitle": "ویرایش نوع ورودی",
+
+   "title": "عنوان",
+   "type": "نوع"
+  }
+ },
+ "rulesSettingsModal": {
+  "title": "تنظیمات احکام",
+  "filters": {
+   "title": "فیلترها",
+   "paylistType": "نوع لیست پرداخت",
+   "type": "نوع",
+   "employeeGroup": "گروه پرسنلی"
+  },
+  "actions": {
+   "deleteConfirmBoxMessage": "آیا از حذف این مورد اطمینان دارید؟"
+  },
+  "rulesSettingsGrid": {
+   "tableFields": {
+    "ruleType": "نوع حکم",
+    "paylistType": "نوع لیست پرداخت",
+    "pattern": "الگو",
+    "employeeGroup": "گروه پرسنلی"
+   }
+  },
+  "editOrNewModal": {
+   "fields": {
+    "paylistType": "نوع لیست پرداخت",
+    "employeeGroup": "گروه پرسنلی",
+    "ruleType": "نوع حکم",
+    "pattern": "الگو",
+    "description": "توضیحات"
+   }
+  }
+ },
+ "otherSettingsModal": {
+  "title": "سایر تنظیمات",
+  "filters": {
+   "title": "فیلترها",
+   "paylistType": "نوع لیست پرداخت",
+   "type": "سال",
+   "employeeGroup": "گروه پرسنلی",
+   "yearSelector": {
+    "title": "سال",
+    "currentYearTitle": "سال جاری"
+   }
+  },
+  "actions": {
+   "deleteConfirmBoxMessage": "آیا از حذف این مورد اطمینان دارید؟"
+  },
+  "grid": {
+   "tableFields": {
+    "title": "عنوان",
+    "employeeGroup": "گروه پرسنلی",
+    "amount": "مقدار",
+    "actions": "عملیات"
+   }
+  },
+  "editOrNewModal": {
+   "fields": {
+    "paylistType": "نوع لیست پرداخت",
+    "type": "نوع",
+    "employeeGroup": "گروه پرسنلی",
+    "year": "سال",
+    "amount": "مقدار"
+   }
+  }
+ },
+ "exportTypesModal": {
+  "title": "انواع خروجی",
+  "actions": {
+   "deleteConfirmBoxMessage": "آیا از حذف این مورد اطمینان دارید؟"
+  },
+  "exportTypesGrid": {
+   "tableFields": {
+    "title": "عنوان",
+    "type": "نوع",
+    "actions": "عملیات",
+    "edit": "ویرایش"
+   },
+   "types": {
+    "text": "متنی",
+    "excel": "اکسل",
+    "taxAndInsurance": "بیمه و مالیات"
+   },
+   "return": "تنظیمات",
+   "delete": "حذف"
+  },
+  "newOrEditExportTypeModal": {
+   "newTitle": "افزودن نوع خروجی",
+   "editTitle": "ویرایش نوع خروجی",
+
+   "title": "عنوان",
+   "type": "نوع"
+  },
+  "settingsModal": {
+   "grids": {
+    "text": {
+     "startIndex": "ایندکس شروع",
+     "characterCount": "تعداد کاراکتر",
+     "amount": "مقدار",
+     "type": "نوع",
+     "constantAmount": "مقدار ثابت"
+    },
+    "excel": {
+     "title": "عنوان",
+     "amount": "مقدار",
+     "column": "ستون",
+     "type": "نوع",
+     "constantAmount": "مقدار ثابت"
+    },
+    "tax": {
+     "title": "عنوان",
+     "amount": "مقدار",
+     "type": "نوع",
+     "constantAmount": "مقدار ثابت"
+    }
+   },
+   "newOrEditModal": {
+    "textTitle": "تنظیمات متنی",
+    "excelTitle": "تنظیمات اکسل",
+    "taxTitle": "تنظیمات مالیاتی",
+    "byChoice": "انتخابی",
+    "actions": "عملیات",
+    "amount": "مقدار",
+    "title": "عنوان",
+    "column": "ستون",
+    "startIndex": "ایندکس شروع",
+    "characterCount": "تعداد کاراکتر",
+    "type": "نوع",
+    "constantAmount": "مقدار ثابت"
+   }
+  }
+ },
+ "monthlyOperationModal": {
+  "title": "تنظیمات کارکرد ماهانه",
+  "filters": {
+   "title": "فیلترها",
+   "paylistType": "نوع لیست پرداخت",
+   "employeeGroup": "گروه پرسنلی",
+   "importType": "نوع ورودی"
+  },
+  "actions": {
+   "deleteConfirmBoxMessage": "آیا از حذف این مورد اطمینان دارید؟"
+  },
+  "grid": {
+   "tableFields": {
+    "title": "عنوان",
+    "employeeGroup": "گروه پرسنلی",
+    "minAmount": "حداقل مقدار",
+    "maxAmount": "حداکثر مقدار",
+    "actions": "عملیات"
+   }
+  },
+  "editOrNewModal": {
+   "fields": {
+    "paylistType": "نوع لیست پرداخت",
+    "importType": "نوع ورودی",
+    "employeeGroup": "گروه پرسنلی",
+    "min": "حداقل",
+    "max": "حداکثر"
+   }
+  }
+ }
+}

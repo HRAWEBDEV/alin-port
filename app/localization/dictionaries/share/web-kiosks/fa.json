@@ -1,0 +1,45 @@
+{
+ "title": "وب کیوسک ها",
+ "deleteKioskMessage": "آیا از حذف این وب کیوسک اطمینان دارید؟",
+ "newWebKioskModal": {
+  "newWebKioskTitle": "ایجاد وب کیوسک",
+  "editWebKioskTitle": "اصلاح وب کیوسک",
+  "changePass": "تغییر رمز عبور",
+  "caption": "عنوان",
+  "userName": "نام کاربری",
+  "ipAddress": "آی پی آدرس",
+  "password": "رمز عبور",
+  "passwordConfirm": "تکرار کلمه عبور",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newWebKioskFormValidation": {
+  "requiredPassword": "رمز عبور را وارد کنید",
+  "requiredCurrentPassword": "رمز عبور فعلی را وارد کنید",
+  "requiredPasswordConfirm": "تکرار رمز عبور را وارد کنید",
+  "incorrectPasswordConfirm": "تکرار رمز عبور اشتباه است",
+  "passwordPatternDescriptions": "حداقل 6 کاراکتر شامل حروف انگلیسی و اعداد و کاراکتر ویژه"
+ },
+ "webKiosksGrid": {
+  "row": "ردیف",
+  "caption": "عنوان",
+  "userName": "نام کاربری",
+  "password": "رمز عبور",
+  "ipAddress": "آی پی آدرس",
+  "actions": "عملیات",
+  "programs": "برنامه ها",
+  "edit": "اصلاح",
+  "delete": "حذف",
+  "changePass": "تغییر رمز عبور"
+ },
+ "programsModal": {
+  "title": "برنامه های وب کیوسک",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "programsGrid": {
+  "row": "ردیف",
+  "programName": "نام برنامه"
+ }
+}

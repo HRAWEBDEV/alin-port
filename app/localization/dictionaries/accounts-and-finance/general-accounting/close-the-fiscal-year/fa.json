@@ -1,0 +1,17 @@
+{
+ "title": "اختتامیه و بستن سال مالی",
+ "cancel": "انصراف",
+ "confirm": "تایید",
+ "closeFiscalYeraConfirmMessage": "آیا از بستن این سال مالی اطمینان دارید؟",
+ "closeFiscalYearSuccessMessage": "سال مالی با موفقیت بسته شد",
+ "validationBeforeCloseMessage": "سال مالی بعدی دارای سند افتتاحیه است آیا از بازنویسی سند افتتاحیه جدید بر روی سند افتتاحیه قبلی اطمینان دارید؟",
+ "closeFiscalForm": {
+  "fiscalYear": "سال مالی",
+  "accountProfitAndLoss": "حساب سود و زیان انباشته",
+  "createNextYearFiscal": "ایجاد سند افتتاحیه سال مابعد"
+ },
+ "closeFiscalFormValidation": {
+  "requiredFiscalYear": "سال مالی را انتخاب کنید",
+  "requiredAccountProfitAndLoss": "حساب سود و زیان انباشته را انتخاب کنید"
+ }
+}

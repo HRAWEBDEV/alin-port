@@ -1,0 +1,29 @@
+{
+ "title": "Guest Archive List",
+ "filters": {
+  "checkinDate": "checkin date",
+  "checkoutDate": "checkout date",
+  "folio": "folio",
+  "reserveNumber": "reserve number",
+  "group": "group",
+  "nationality": "nationality",
+  "room": "room"
+ },
+ "grid": {
+  "roomNumber": "room number",
+  "registrationNumber": "registration number",
+  "firstName": "first name",
+  "middleName": "middle name",
+  "lastName": "last name",
+  "gender": "gender",
+  "nationality": "nationality",
+  "nationalCode": "national code",
+  "checkinDate": "checkin date",
+  "checkoutDate": "checkout date",
+  "reservationNumber": "reservation number",
+  "roomType": "room type",
+  "customer": "customer",
+  "male": "male",
+  "female": "female"
+ }
+}

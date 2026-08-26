@@ -1,0 +1,38 @@
+{
+ "title": "رویه های لغو رزرو",
+ "deleteCancelationConfirmMessage": "آیا از حذف این آیتم اطمینان دارید؟",
+ "ovelapRangeMessage": "بازه های کنسلی تداخل دارد",
+ "untilDayMustBeLessThanFromDay": "مقادیر تا روز قبل باید کمتر از مقادیر از روز قبل باشد",
+ "completeCancelPolicyInfo": "اطلاعات مربوط به جریمه کنسلی را وارد کنید (از روز قبل و تا روز قبل)",
+ "noCancelPolicyFound": "جریمه ی کنسلی اضافه نشده است",
+ "cancelPolicyGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "refundable": "قابل لغو",
+  "nonRefundable": "غیرقابل لغو",
+  "comment": "توضیحات",
+  "actions": "عملیات",
+  "show": "نمایش",
+  "edit": "اصلاح",
+  "delete": "حذف"
+ },
+ "newOrEditCancelPolicyModal": {
+  "showTitle": "رویه لغو رزرو",
+  "editTitle": "اصلاح رویه لغو رزرو",
+  "newTitle": "رویه لغو رزرو جدید",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "newOrEditCancelPolicyForm": {
+  "titleMessage": "عنوان را وارد کنید",
+  "name": "عنوان",
+  "comment": "توضیحات",
+  "refundable": "غیرقابل لغو"
+ },
+ "newOrEditCancelPolicyGrid": {
+  "daysBeforeCheckin": "روز قبل از ورود",
+  "penaltyPercentage": "درصد جریمه",
+  "firstNight": "فقط شب اول",
+  "delete": "حذف"
+ }
+}

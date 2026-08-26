@@ -1,0 +1,49 @@
+{
+ "title": "حساب مهمانان مقیم",
+ "reportFilters": {
+  "date": "تاریخ",
+  "folioNo": "شماره پذیرش",
+  "customer": "مشتری",
+  "print": "چاپ",
+  "search": "جستجو"
+ },
+ "reportGrid": {
+  "roomLabel": "شماره اتاق",
+  "folioNo": "شماره پذیرش",
+  "guestName": "نام مهمان",
+  "customerName": "نام مشتری",
+  "guestCount": "تعداد مهمان",
+  "guest": "سهم مهمان",
+  "group": "سهم گروه",
+  "totalInvoice": "جمع کل",
+  "prePayment": "پیش دریافت",
+  "remain": "مانده",
+  "noItemFound": "آیتمی یافت نشد",
+  "actions": "عملیات",
+  "folio": "فولیو",
+  "invoice": "صورتحساب"
+ },
+ "reportDetails": {
+  "totalGuestValue": "جمع سهم مهمان",
+  "totalGroupValue": "جمع سهم گروه",
+  "totalInvoices": "جمع صورتحساب ها",
+  "totalPrePayments": "جمع پیش دریافت",
+  "remainedResidentGuestAccount": "مانده حساب مهمان مقیم"
+ },
+ "findCustomerModal": {
+  "title": "لیست مشتریان",
+  "search": "جستجو"
+ },
+ "findCustomerGrid": {
+  "row": "ردیف",
+  "customerName": "نام مشتری"
+ },
+ "findFolioModal": {
+  "title": "لیست فولیو",
+  "search": "جستجو"
+ },
+ "findFolioGrid": {
+  "folioNo": "شماره فولیو",
+  "folioName": "عنوان"
+ }
+}

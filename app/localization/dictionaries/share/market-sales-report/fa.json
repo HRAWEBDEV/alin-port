@@ -1,0 +1,39 @@
+{
+ "title": "گزارش فروش بازارها",
+ "marketSalesFilters": {
+  "fromDate": "از تاریخ",
+  "toDate": "تا تاریخ",
+  "marketLeader": "سرگروه بازار",
+  "market": "بازار",
+  "subMarket": "زیربازار",
+  "displayOrder": "ترتیب نمایش",
+  "ascending": "صعودی",
+  "descending": "نزولی",
+  "print": "چاپ",
+  "search": "جستجو"
+ },
+ "marketSalesGrid": {
+  "row": "ردیف",
+  "title": "عنوان",
+  "stay": "اقامت",
+  "foodAndBeverage": "غذا و نوشیدنی",
+  "otherRevenues": "سایر درآمد ها",
+  "totalSales": "جمع فروش",
+  "noItemFound": "آیتمی یافت نشد"
+ },
+ "marketSalesDetails": {
+  "totalStay": "جمع اقامت",
+  "totalFoodAndBeverage": "جمع غذا و نوشیدنی",
+  "totalOthers": "جمع سایر",
+  "totalSales": "جمع کل فروش"
+ },
+ "findMarketModal": {
+  "marketLeaderTitle": "لیست سرگروه های بازار",
+  "marketTitle": "لیست بازار ها",
+  "subMarketTitle": "لیست زیربازار ها",
+  "search": "جستجو"
+ },
+ "findMarketGrid": {
+  "title": "عنوان"
+ }
+}

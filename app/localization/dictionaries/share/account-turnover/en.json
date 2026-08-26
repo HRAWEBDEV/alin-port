@@ -1,0 +1,40 @@
+{
+ "title": "Cash Desk",
+ "filters": {
+  "search": "Search",
+  "customer": "Customer",
+  "fromDate": "From Date",
+  "untilDate": "To Date",
+  "fromBanlance": "From Balance",
+  "invoices": "Invoices",
+  "payments": "Payments",
+  "preReceipt": "Pre Receipt",
+  "validation": {
+   "customerErr": "Select Customer"
+  }
+ },
+ "grid": {
+  "row": "row",
+  "date": "Date",
+  "time": "Time",
+  "invoiceNo": "Invoice Number",
+  "folioNo": "Folio Number",
+  "reserveNo": "Reserv Number",
+  "comment": "Comment",
+  "docNo": "Document Number",
+  "debtor": "Debtor",
+  "creditor": "Creditor",
+  "remained": "Remained",
+  "show": "Show"
+ },
+ "findCustomerModal": {
+  "title": "List of legal Entities",
+  "id": "ID",
+  "legalName": "Legal Name",
+  "nationalId": "National ID",
+  "show": "Show",
+  "select": "Select",
+  "confirm": "Confirm",
+  "cancel": "Cancel"
+ }
+}

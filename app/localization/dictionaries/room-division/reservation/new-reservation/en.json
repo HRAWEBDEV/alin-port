@@ -1,0 +1,39 @@
+{
+ "title": "new reservation",
+ "selectRoom": {
+  "arrival": "arrival",
+  "departure": "departure",
+  "nights": "nights",
+  "ratePlan": "rate plan",
+  "roomsCount": "count",
+  "chooseRooms": "select rooms"
+ },
+ "selectRoomValidation": {
+  "requiredArrival": "زمان ورود را وارد کنید",
+  "requiredNights": "مدت را وارد کنید",
+  "incorrectٔNights": "مدت نادرست است",
+  "requiredRoomCount": "مدت را وارد کنید",
+  "incorrectRoomCount": "مدت نادرست است"
+ },
+ "newReserveAdditionalInfoWrapper": {
+  "nationality": "ملیت",
+  "arz": "ارز",
+  "arzRate": "نرخ",
+  "settelType": "شرایط پرداخت",
+  "paymentValue": "پیش پرداخت",
+  "name": "رزرو کننده",
+  "contactNo": "شماره تماس",
+  "email": "ایمیل"
+ },
+ "additionalInfoValidation": {
+  "requiredNationality": "ملیت را وارد کنید",
+  "requiredArz": "نوع ارز را وارد کنید",
+  "requiredArzRate": "نرخ را وارد کنید",
+  "incorrectArzRate": "نرخ اشتباه است",
+  "requiredSettelType": "شرایط پرداخت را انتخاب کنید",
+  "requiredPaymentValue": "پیش پرداخت را وارد کنید",
+  "incorrectPaymentValue": "پیش پرداخت اشتباه است",
+  "incorrectEmail": "ایمیل اشتباه است",
+  "incorrectContactNo": "شماره تماس اشتباه است"
+ }
+}

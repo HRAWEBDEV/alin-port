@@ -1,0 +1,178 @@
+{
+ "title": "سند حسابداری",
+ "noItemIsInserted": "هیچ آیتمی ثبت نشده است",
+ "noItemIsInsertedConfirmSaveDoc": "آیتمی برای سند ایجاد نشده است، آیا از ثبت سند اطمینان دارید؟",
+ "updateDocSuccessMessage": "سند با موفقیت اضافه ویرایش شد",
+ "saveConfirmMessage": "آیا از ذخیره تغییرات اطمینان دارید؟",
+ "addDocSuccesssMessage": "سند با موفقیت اضافه شد",
+ "rowNo": "ردیف",
+ "requiredAccCode": "کدحساب نامعتبر است",
+ "requiredDescription": "شرح آرتیکل را وارد کنید",
+ "completeDocItemInfo": "اطلاعات کد حساب و شرح آرتیکل را کامل کنید",
+ "bedOrBesValueGtZero": "یکی از مقادیر بستانکار یا بدهکار باید بیشتر از صفر باشد",
+ "invalidFPerson": "کد شناور صحیح نمی باشد",
+ "updateAccDoc": "ویرایش سند با موفقیت انجام شد",
+ "saveAccDoc": "ایجاد سند با موفقیت انجام شد",
+ "removeAccDocConfirmMessage": "آیا از حذف این ردیف اطمینان دارید؟",
+ "requiredBedValueOrBesValue": "بدهکار یا بستانکار را وارد کنید",
+ "requiredFloat": "کدشناور را وارد کنید",
+ "requiredRefDate": "تاریخ عطف را وارد کنید",
+ "requiredRefNo": "شماره عطف را وارد کنید",
+ "requiredCostCenter": "کد مرکز را انتخاب کنید",
+ "docFilters": {
+  "new": "جدید",
+  "edit": "ویرایش",
+  "docNo": "شماره سند",
+  "docDate": "تاریخ",
+  "docRef": "شماره مرجع",
+  "docType": "نوع سند",
+  "docAccountType": "ماهیت سند",
+  "docState": "وضعیت سند",
+  "fiscalYear": "سال مالی",
+  "printSummary": "چاپ خلاصه",
+  "printDetailed": "چاپ مشروح",
+  "events": "رویداد ها",
+  "save": "ذخیره",
+  "createDailyDoc": "ایجاد سند روزانه مراکز",
+  "actions": "عملیات",
+  "newDoc": "ایجاد سند",
+  "editDoc": "ویرایش سند",
+  "totalAccount": "حساب کل",
+  "moeinAccount": "حساب معین",
+  "tafsiliAccount": "حساب تفصیلی",
+  "center": "مرکز",
+  "fOne": "شناور یک",
+  "fTwo": "شناور دو",
+  "saveNewAccDoc": "ذخیره",
+  "saveDailyDoc": "ایجاد سند روزانه مراکز",
+  "copyDoc": "کپی از سند",
+  "floatAccounts": "حساب های شناور",
+  "accountsHeading": "سرفصل حساب ها",
+  "excel": "گزارش اکسل",
+  "verticalPrint": "چاپ (عمودی)",
+  "userName": "نام کاربر"
+ },
+ "docValidation": {
+  "requiredDocDate": "تاریخ را وارد کنید",
+  "requiredDocState": "وضعیت سند را انتخاب کنید",
+  "requiredDockind": "ماهیت سند را انتخاب کنید",
+  "requiredDocType": "نوع سند را انتخاب کنید"
+ },
+ "docDetails": {
+  "docDescription": "توضیحات سند",
+  "totalDebtorValue": "جمع بدهکار",
+  "totalCreditorValue": "جمع بستانکار"
+ },
+ "docGrid": {
+  "row": "ردیف",
+  "accCode": "کدحساب",
+  "accCodeName": "نام حساب",
+  "fOne": "شناور 1",
+  "fTwo": "شناور 2",
+  "articleDescription": "شرح آرتیکل",
+  "refNo": "شماره عطف",
+  "refDate": "تاریخ عطف",
+  "centerCode": "کد مرکز",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "actions": "عملیات",
+  "remove": "حذف",
+  "progress": "گردش",
+  "limitedTurnover": "گردش محدود حساب",
+  "article": "درج",
+  "totalPrice": "جمع مبالغ:"
+ },
+ "limitedAccTurnoverModal": {
+  "title": "گردش محدود حساب",
+  "row": "ردیف",
+  "accCode": "کد حساب",
+  "accCodeName": "عنوان حساب",
+  "docNo": "شماره سند",
+  "docDate": "تاریخ سند",
+  "article": "شرح آرتیکل",
+  "refNo": "شماره عطف",
+  "refDate": "تاریخ عطف",
+  "centerCode": "کدمرکز",
+  "debtor": "بدهکار",
+  "creditor": "بستانکار",
+  "remained": "مانده",
+  "totalDebtor": "جمع بدهکار",
+  "totalCreditor": "جمع بستانکار",
+  "totalRemained": "مانده"
+ },
+ "newAccDocModal": {
+  "addTitle": "ایجاد سند حسابداری",
+  "editTitle": "ویرایش سند حسابداری"
+ },
+ "articleModal": {
+  "title": "عبارات تکراری",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "articleGrid": {
+  "row": "ردیف",
+  "description": "عنوان",
+  "preview": "نمایش"
+ },
+ "codesModal": {
+  "title": "کد",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "codesGrid": {
+  "code": "کدحساب",
+  "search": "جستجو",
+  "accountTitle": "عنوان حساب"
+ },
+ "personModal": {
+  "title": "اشخاص",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "personGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "search": "جستجو",
+  "personType": "نوع",
+  "code": "کد"
+ },
+ "findCostCenters": {
+  "title": "لیست مراکز",
+  "confirm": "تایید",
+  "search": "جستجو",
+  "cancel": "انصراف"
+ },
+ "findCostCentersGrid": {
+  "name": "عنوان",
+  "code": "کد"
+ },
+ "saveDailyDocModal": {
+  "title": "ثبت روزانه سند مرکز",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "saveDailyDocForm": {
+  "costCenterName": "نام مرکز",
+  "date": "تاریخ",
+  "lastDocDate": "تارخ آخرین سند",
+  "lastDocNo": "شماره آخرین سند"
+ },
+ "saveDailyDocFormValidation": {
+  "requiredCostCenterName": "نام مرکز را انتخاب کنید",
+  "requiredDate": "تاریخ را وارد کنید"
+ },
+ "copyDocModal": {
+  "title": "انتخاب سند",
+  "docNumber": "شماره سند",
+  "fiscalYear": "سال مالی",
+  "accoutingType": "نام حسابداری",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "copyDocGrid": {
+  "docNumber": "شماره سند",
+  "date": "تاریخ",
+  "docType": "نوع سند"
+ }
+}

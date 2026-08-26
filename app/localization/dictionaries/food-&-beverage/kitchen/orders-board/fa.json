@@ -1,0 +1,32 @@
+{
+ "title": "برد سفارشات",
+ "orderStateChangedSuccessfully": "وضعیت سفارش با موفقیت تغییر کرد",
+ "orderBoardFilters": {
+  "orderCenter": "مرکز سفارش گیرنده"
+ },
+ "orderBoardGrid": {
+  "itemCode": "کد",
+  "itemName": "عنوان",
+  "amount": "تعداد",
+  "date": "تاریخ",
+  "time": "ساعت",
+  "dailyNo": "سریال روزانه",
+  "orderType": "نوع سفارش",
+  "saleType": "نوع فروش",
+  "saleTime": "نوبت",
+  "tableNo": "شماره میز",
+  "tags": "برچسب",
+  "doneTime": "ساعت تحویل",
+  "done": "تحویل",
+  "send": "ارسال"
+ },
+ "orderBoardChangeState": {
+  "title": "تایید آماده سازی در آشپزخانه",
+  "dailyNo": "سریال روزانه",
+  "itemCode": "کد",
+  "name": "عنوان",
+  "customerReady": "آماده تحویل به مشتری می باشد",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ }
+}

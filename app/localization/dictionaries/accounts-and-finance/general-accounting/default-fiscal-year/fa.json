@@ -1,0 +1,13 @@
+{
+ "title": "سال مالي جاري",
+ "cancel": "انصراف",
+ "confirm": "تایید",
+ "addSuccessMessage": "سال مالی با موفقیت انتخاب شد",
+ "fiscalYearValidation": {
+  "fiscalYear": "سال مالی را انتخاب کنید"
+ },
+ "currentFiscalYearForm": {
+  "isFiscalYear": "فعال",
+  "fiscalYear": "سال مالی"
+ }
+}

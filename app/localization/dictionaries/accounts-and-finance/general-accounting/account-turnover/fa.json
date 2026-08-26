@@ -1,0 +1,131 @@
+{
+ "title": "گردش حساب",
+ "toggleFirstCheckConfirmMessage": "آیا از تغییر بازبینی اول اطمینان دارید؟",
+ "toggleSecondCheckConfirmMessage": "آیا از تغییر بازبینی دوم اطمینان دارید؟",
+ "sortDocumentConfirmMessage": "آیا از مرتب سازی اسناد اطمینان دارید؟",
+ "sortDocumentSuccessMessage": "مرتب سازی اسناد با موفقیت انجام شد",
+ "allFirstCheckConfirmMessage": "آیا نسبت به بازبینی اول تمامی رکورد ها اطمینان دارید؟",
+ "allSecondCheckConfirmMessage": "آیا نسبت به بازبینی دوم تمامی رکورد ها اطمینان دارید؟",
+ "allNotFirstCheckConfirmMessage": "آیا نسبت به عدم بازبینی اول تمامی رکورد ها اطمینان دارید؟",
+ "allNotSecondCheckConfirmMessage": "آیا نسبت به عدم بازبینی دوم تمامی رکورد ها اطمینان دارید؟",
+ "accFilters": {
+  "owner": "سازمان",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "fromAccCode": "از کد حساب",
+  "toAccCode": "تا کد حساب",
+  "accPersonCode1": "کد شناور 1",
+  "accPersonCode2": "کد شناور 2",
+  "costCenterCode": "مرکز",
+  "refNumber": "شماره عطف",
+  "notReview": "بازبینی نشده",
+  "firstCheck": "بازبینی اول",
+  "secondCheck": "بازبینی دوم",
+  "fromRemained": "نقل از مانده",
+  "justSysDocs": "فقط اسناد سیستمی",
+  "article": "شرح آرتیکل",
+  "sortDocs": "مرتب سازی اسناد",
+  "requiredAccCode": "کد حساب را وارد کنید",
+  "level": "سطح",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "folioNo": "شماره فولیو",
+  "actions": "عملیات",
+  "allFirstCheck": "بازبینی اول همه",
+  "allSecondCheck": "بازبینی دوم همه",
+  "allNotFirstCheck": "عدم بازبینی اول همه",
+  "allNotSecondCheck": "عدم بازبینی دوم همه",
+  "print": "چاپ",
+  "excel": "گزارش اکسل",
+  "filters": "فیلتر ها",
+  "removeFilters": "حذف فیلتر ها",
+  "fromValue": "از مبلغ",
+  "toValue": "تا مبلغ",
+  "floatingAccTurnover": "گردش حساب شناور"
+ },
+ "accAdditionalInfo": {
+  "totalAccount": "حساب کل",
+  "moeinAccount": "حساب معین",
+  "tafsiliAccount": "حساب تفصیلی",
+  "center": "مرکز",
+  "fOne": "شناور یک",
+  "fTwo": "شناور دو"
+ },
+ "accGrid": {
+  "row": "ردیف",
+  "docNo": "شماره سند",
+  "docDate": "تاریخ سند",
+  "accountCode": "کد حساب",
+  "accPersonCode1": "کد شناور 1",
+  "accPersonCode2": "کد شناور 2",
+  "article": "شرح آرتیکل",
+  "refNumber": "شماره عطف",
+  "refDate": "تارخ عطف",
+  "costCenterCode": "کدمرکز",
+  "bedValue": "بدهکار",
+  "besValue": "بستانکار",
+  "remainedValue": "مانده",
+  "firstCheck": "بازبینی 1",
+  "secondCheck": "بازبینی 2",
+  "actions": "عملیات",
+  "previewDocument": "مشاهده سند",
+  "checkFirst": "بازبینی اول",
+  "checkSecond": "بازبینی دوم",
+  "showInvoice": "صورتحساب"
+ },
+ "accDetail": {
+  "selected": "انتخاب شده",
+  "bedTotalValue": "جمع بدهکار",
+  "besTotalValue": "جمع بستانکار",
+  "totalRemained": "مانده",
+  "bed": "بدهکار",
+  "bes": "بستانکار"
+ },
+ "codesModal": {
+  "title": "جستجوی کد حساب",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "codesGrid": {
+  "code": "کد حساب",
+  "accName": "عنوان حساب"
+ },
+ "personModal": {
+  "title": "اشخاص",
+  "search": "جستجو",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "personGrid": {
+  "row": "ردیف",
+  "name": "نام",
+  "personType": "نوع",
+  "code": "کد"
+ },
+ "findCostCenters": {
+  "title": "کد مراکز",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "findCostCentersGrid": {
+  "name": "نام"
+ },
+ "accCheckModal": {
+  "title": "بازبینی اسناد",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "accCheckForm": {
+  "accCode": "کد حساب",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "firstCheck": "بازبینی اول",
+  "secondCheck": "بازبینی دوم",
+  "accCodeName": "نام حساب"
+ },
+ "accCheckFormValidation": {
+  "requriredAccCode": "کد حساب را وارد کنید",
+  "invalidDate": "تاریخ ضحیح نمی‌باشد"
+ }
+}

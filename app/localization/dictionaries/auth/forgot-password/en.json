@@ -1,0 +1,15 @@
+{
+ "title": "forgot password",
+ "send": "send",
+ "emailOrPhone": "email / phone number",
+ "password": "password",
+ "sendAgain": "send password again",
+ "changeEmailOrPhone": "change email / change phone number",
+ "confirm": "login",
+ "validation": {
+  "requiredEmailOrPhone": "enter email or phone number",
+  "requiredPassword": "enter password",
+  "incorrectEmail": "incorrect email",
+  "incorrectPhoneNumber": "incorrect phone number"
+ }
+}

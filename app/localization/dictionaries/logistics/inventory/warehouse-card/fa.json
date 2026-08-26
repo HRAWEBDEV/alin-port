@@ -1,0 +1,43 @@
+{
+ "title": "کارت انبارداری",
+ "itemCodeErrorMessage": "برای مشاهده کارت انبارداری فیلتر کد کالا را پر کنید",
+ "wrapperFilters": {
+  "goodsCode": "کد کالا",
+  "goodsName": "نام کالا",
+  "search": "جستجو",
+  "wareHouse": "انبار",
+  "fiscalYear": "سال مالی",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "print": "چاپ",
+  "excel": "اکسل"
+ },
+ "wrapperGrid": {
+  "row": "ردیف",
+  "date": "تاریخ",
+  "receiptOrRemittance": "رسید / حواله",
+  "type": "نوع",
+  "goodsNo": "شماره",
+  "unitPrice": "قیمت واحد",
+  "amount": "مقدار",
+  "price": "قیمت",
+  "sValue": "مبلغ",
+  "show": "نمایش",
+  "imported": "وارده",
+  "exported": "صادره",
+  "inventory": "موجودی"
+ },
+ "findGoodsModal": {
+  "title": "لیست کالاها",
+  "search": "جستجو",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findGoodsGrid": {
+  "row": "ردیف",
+  "code": "کد",
+  "name": "عنوان",
+  "activeInventory": "میزان موجودی",
+  "itemScaleName": "واحد"
+ }
+}

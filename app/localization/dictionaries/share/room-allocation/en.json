@@ -1,0 +1,34 @@
+{
+ "title": "Room Allocation",
+ "roomAllocationFilters": {
+  "entryDate": "Entry Date",
+  "reservationNumber": "Reservation Number",
+  "reservationType": "Reservation Type",
+  "roomType": "Room Type",
+  "groupName": "Group Name",
+  "SmartRoomAllocation": "Smart Room Allocation"
+ },
+ "roomAllocationTable": {
+  "reservationNumber": "Reservation Number",
+  "reservatore": "Reservatore",
+  "roomType": "Room Type",
+  "entryDate": "Entry Date",
+  "DateDeparture": "Date of Departure",
+  "stayingTime": "Staying Time",
+  "numberGuests": "Number of Guests",
+  "groupName": "Group Name",
+  "vipType": "VIP Type",
+  "roomNumber": "Room Number",
+  "actions": "Actions",
+  "allocation": "Allocation",
+  "Reservation": "Reservation"
+ },
+ "roomAllocationFiltersModal": {
+  "title": "Room Allocation",
+  "Date": "Date",
+  "roomNumber": "Room Number",
+  "select": "Select",
+  "confirm": "Confirm",
+  "cancel": "Cancel"
+ }
+}

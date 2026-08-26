@@ -1,0 +1,35 @@
+{
+ "title": "همین لحظه",
+ "reload": "بروزرسانی مجدد",
+ "gauges": {
+  "readyToService": "آماده سرویس",
+  "outOfOrder": "خارج از سرویس",
+  "outOfService": "در انتظار سرویس",
+  "soldOutRooms": "اتاق‌های فروخته شده",
+  "reservedRooms": "اتاق‌های رزرو شده",
+  "occupiedRooms": "اتاق‌ اشغال",
+  "guestsCount": "تعداد مهمان",
+  "earlyCheckinCharge": "نیم شارژ ورود",
+  "lateCheckoutCharge": "نیم شارژ خروج",
+  "extraBed": "تخت اضافه",
+  "waitForQc": "در انتظار QC",
+  "foreignGuest": "مهمان خارجی",
+  "occupiedRate": "درصد اشغال"
+ },
+ "barCharts": {
+  "occupiedRooms": {
+   "title": "آمار روزانه اتاق فروخته شده",
+   "preYear": "پارسال",
+   "currentYear": "امسال",
+   "today": "امروز"
+  }
+ },
+ "additionalInfo": {
+  "totalRevenues": "درآمد کل",
+  "otherRevenues": "سایر درآمدها",
+  "foodAndBeverageRevenues": "درآمد غذا و نوشابه",
+  "roomsRevenues": "درآمد اتاق",
+  "receive": "دریافت",
+  "payment": "پرداخت"
+ }
+}

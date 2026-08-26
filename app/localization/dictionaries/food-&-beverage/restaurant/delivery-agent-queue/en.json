@@ -1,0 +1,53 @@
+{
+ "title": "صف نوبت پیک ها",
+ "deliveryAgentQueueGrid": {
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "attendanceDate": "تاریخ و ساعت حضور",
+  "orderName": "سفارش",
+  "invoiceName": "صورتحساب",
+  "subscription": "اشتراک",
+  "referenceDate": "تاریخ و ساعت ارجاع",
+  "actions": "عملیات",
+  "delivery": "تحویل",
+  "location": "آدرس",
+  "delete": "حذف"
+ },
+ "addressModal": {
+  "title": "اطلاعات ارسال",
+  "cancel": "انصراف",
+  "print": "چاپ"
+ },
+ "addressForm": {
+  "firstName": "نام",
+  "lastName": "نام خانوادگی",
+  "mobileNo": "تلفن همراه",
+  "address": "آدرس"
+ },
+ "deliveryModal": {
+  "title": "ارسال و تحویل",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "deliveryForm": {
+  "deliveryDate": "تاریخ مراجعه",
+  "delivered": "تحویل شد",
+  "returned": "برگشت خورد",
+  "comment": "توضیحات"
+ },
+ "deliveryFormValidation": {
+  "dateErrorMessage": "تاریخ مراجعه را وارد کنید",
+  "commentErrorMessage": "توضیحات را وارد کنید"
+ },
+ "findDeliveryAgentModal": {
+  "title": "لیست پیک ها",
+  "cancel": "انصراف",
+  "confirm": "تایید"
+ },
+ "findDeliveryAgentGrid": {
+  "row": "ردیف",
+  "firstName": "نام",
+  "lastName": "نام خانوادگی"
+ }
+}

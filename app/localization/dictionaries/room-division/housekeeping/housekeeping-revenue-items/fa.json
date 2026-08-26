@@ -1,0 +1,18 @@
+{
+ "title": "سرفصل های درآمد خانه داری",
+ "search": "جستجو",
+ "removeConfirmBoxMessage": "آیا از حذف سرفصل درآمدی اطمینان دارید؟",
+ "revenueGrid": {
+  "row": "ردیف",
+  "name": "عنوان",
+  "delete": "حذف"
+ },
+ "findItemModal": {
+  "title": "لیست آیتم ها",
+  "search": "جستجو"
+ },
+ "findItemGrid": {
+  "row": "ردیف",
+  "name": "عنوان"
+ }
+}

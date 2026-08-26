@@ -1,0 +1,31 @@
+{
+ "title": "مراکز درآمد و هزینه",
+ "costCenterDeleteConfirmMessage": "آیا از حذف این مرکز هزینه اطمینان دارید؟",
+ "costCenterGrid": {
+  "row": "ردیف",
+  "costCenterName": "نام",
+  "costCenterDepartment": "بخش سازمانی",
+  "actions": "عملیات",
+  "edit": "ویرایش",
+  "remove": "حذف"
+ },
+ "newCostCenterModal": {
+  "addTitle": "ایجاد مرکز هزینه",
+  "editTitle": "ویرایش مرکز هزینه",
+  "confirm": "تایید",
+  "cancel": "انصراف"
+ },
+ "newCostCenterGrid": {
+  "row": "ردیف",
+  "costCenterName": "نام کسب و کار",
+  "costCenterType": "نوع"
+ },
+ "newCostCenterForm": {
+  "title": "عنوان",
+  "department": "بخش سازمانی"
+ },
+ "newCostCenterFormValidation": {
+  "requiredTitle": "عنوان را وارد کنید",
+  "requiredDepartment": "بخش سازمانی را انتخاب کنید"
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "title": "اطلاعات شرکت ها",
+ "filters": {
+  "name": "نام شرکت یا شخص حقوقی",
+  "nationalCode": "شناسه ملی",
+  "registrationNo": "شماره ثبت",
+  "postalCode": "کد پستی"
+ },
+ "grid": {
+  "gridInfo": {
+   "row": "ردیف",
+   "name": "نام",
+   "nationalCode": "شناسه ملی",
+   "registrationNo": "شماره ثبت",
+   "postalCode": "کد پستی",
+   "province": "استان",
+   "township": "شهرستان",
+   "city": "شهر",
+   "phone": "تلفن",
+   "fax": "فاکس",
+   "address": "آدرس",
+   "financialId": "شناسه مالی",
+   "more": "موارد بیشتر",
+   "edit": "اصلاح",
+   "delete": "حذف",
+   "people": "اشخاص"
+  },
+  "companyOrPerson": {
+   "newModeTitle": "ایجاد شرکت ها و اشخاص حقوقی",
+   "editModeTitle": "اصلاح شرکت ها و اشخاص حقوقی",
+   "form": {
+    "name": "نام شخص حقوقی",
+    "nationalCode": "شناسه ملی",
+    "registrationNo": "شماره ثبت",
+    "postalCode": "کد پستی",
+    "country": "کشور",
+    "province": "استان",
+    "township": "شهرستان",
+    "city": "شهر",
+    "phone": "تلفن",
+    "fax": "فاکس",
+    "address": "آدرس"
+   },
+   "cancel": "انصراف",
+   "confirm": "تایید"
+  },
+  "individuals": {
+   "title": "اشخاص حقیقی",
+   "grid": {
+    "gridInfo": {
+     "row": "ردیف",
+     "firstName": "نام",
+     "lastName": "نام خانوادگی",
+     "actions": "عملیات",
+     "delete": "حذف",
+     "show": "نمایش"
+    },
+    "newIndividuals": {
+     "title": "لیست اشخاص حقیقی",
+     "grid": {
+      "gridInfo": {
+       "row": "ردیف",
+       "firstName": "نام",
+       "lastName": "نام خانوادگی",
+       "fatherName": "نام پدر",
+       "nationalCode": "شناسه ملی",
+       "actions": "عملیات",
+       "show": "نمایش",
+       "select": "انتخاب"
+      }
+     }
+    },
+    "confirmDeleteMessage": "آیا از حذف این رکورد اطمینان دارید؟"
+   }
+  },
+  "confirmDeleteMessage": "آیا از حذف این رکورد اطمینان دارید؟"
+ }
+}

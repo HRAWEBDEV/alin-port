@@ -1,0 +1,17 @@
+{
+ "title": "بازارها",
+ "currentPeriod": "دوره جاری",
+ "prevPeriod": "دوره قبلی",
+ "noItemFound": "اطلاعاتی یافت نشد",
+ "marketsFilters": {
+  "preview": "نمایش",
+  "confirmed": "محقق شده",
+  "waiting": "قابل انتظار",
+  "fromDate": "از تاریخ",
+  "untilDate": "تا تاریخ",
+  "leaderMarket": "سرگروه بازار",
+  "market": "بازار",
+  "reload": "بروزرسانی مجدد",
+  "nowAndFuture": "حال و آینده"
+ }
+}

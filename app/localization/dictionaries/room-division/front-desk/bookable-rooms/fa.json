@@ -1,0 +1,19 @@
+{
+ "title": "اتاق های قابل فروش",
+ "form": {
+  "date": "تاریخ",
+  "floor": "طبقه",
+  "roomType": "نوع اتاق"
+ },
+ "grid": {
+  "roomNo": "شماره اتاق",
+  "floor": "طبقه",
+  "roomType": "نوع اتاق",
+  "roomOccupied": "اشغال",
+  "roomService": "سرویس",
+  "roomState": "وضعیت",
+  "checkinDate": "تاریخ ورود",
+  "checkoutDate": "تاریخ خروج",
+  "registerNo": "شماره پذیرش"
+ }
+}
