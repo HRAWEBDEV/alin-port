@@ -1,9 +1,4 @@
-import { type TApiDictionary } from '@/app/utils/apiStaticTypes';
 type TSupportedLocales = 'fa' | 'en' | 'ar' | 'tr';
-type TSupportedLocalesAliases = keyof Omit<
- TApiDictionary,
- 'id' | 'defaultValue'
->;
 type TCalendarTypesDictionary = {
  [key in TSupportedCalendars]: string;
 };
@@ -84,7 +79,6 @@ export {
  type TSupportedDirs,
  type TSupportedCalendars,
  type TCalendarTypesDictionary,
- type TSupportedLocalesAliases,
  type TLocalesInfo,
  matchAcceptedLanguage,
  supportedCallendarTypes,
