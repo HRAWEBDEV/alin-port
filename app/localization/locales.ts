@@ -1,11 +1,10 @@
-type TSupportedLocales = 'fa' | 'en' | 'ar' | 'tr';
-type TCalendarTypesDictionary = {
- [key in TSupportedCalendars]: string;
-};
-
 type TLocalesInfo = (typeof locales)[keyof typeof locales];
 type TSupportedDirs = TLocalesInfo['dir'];
 type TSupportedCalendars = TLocalesInfo['calendarType'];
+type TSupportedLocales = keyof typeof locales;
+type TCalendarTypesDictionary = {
+ [key in TSupportedCalendars]: string;
+};
 
 const locales = {
  fa: {
@@ -57,6 +56,8 @@ const supportedCallendarTypes = Object.keys(locales).reduce((acc, cur) => {
  return isUnique ? [...acc, currentCalendarType] : acc;
 }, [] as TSupportedCalendars[]);
 
+const supportedLocales = Object.keys(locales) as TSupportedLocales[];
+
 const matchAcceptedLanguage = (
  acceptedLangugeHeader: string | null,
 ): TSupportedLocales => {
@@ -73,13 +74,20 @@ const matchAcceptedLanguage = (
  return matchLang ? (acceptedLanguage as TSupportedLocales) : fallBackLocale;
 };
 
+function isUserLocaleValid(item: string | null): boolean {
+ if (!item) return false;
+ return supportedLocales.includes(item as TSupportedLocales);
+}
+
 export {
- locales,
  type TSupportedLocales,
  type TSupportedDirs,
  type TSupportedCalendars,
  type TCalendarTypesDictionary,
  type TLocalesInfo,
- matchAcceptedLanguage,
+ locales,
+ supportedLocales,
  supportedCallendarTypes,
+ isUserLocaleValid,
+ matchAcceptedLanguage,
 };
